@@ -8890,5 +8890,1481 @@
     "answer": 1
    }
   ]
+ },
+ {
+  "id": "g11a-s2-7-1",
+  "track": "g11a",
+  "grade": "الصف الحادي عشر متقدم",
+  "unit": "الوحدة السابعة: المزيد من الدوال",
+  "lesson": "٧-١ دالة المطلق",
+  "extra_objective": "أستطيع أن أجد القيمة المطلقة لعدد أو عبارة، وأحل معادلات المطلق جبريًا وأتحقق من الحلول، وأرسم منحنى ص = |د(س)| حيث د(س) دالة خطية.",
+  "criteria": "all",
+  "taxonomies": [
+   "604",
+   "605"
+  ],
+  "strategies": [
+   "4",
+   "8",
+   "1",
+   "9"
+  ],
+  "teaching_aids": [
+   "0",
+   "3",
+   "5",
+   "6"
+  ],
+  "concepts_html": "<p><b>القيمة المطلقة</b></p><ul><li>|أ| هي المسافة بين العدد أ والصفر على خط الأعداد، فهي موجبة دائمًا أو صفر: |أ| ≥ ٠ ، |−أ| = |أ|</li><li>د(س) = |س| = س عندما س ≥ ٠ ، و د(س) = −س عندما س &lt; ٠</li><li>مجال الدالة ص = |س| هو ح، ومداها ص ≥ ٠</li></ul><p><b>حل معادلات المطلق</b></p><ul><li>|س| = ك حيث ك ≥ ٠ ⟸ س = ك أو س = −ك</li><li>|أ س + ب| = جـ س + د ⟸ أ س + ب = جـ س + د أو أ س + ب = −(جـ س + د)، ثم تحقق من كل حل في المعادلة الأصلية</li><li>|أ| = |ب| ⟸ أ = ب أو أ = −ب، أو بتربيع الطرفين: أ<sup>٢</sup> = ب<sup>٢</sup></li></ul><p><b>التمثيل البياني لـ ص = |د(س)| حيث د(س) خطية</b></p><ul><li>ارسم المستقيم ص = د(س)، ثم اعكس الجزء الواقع تحت المحور السيني حول المحور السيني</li><li>منحنى ص = |س − هـ| + ك على شكل حرف V رأسه النقطة (هـ، ك)</li><li>يمكن حل المعادلة بيانيًا: الحلول هي الإحداثيات السينية لنقاط تقاطع المنحنيين</li></ul><p><b>أخطاء شائعة:</b></p><ul><li>✗ |س + ٣| = س + ٣ دائمًا ← الصحيح: فقط عندما س ≥ −٣</li><li>✗ قبول كل الحلول دون تحقق ← في |س − ٤| = ٢س + ١ الحل س = −٥ مرفوض لأن الطرف الأيمن يصبح −٩</li><li>✗ |أ + ب| = |أ| + |ب| ← خطأ: |٣ + (−٥)| = ٢ بينما |٣| + |−٥| = ٨</li></ul>",
+  "warmup_html": "<p><b>التعلم القبلي:</b> احسب: |−٧| ، |٣ − ١٠| ، −|٥| <i>(الإجابة: ٧ ، ٧ ، −٥)</i></p><p><b>التمهيد:</b> «تبعد المدرسة عن بيتك ٣ كم على طريق مستقيم. أين يمكن أن تكون المدرسة؟» ⟵ يوجد موضعان، يمين البيت أو يساره، ولذلك تكون لمعادلة المطلق غالبًا حلان.</p>",
+  "procedures_html": "<table border='1' cellpadding='6' style='border-collapse:collapse;width:100%'><tr><th>المرحلة والزمن</th><th>دور المعلم</th><th>دور الطالب</th><th>الاستراتيجية</th></tr><tr><td>تمهيد (٥ د)</td><td>يطرح سؤال التعلم القبلي والتمهيد</td><td>يجيب ويتوقع</td><td>العصف الذهني</td></tr><tr><td>استكشاف (٧ د)</td><td>ينفّذ «استكشف ١» من الكتاب: يصنّف الطلاب عبارات مثل |أ + ب| = |أ| + |ب| إلى صحيحة دائمًا أو أحيانًا أو لا تصح أبدًا، مع مثال يبرر كل تصنيف</td><td>يلاحظ ويستنتج القاعدة</td><td>التعلم بالاكتشاف</td></tr><tr><td>نمذجة: مثال ١ (٦ د)</td><td>حلّ المعادلة |٣س − ٢| = ٧<br>٣س − ٢ = ٧ أو ٣س − ٢ = −٧ <i>(نقسم المعادلة إلى جزأين)</i><br>٣س = ٩ أو ٣س = −٥<br>س = ٣ أو س = <sup>−٥</sup>⁄<sub>٣</sub><br>تحقق: |٩ − ٢| = ٧ ✓ ، |−٥ − ٢| = ٧ ✓ <i>(كلا الحلين مقبول)</i></td><td>يدوّن الخطوة وسببها</td><td>النمذجة</td></tr><tr><td>نمذجة: مثال ٢ (٦ د)</td><td>حلّ المعادلة |٢س + ١| = |س − ٤|<br>٢س + ١ = س − ٤ ⟸ س = −٥ <i>(نستخدم |أ| = |ب| ⟸ أ = ب أو أ = −ب)</i><br>٢س + ١ = −(س − ٤) ⟸ ٣س = ٣ ⟸ س = ١<br>تحقق: |−٩| = |−٩| ✓ ، |٣| = |−٣| ✓<br>الحل: س = −٥ أو س = ١ <i>(يمكن الحل أيضًا بتربيع الطرفين)</i></td><td>يدوّن الخطوة وسببها</td><td>النمذجة</td></tr><tr><td>تطبيق (١١ د)</td><td><b>تمرين ١:</b> حلّ: أ) |س + ٤| = ٩ ب) |٥ − ٢س| = ٣ جـ) |س − ٦| = ٢س <i>(الإجابة: أ) س = ٥ أو س = −١٣ ب) س = ١ أو س = ٤ جـ) س = ٢ فقط، و س = −٦ مرفوض)</i><br><b>تمرين ٢:</b> ارسم ص = |<sup>١</sup>⁄<sub>٢</sub>س − ٢| مبيّنًا نقاط التقاطع مع المحورين <i>(الإجابة: (٤، ٠) و (٠، ٢)، والرأس عند (٤، ٠))</i></td><td>يحل ثنائيًا ويصحح مع زميله</td><td>التعلم التعاوني والمتمايز</td></tr><tr><td>غلق (٥ د)</td><td>يلخص القواعد والأخطاء الشائعة</td><td>يجيب تذكرة الخروج</td><td>—</td></tr></table>",
+  "formative_html": "<p><b>نشاط فردي/ثنائي:</b> حلّ المعادلة |س − ٣| + |س + ١| = ٦ <i>(الإجابة: س = ٤ أو س = −٢)</i></p><p><b>نشاط علاجي للمتعثرين:</b> حل المعادلة |س| = ٧ هو: س = ٧ أو س = −٧ / س = ٧ فقط / س = −٧ فقط / لا يوجد حل <i>(تلميح: |س| = ك ⟸ س = ك أو س = −ك)</i></p><p><b>سؤال قدرات عليا للمتميزين:</b> أوجد مدى الدالة د(س) = |٧ − ٢س| + ١ حيث ١ ≤ س ≤ ٦ <i>(الإجابة: ١ ≤ د(س) ≤ ٦)</i></p>",
+  "final_html": "<p><b>تذكرة خروج:</b> حل المعادلة |٢س − ١| = ٥ هو:</p><p>⬭ س = ٣ أو س = −٢<br>⬭ س = ٣ فقط<br>⬭ س = −٣ أو س = ٢<br>⬭ س = ٢ أو س = ٣</p><p><b>الواجب:</b> واجب إلكتروني على منصة نور، ومراجعة الدرس وبنك أسئلته على منصة «إمبراطورية الرياضيات».</p>",
+  "homework": [
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "قيمة |−٩| + |٣| تساوي:",
+    "html": "قيمة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>|</mo><mo>−</mo><mn>٩</mn><mo>|</mo><mo>+</mo><mo>|</mo><mn>٣</mn><mo>|</mo></math> تساوي:",
+    "options": [
+     "١٢",
+     "−٦",
+     "٦",
+     "−١٢"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "tf",
+    "level": 1,
+    "degree": 1,
+    "text": "|أ − ب| = |ب − أ| لجميع قيم أ، ب ∈ ح",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>|</mo><mi mathvariant=\"normal\">أ</mi><mo>−</mo><mi mathvariant=\"normal\">ب</mi><mo>|</mo><mo>=</mo><mo>|</mo><mi mathvariant=\"normal\">ب</mi><mo>−</mo><mi mathvariant=\"normal\">أ</mi><mo>|</mo></math> لجميع قيم <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">أ</mi><mo>،</mo><mi mathvariant=\"normal\">ب</mi><mo>∈</mo><mi mathvariant=\"normal\">ح</mi></math>",
+    "answer": true
+   },
+   {
+    "type": "tf",
+    "level": 2,
+    "degree": 1,
+    "text": "|أ + ب| = |أ| + |ب| لجميع قيم أ، ب ∈ ح",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>|</mo><mi mathvariant=\"normal\">أ</mi><mo>+</mo><mi mathvariant=\"normal\">ب</mi><mo>|</mo><mo>=</mo><mo>|</mo><mi mathvariant=\"normal\">أ</mi><mo>|</mo><mo>+</mo><mo>|</mo><mi mathvariant=\"normal\">ب</mi><mo>|</mo></math> لجميع قيم <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">أ</mi><mo>،</mo><mi mathvariant=\"normal\">ب</mi><mo>∈</mo><mi mathvariant=\"normal\">ح</mi></math>",
+    "answer": false
+   },
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "حل المعادلة |س| = ٧ هو:",
+    "html": "حل المعادلة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>|</mo><mi mathvariant=\"normal\">س</mi><mo>|</mo><mo>=</mo><mn>٧</mn></math> هو:",
+    "options": [
+     "س = ٧ أو س = −٧",
+     "س = ٧ فقط",
+     "س = −٧ فقط",
+     "لا يوجد حل"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "حل المعادلة |٤س − ٣| = ٧ هو:",
+    "html": "حل المعادلة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>|</mo><mn>٤</mn><mi mathvariant=\"normal\">س</mi><mo>−</mo><mn>٣</mn><mo>|</mo><mo>=</mo><mn>٧</mn></math> هو:",
+    "options": [
+     "س = ٢٫٥ أو س = −١",
+     "س = −٢٫٥ أو س = ١",
+     "س = ٢٫٥ فقط",
+     "س = ١ أو س = ٢٫٥"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "حل المعادلة |٣س + ٢| = ٨ هو:",
+    "html": "حل المعادلة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>|</mo><mn>٣</mn><mi mathvariant=\"normal\">س</mi><mo>+</mo><mn>٢</mn><mo>|</mo><mo>=</mo><mn>٨</mn></math> هو:",
+    "options": [
+     "س = ٢ أو س = −١٠/٣",
+     "س = ٢ أو س = ١٠/٣",
+     "س = −٢ أو س = ١٠/٣",
+     "س = ٢ فقط"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "حل المعادلة |٣س − ١| = |س + ٥| هو:",
+    "html": "حل المعادلة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>|</mo><mn>٣</mn><mi mathvariant=\"normal\">س</mi><mo>−</mo><mn>١</mn><mo>|</mo><mo>=</mo><mo>|</mo><mi mathvariant=\"normal\">س</mi><mo>+</mo><mn>٥</mn><mo>|</mo></math> هو:",
+    "options": [
+     "س = ٣ أو س = −١",
+     "س = ٣ أو س = ١",
+     "س = −٣ أو س = ١",
+     "س = ٣ فقط"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 3,
+    "degree": 1,
+    "text": "حل المعادلة |س + ٢| + |س − ٤| = ١٠ هو:",
+    "html": "حل المعادلة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>|</mo><mi mathvariant=\"normal\">س</mi><mo>+</mo><mn>٢</mn><mo>|</mo><mo>+</mo><mo>|</mo><mi mathvariant=\"normal\">س</mi><mo>−</mo><mn>٤</mn><mo>|</mo><mo>=</mo><mn>١٠</mn></math> هو:",
+    "options": [
+     "س = ٦ أو س = −٤",
+     "س = ٦ فقط",
+     "س = −٦ أو س = ٤",
+     "س = ٤ أو س = −٢"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "إحداثيات رأس منحنى الدالة ص = |س − ٣| + ٢ هي:",
+    "html": "إحداثيات رأس منحنى الدالة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ص</mi><mo>=</mo><mo>|</mo><mi mathvariant=\"normal\">س</mi><mo>−</mo><mn>٣</mn><mo>|</mo><mo>+</mo><mn>٢</mn></math> هي:",
+    "options": [
+     "(٣، ٢)",
+     "(−٣، ٢)",
+     "(٢، ٣)",
+     "(٣، −٢)"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "مدى الدالة ص = |س + ١| − ٤ حيث س ∈ ح هو:",
+    "html": "مدى الدالة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ص</mi><mo>=</mo><mo>|</mo><mi mathvariant=\"normal\">س</mi><mo>+</mo><mn>١</mn><mo>|</mo><mo>−</mo><mn>٤</mn></math> حيث <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi><mo>∈</mo><mi mathvariant=\"normal\">ح</mi></math> هو:",
+    "options": [
+     "ص ≥ −٤",
+     "ص ≥ ٤",
+     "ص ≤ −٤",
+     "ص ≥ −١"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "tf",
+    "level": 2,
+    "degree": 1,
+    "text": "للدالة ص = ٢ − |س| قيمة عظمى تساوي ٢ عند س = ٠",
+    "html": "للدالة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ص</mi><mo>=</mo><mn>٢</mn><mo>−</mo><mo>|</mo><mi mathvariant=\"normal\">س</mi><mo>|</mo></math> قيمة عظمى تساوي <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mn>٢</mn></math> عند <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi><mo>=</mo><mn>٠</mn></math>",
+    "answer": true
+   }
+  ]
+ },
+ {
+  "id": "g11a-s2-7-2",
+  "track": "g11a",
+  "grade": "الصف الحادي عشر متقدم",
+  "unit": "الوحدة السابعة: المزيد من الدوال",
+  "lesson": "٧-٢ دالة الصحيح",
+  "extra_objective": "أستطيع أن أجد قيمة [س] لأي عدد حقيقي، وأرسم منحنى دالة الصحيح وتحويلاتها، وأستخدم الرسم لحل معادلات.",
+  "criteria": "all",
+  "taxonomies": [
+   "604",
+   "605"
+  ],
+  "strategies": [
+   "4",
+   "8",
+   "1",
+   "9"
+  ],
+  "teaching_aids": [
+   "0",
+   "3",
+   "5",
+   "6"
+  ],
+  "concepts_html": "<p><b>دالة الصحيح</b></p><ul><li>[س] هو أكبر عدد صحيح أصغر من أو يساوي س، مثل [٢٫٣] = ٢ ، [−٢٫٣] = −٣</li><li>[س] = ن ⟸ ن ≤ س &lt; ن + ١ حيث ن عدد صحيح</li><li>[ن] = ن لأي عدد صحيح ن</li></ul><p><b>التمثيل البياني لدالة الصحيح</b></p><ul><li>المنحنى درجات أفقية طول كل منها وحدة واحدة</li><li>دائرة ممتلئة عند الطرف الأيسر لكل درجة، ودائرة فارغة عند الطرف الأيمن</li><li>ص = [س] + ك إزاحة رأسية بمقدار ك ، و ص = أ[س] تمدد رأسي بمعامل أ</li></ul><p><b>حل المعادلات بيانيًا</b></p><ul><li>ارسم الدالتين في المستوى نفسه، والحل هو الإحداثي السيني لنقطة التقاطع، ثم تحقق بالتعويض</li></ul><p><b>أخطاء شائعة:</b></p><ul><li>✗ [−٢٫٣] = −٢ ← الصحيح: [−٢٫٣] = −٣ لأن −٣ هو أكبر عدد صحيح لا يتجاوز −٢٫٣</li><li>✗ [٤٫٩٩] = ٥ ← الصحيح: [٤٫٩٩] = ٤، فالدالة لا تقرّب</li><li>✗ [س + ص] = [س] + [ص] دائمًا ← خطأ: [٠٫٥ + ٠٫٥] = ١ بينما [٠٫٥] + [٠٫٥] = ٠</li></ul>",
+  "warmup_html": "<p><b>التعلم القبلي:</b> ما أكبر عدد صحيح أصغر من أو يساوي كلًا من: ٦٫٧ ، ٢ ، −١٫٥ ؟ <i>(الإجابة: ٦ ، ٢ ، −٢)</i></p><p><b>التمهيد:</b> «طالب عمره ١٦ سنة و١١ شهرًا يقول: عمري ١٦ سنة.» ⟵ أخذ أكبر عدد صحيح لا يتجاوز العمر الحقيقي هو فكرة دالة الصحيح.</p>",
+  "procedures_html": "<table border='1' cellpadding='6' style='border-collapse:collapse;width:100%'><tr><th>المرحلة والزمن</th><th>دور المعلم</th><th>دور الطالب</th><th>الاستراتيجية</th></tr><tr><td>تمهيد (٥ د)</td><td>يطرح سؤال التعلم القبلي والتمهيد</td><td>يجيب ويتوقع</td><td>العصف الذهني</td></tr><tr><td>استكشاف (٧ د)</td><td>يمثّل الطلاب قيمًا مثل ٢٫٣ و −٢٫٣ على خط الأعداد، ويحددون أكبر عدد صحيح يقع عندها أو يسارها، ثم يعوضون قيمًا بين ٤ و ٥ في [س] ليكتشفوا شكل الدرجة</td><td>يلاحظ ويستنتج القاعدة</td><td>التعلم بالاكتشاف</td></tr><tr><td>نمذجة: مثال ١ (٦ د)</td><td>أوجد قيمة: أ) [٧٫٣] ب) [−١٫٢] جـ) [<sup>−١٧</sup>⁄<sub>٤</sub>] د) [٠٫٩]<br>[٧٫٣] = ٧ <i>(٧ ≤ ٧٫٣ &lt; ٨)</i><br>[−١٫٢] = −٢ <i>(−٢ ≤ −١٫٢ &lt; −١)</i><br>[<sup>−١٧</sup>⁄<sub>٤</sub>] = [−٤٫٢٥] = −٥ <i>(−٥ ≤ −٤٫٢٥ &lt; −٤)</i><br>[٠٫٩] = ٠ <i>(٠ ≤ ٠٫٩ &lt; ١)</i></td><td>يدوّن الخطوة وسببها</td><td>النمذجة</td></tr><tr><td>نمذجة: مثال ٢ (٦ د)</td><td>ارسم ص = [س] − ٢ حيث −٢ ≤ س &lt; ٣<br>عندما −٢ ≤ س &lt; −١: ص = −٤ ، عندما −١ ≤ س &lt; ٠: ص = −٣ <i>(نعوّض في كل فترة)</i><br>عندما ٠ ≤ س &lt; ١: ص = −٢ ، عندما ١ ≤ س &lt; ٢: ص = −١ ، عندما ٢ ≤ س &lt; ٣: ص = ٠<br>نرسم كل درجة بدائرة ممتلئة يسارها وفارغة يمينها<br>المنحنى إزاحة لمنحنى ص = [س] إلى الأسفل بمقدار ٢</td><td>يدوّن الخطوة وسببها</td><td>النمذجة</td></tr><tr><td>تطبيق (١١ د)</td><td><b>تمرين ١:</b> أوجد: أ) [<sup>٢٢</sup>⁄<sub>٧</sub>] ب) [<sup>−٢٢</sup>⁄<sub>٧</sub>] جـ) [٨] + [<sup>١٠</sup>⁄<sub>٩</sub>] <i>(الإجابة: أ) ٣ ب) −٤ جـ) ٩)</i><br><b>تمرين ٢:</b> ارسم ص = ٢[س] حيث −١ ≤ س &lt; ٣، واذكر مدى الدالة <i>(الإجابة: المدى = {−٢، ٠، ٢، ٤})</i></td><td>يحل ثنائيًا ويصحح مع زميله</td><td>التعلم التعاوني والمتمايز</td></tr><tr><td>غلق (٥ د)</td><td>يلخص القواعد والأخطاء الشائعة</td><td>يجيب تذكرة الخروج</td><td>—</td></tr></table>",
+  "formative_html": "<p><b>نشاط فردي/ثنائي:</b> حلّ المعادلة [س] = ٤ − س بيانيًا <i>(الإجابة: س = ٢)</i></p><p><b>نشاط علاجي للمتعثرين:</b> قيمة [−٣٫٢] تساوي: −٤ / −٣ / ٣ / −٣٫٢ <i>(تلميح: على خط الأعداد، خذ أكبر عدد صحيح يقع عند −٣٫٢ أو يسارها)</i></p><p><b>سؤال قدرات عليا للمتميزين:</b> أوجد مجموعة حل المعادلة [٢س] = ٣ <i>(الإجابة: ١٫٥ ≤ س &lt; ٢)</i></p>",
+  "final_html": "<p><b>تذكرة خروج:</b> إذا كان [س] = ٤ فإن:</p><p>⬭ ٤ ≤ س &lt; ٥<br>⬭ ٤ &lt; س ≤ ٥<br>⬭ ٣ &lt; س ≤ ٤<br>⬭ ٤ ≤ س ≤ ٥</p><p><b>الواجب:</b> واجب إلكتروني على منصة نور، ومراجعة الدرس وبنك أسئلته على منصة «إمبراطورية الرياضيات».</p>",
+  "homework": [
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "قيمة [٥٫٨] تساوي:",
+    "html": "قيمة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>[</mo><mn>٥٫٨</mn><mo>]</mo></math> تساوي:",
+    "options": [
+     "٥",
+     "٦",
+     "٥٫٨",
+     "٤"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "قيمة [−٣٫٢] تساوي:",
+    "html": "قيمة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>[</mo><mo>−</mo><mn>٣٫٢</mn><mo>]</mo></math> تساوي:",
+    "options": [
+     "−٤",
+     "−٣",
+     "٣",
+     "−٣٫٢"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "tf",
+    "level": 1,
+    "degree": 1,
+    "text": "[س] ≤ س لجميع قيم س ∈ ح",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>[</mo><mi mathvariant=\"normal\">س</mi><mo>]</mo><mo>≤</mo><mi mathvariant=\"normal\">س</mi></math> لجميع قيم <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi><mo>∈</mo><mi mathvariant=\"normal\">ح</mi></math>",
+    "answer": true
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "قيمة [−٠٫٤] تساوي:",
+    "html": "قيمة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>[</mo><mo>−</mo><mn>٠٫٤</mn><mo>]</mo></math> تساوي:",
+    "options": [
+     "−١",
+     "٠",
+     "١",
+     "−٠٫٤"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "tf",
+    "level": 1,
+    "degree": 1,
+    "text": "[٤٫٩٩] = ٥",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>[</mo><mn>٤٫٩٩</mn><mo>]</mo><mo>=</mo><mn>٥</mn></math>",
+    "answer": false
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "قيمة [−٢٢/٧] تساوي:",
+    "html": "قيمة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>[</mo><mfrac><mrow><mo>−</mo><mn>٢٢</mn></mrow><mrow><mn>٧</mn></mrow></mfrac><mo>]</mo></math> تساوي:",
+    "options": [
+     "−٤",
+     "−٣",
+     "٣",
+     "٤"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "قيمة [١٧٫٨٨] + [−١٧٫٨٨] تساوي:",
+    "html": "قيمة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>[</mo><mn>١٧٫٨٨</mn><mo>]</mo><mo>+</mo><mo>[</mo><mo>−</mo><mn>١٧٫٨٨</mn><mo>]</mo></math> تساوي:",
+    "options": [
+     "−١",
+     "٠",
+     "١",
+     "٣٥"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "إذا كان [س] = ٤ فإن:",
+    "html": "إذا كان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>[</mo><mi mathvariant=\"normal\">س</mi><mo>]</mo><mo>=</mo><mn>٤</mn></math> فإن:",
+    "options": [
+     "٤ ≤ س < ٥",
+     "٤ < س ≤ ٥",
+     "٣ < س ≤ ٤",
+     "٤ ≤ س ≤ ٥"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "إذا كان [س] = −٢ فإن:",
+    "html": "إذا كان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>[</mo><mi mathvariant=\"normal\">س</mi><mo>]</mo><mo>=</mo><mo>−</mo><mn>٢</mn></math> فإن:",
+    "options": [
+     "−٢ ≤ س < −١",
+     "−٣ ≤ س < −٢",
+     "−٣ < س ≤ −٢",
+     "−٢ < س ≤ −١"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "مجموعة حل المعادلة [س + ٣] = ٥ هي:",
+    "html": "مجموعة حل المعادلة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>[</mo><mi mathvariant=\"normal\">س</mi><mo>+</mo><mn>٣</mn><mo>]</mo><mo>=</mo><mn>٥</mn></math> هي:",
+    "options": [
+     "٢ ≤ س < ٣",
+     "س = ٢",
+     "٥ ≤ س < ٦",
+     "٢ < س ≤ ٣"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "tf",
+    "level": 1,
+    "degree": 1,
+    "text": "منحنى ص = [س] + ٣ ينتج من إزاحة منحنى ص = [س] إلى الأعلى بمقدار ٣ وحدات",
+    "html": "منحنى <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ص</mi><mo>=</mo><mo>[</mo><mi mathvariant=\"normal\">س</mi><mo>]</mo><mo>+</mo><mn>٣</mn></math> ينتج من إزاحة منحنى <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ص</mi><mo>=</mo><mo>[</mo><mi mathvariant=\"normal\">س</mi><mo>]</mo></math> إلى الأعلى بمقدار <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mn>٣</mn></math> وحدات",
+    "answer": true
+   },
+   {
+    "type": "tf",
+    "level": 1,
+    "degree": 1,
+    "text": "المعادلة [س] = ٢٫٥ ليس لها حل",
+    "html": "المعادلة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>[</mo><mi mathvariant=\"normal\">س</mi><mo>]</mo><mo>=</mo><mn>٢٫٥</mn></math> ليس لها حل",
+    "answer": true
+   }
+  ]
+ },
+ {
+  "id": "g11a-s2-7-3a",
+  "track": "g11a",
+  "grade": "الصف الحادي عشر متقدم",
+  "unit": "الوحدة السابعة: المزيد من الدوال",
+  "lesson": "٧-٣ أ الدالة اللوغاريتمية: اللوغاريتم للأساس أ",
+  "extra_objective": "أستطيع أن أحوّل بين الصورة الأسية والصورة اللوغاريتمية، وأجد قيمة لوغاريتمات بسيطة، وأحدد شروط تعريف اللوغاريتم.",
+  "criteria": "all",
+  "taxonomies": [
+   "604",
+   "605"
+  ],
+  "strategies": [
+   "4",
+   "8",
+   "1",
+   "9"
+  ],
+  "teaching_aids": [
+   "0",
+   "3",
+   "5",
+   "6"
+  ],
+  "concepts_html": "<p><b>مفهوم اللوغاريتم</b></p><ul><li>اللوغاريتم هو الأس</li><li>ص = أ<sup>س</sup> ⟸ س = لو<sub>أ</sub> ص حيث أ &gt; ٠ ، أ ≠ ١ ، ص &gt; ٠</li><li>الدالة ص = لو<sub>أ</sub> س هي الدالة العكسية للدالة ص = أ<sup>س</sup>: مجالها س &gt; ٠ ومداها ح</li></ul><p><b>خواص اللوغاريتم (نتيجة ٢)</b></p><ul><li>لو<sub>أ</sub> أ = ١ ، لو<sub>أ</sub> ١ = ٠</li><li>لو<sub>أ</sub> أ<sup>س</sup> = س ، أ<sup>لو<sub>أ</sub> س</sup> = س</li></ul><p><b>إيجاد قيمة لوغاريتم</b></p><ul><li>اكتب العدد في صورة قوة للأساس، ثم استخدم لو<sub>أ</sub> أ<sup>س</sup> = س</li></ul><p><b>أخطاء شائعة:</b></p><ul><li>✗ لو<sub>٢</sub> ٨ = ٤ ← الصحيح: لو<sub>٢</sub> ٨ = ٣ لأن ٢<sup>٣</sup> = ٨</li><li>✗ لو<sub>٣</sub> (−٩) = −٢ ← الصحيح: غير معرّف، فالعدد يجب أن يكون موجبًا</li><li>✗ ٥<sup>٢</sup> = ٢٥ ⟸ لو<sub>٢٥</sub> ٥ = ٢ ← الصحيح: لو<sub>٥</sub> ٢٥ = ٢، فالأساس يبقى أساسًا</li></ul>",
+  "warmup_html": "<p><b>التعلم القبلي:</b> أكمل: ٢<sup>?</sup> = ٣٢ ، ٣<sup>?</sup> = <sup>١</sup>⁄<sub>٩</sub> ، ١٠<sup>?</sup> = ١٠٠٠ <i>(الإجابة: ٥ ، −٢ ، ٣)</i></p><p><b>التمهيد:</b> «حل ٢<sup>س</sup> = ٨ سهل، لكن كيف نحل ٢<sup>س</sup> = ٧ ؟» ⟵ نحتاج اسمًا للأس المجهول: س = لو<sub>٢</sub> ٧</p>",
+  "procedures_html": "<table border='1' cellpadding='6' style='border-collapse:collapse;width:100%'><tr><th>المرحلة والزمن</th><th>دور المعلم</th><th>دور الطالب</th><th>الاستراتيجية</th></tr><tr><td>تمهيد (٥ د)</td><td>يطرح سؤال التعلم القبلي والتمهيد</td><td>يجيب ويتوقع</td><td>العصف الذهني</td></tr><tr><td>استكشاف (٧ د)</td><td>ينفّذ «استكشف ٣»: يتأمل الطلاب منحنيي ص = ٢<sup>س</sup> و س = ٢<sup>ص</sup> ويلاحظون أن كلًا منهما انعكاس للآخر حول المستقيم ص = س</td><td>يلاحظ ويستنتج القاعدة</td><td>التعلم بالاكتشاف</td></tr><tr><td>نمذجة: مثال ١ (٦ د)</td><td>أ) حوّل ٣<sup>٤</sup> = ٨١ إلى الصورة اللوغاريتمية. ب) حوّل لو<sub>٢</sub> س = ٣٫٥ إلى الصورة الأسية<br>أ) الأساس = ٣ ، الأس = ٤ ⟸ لو<sub>٣</sub> ٨١ = ٤ <i>(نحدد الأساس والأس)</i><br>ب) لو<sub>٢</sub> س = ٣٫٥ ⟸ س = ٢<sup>٣٫٥</sup> <i>(ص = أ<sup>س</sup> ⟸ س = لو<sub>أ</sub> ص)</i></td><td>يدوّن الخطوة وسببها</td><td>النمذجة</td></tr><tr><td>نمذجة: مثال ٢ (٦ د)</td><td>أوجد قيمة: أ) لو<sub>٢</sub> ٣٢ ب) لو<sub>٣</sub> <sup>١</sup>⁄<sub>٢٧</sub> جـ) لو<sub>٤</sub> ٨<br>لو<sub>٢</sub> ٣٢ = لو<sub>٢</sub> ٢<sup>٥</sup> = ٥ <i>(اكتب ٣٢ قوة للعدد ٢)</i><br>لو<sub>٣</sub> <sup>١</sup>⁄<sub>٢٧</sub> = لو<sub>٣</sub> ٣<sup>−٣</sup> = −٣ <i>(<sup>١</sup>⁄<sub>٢٧</sub> = ٣<sup>−٣</sup>)</i><br>لو<sub>٤</sub> ٨ = لو<sub>٤</sub> ٤<sup>١٫٥</sup> = ١٫٥ <i>(٨ = ٢<sup>٣</sup> = ٤<sup>١٫٥</sup>)</i></td><td>يدوّن الخطوة وسببها</td><td>النمذجة</td></tr><tr><td>تطبيق (١١ د)</td><td><b>تمرين ١:</b> حوّل إلى الصورة اللوغاريتمية: أ) ٢<sup>٦</sup> = ٦٤ ب) ١٠<sup>−٢</sup> = ٠٫٠١ جـ) ٥<sup>٠</sup> = ١ <i>(الإجابة: أ) لو<sub>٢</sub> ٦٤ = ٦ ب) لو<sub>١٠</sub> ٠٫٠١ = −٢ جـ) لو<sub>٥</sub> ١ = ٠)</i><br><b>تمرين ٢:</b> أوجد قيمة: أ) لو<sub>٧</sub> ٤٩ ب) لو<sub>٥</sub> <sup>١</sup>⁄<sub>١٢٥</sub> جـ) لو<sub>٩</sub> ٣ <i>(الإجابة: أ) ٢ ب) −٣ جـ) <sup>١</sup>⁄<sub>٢</sub>)</i></td><td>يحل ثنائيًا ويصحح مع زميله</td><td>التعلم التعاوني والمتمايز</td></tr><tr><td>غلق (٥ د)</td><td>يلخص القواعد والأخطاء الشائعة</td><td>يجيب تذكرة الخروج</td><td>—</td></tr></table>",
+  "formative_html": "<p><b>نشاط فردي/ثنائي:</b> أوجد قيمة س إذا كان لو<sub>س</sub> ٦٤ = ٣ <i>(الإجابة: س = ٤)</i></p><p><b>نشاط علاجي للمتعثرين:</b> الصورة اللوغاريتمية للمعادلة ٥<sup>٣</sup> = ١٢٥ هي: لو<sub>٥</sub> ١٢٥ = ٣ / لو<sub>٣</sub> ١٢٥ = ٥ / لو<sub>١٢٥</sub> ٥ = ٣ / لو<sub>٥</sub> ٣ = ١٢٥ <i>(تلميح: الأساس يبقى أساسًا، والأس هو قيمة اللوغاريتم)</i></p><p><b>سؤال قدرات عليا للمتميزين:</b> أوجد قيمة لو<sub>٢</sub> (لو<sub>٣</sub> ٨١) <i>(الإجابة: ٢)</i></p>",
+  "final_html": "<p><b>تذكرة خروج:</b> قيمة لو<sub>٤</sub> ١٦ تساوي:</p><p>⬭ ٢<br>⬭ ٤<br>⬭ ٨<br>⬭ <sup>١</sup>⁄<sub>٢</sub></p><p><b>الواجب:</b> واجب إلكتروني على منصة نور، ومراجعة الدرس وبنك أسئلته على منصة «إمبراطورية الرياضيات».</p>",
+  "homework": [
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "الصورة اللوغاريتمية للمعادلة ٥³ = ١٢٥ هي:",
+    "html": "الصورة اللوغاريتمية للمعادلة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msup><mn>٥</mn><mrow><mn>٣</mn></mrow></msup><mo>=</mo><mn>١٢٥</mn></math> هي:",
+    "options": [
+     "لو٥ ١٢٥ = ٣",
+     "لو٣ ١٢٥ = ٥",
+     "لو١٢٥ ٥ = ٣",
+     "لو٥ ٣ = ١٢٥"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "الصورة الأسية للمعادلة لو٢ ٣٢ = ٥ هي:",
+    "html": "الصورة الأسية للمعادلة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msub><mi mathvariant=\"normal\">لو</mi><mrow><mn>٢</mn></mrow></msub><mn>٣٢</mn><mo>=</mo><mn>٥</mn></math> هي:",
+    "options": [
+     "٢⁵ = ٣٢",
+     "٥² = ٣٢",
+     "٣٢⁵ = ٢",
+     "٢³² = ٥"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "قيمة لو٥ ١/٢٥ تساوي:",
+    "html": "قيمة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msub><mi mathvariant=\"normal\">لو</mi><mrow><mn>٥</mn></mrow></msub><mfrac><mrow><mn>١</mn></mrow><mrow><mn>٢٥</mn></mrow></mfrac></math> تساوي:",
+    "options": [
+     "−٢",
+     "٢",
+     "١/٢",
+     "−١/٢"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "قيمة لو٤ ٢ تساوي:",
+    "html": "قيمة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msub><mi mathvariant=\"normal\">لو</mi><mrow><mn>٤</mn></mrow></msub><mn>٢</mn></math> تساوي:",
+    "options": [
+     "١/٢",
+     "٢",
+     "−٢",
+     "١/٤"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "tf",
+    "level": 1,
+    "degree": 1,
+    "text": "لو٩ ٩ = ١",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msub><mi mathvariant=\"normal\">لو</mi><mrow><mn>٩</mn></mrow></msub><mn>٩</mn><mo>=</mo><mn>١</mn></math>",
+    "answer": true
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "قيمة لو١/٢ ٨ تساوي:",
+    "html": "قيمة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msub><mi mathvariant=\"normal\">لو</mi><mrow><mfrac><mrow><mn>١</mn></mrow><mrow><mn>٢</mn></mrow></mfrac></mrow></msub><mn>٨</mn></math> تساوي:",
+    "options": [
+     "−٣",
+     "٣",
+     "١/٣",
+     "−١/٣"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "tf",
+    "level": 1,
+    "degree": 1,
+    "text": "المقدار لو٣ (−٩) غير معرّف",
+    "html": "المقدار <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msub><mi mathvariant=\"normal\">لو</mi><mrow><mn>٣</mn></mrow></msub><mo>(</mo><mo>−</mo><mn>٩</mn><mo>)</mo></math> غير معرّف",
+    "answer": true
+   },
+   {
+    "type": "tf",
+    "level": 1,
+    "degree": 1,
+    "text": "يمكن أن يكون أساس اللوغاريتم مساويًا ١",
+    "html": "يمكن أن يكون أساس اللوغاريتم مساويًا <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mn>١</mn></math>",
+    "answer": false
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "قيمة ٣^(لو٣ ٧) تساوي:",
+    "html": "قيمة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msup><mn>٣</mn><mrow><msub><mi mathvariant=\"normal\">لو</mi><mrow><mn>٣</mn></mrow></msub><mn>٧</mn></mrow></msup></math> تساوي:",
+    "options": [
+     "٧",
+     "٣",
+     "٢١",
+     "لو٣ ٧"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "مجال الدالة د(س) = لو٢ س هو:",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">مجال</mi></math> الدالة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">د</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>)</mo><mo>=</mo><msub><mi mathvariant=\"normal\">لو</mi><mrow><mn>٢</mn></mrow></msub><mi mathvariant=\"normal\">س</mi></math> هو:",
+    "options": [
+     "س > ٠",
+     "س ≥ ٠",
+     "ح",
+     "س > ١"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "الدالة العكسية للدالة ص = لو٥ س هي:",
+    "html": "الدالة العكسية للدالة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ص</mi><mo>=</mo><msub><mi mathvariant=\"normal\">لو</mi><mrow><mn>٥</mn></mrow></msub><mi mathvariant=\"normal\">س</mi></math> هي:",
+    "options": [
+     "ص = ٥^س",
+     "ص = س⁵",
+     "ص = لوس ٥",
+     "ص = ٥س"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "tf",
+    "level": 1,
+    "degree": 1,
+    "text": "منحنى الدالة ص = لو٢ س يمر بالنقطة (١، ٠)",
+    "html": "منحنى الدالة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ص</mi><mo>=</mo><msub><mi mathvariant=\"normal\">لو</mi><mrow><mn>٢</mn></mrow></msub><mi mathvariant=\"normal\">س</mi></math> يمر بالنقطة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>(</mo><mn>١</mn><mo>،</mo><mn>٠</mn><mo>)</mo></math>",
+    "answer": true
+   }
+  ]
+ },
+ {
+  "id": "g11a-s2-7-3b",
+  "track": "g11a",
+  "grade": "الصف الحادي عشر متقدم",
+  "unit": "الوحدة السابعة: المزيد من الدوال",
+  "lesson": "٧-٣ ب الدالة اللوغاريتمية: قوانين اللوغاريتمات",
+  "extra_objective": "أستطيع أن أستخدم قوانين الضرب والقسمة والقوة لتبسيط العبارات اللوغاريتمية، وأعبّر عن لوغاريتمات بدلالة لوغاريتمات معطاة.",
+  "criteria": "all",
+  "taxonomies": [
+   "604",
+   "605"
+  ],
+  "strategies": [
+   "4",
+   "8",
+   "1",
+   "9"
+  ],
+  "teaching_aids": [
+   "0",
+   "3",
+   "5",
+   "6"
+  ],
+  "concepts_html": "<p><b>قوانين اللوغاريتمات (س، ص &gt; ٠ ، أ &gt; ٠ ، أ ≠ ١)</b></p><ul><li>قانون الضرب: لو<sub>أ</sub> (س ص) = لو<sub>أ</sub> س + لو<sub>أ</sub> ص</li><li>قانون القسمة: لو<sub>أ</sub> <sup>س</sup>⁄<sub>ص</sub> = لو<sub>أ</sub> س − لو<sub>أ</sub> ص</li><li>قانون القوة: لو<sub>أ</sub> س<sup>م</sup> = م لو<sub>أ</sub> س</li><li>قانون المساواة: إذا كان لو<sub>أ</sub> س = لو<sub>أ</sub> ص فإن س = ص</li></ul><p><b>نتائج مهمة</b></p><ul><li>لو<sub>أ</sub> <sup>١</sup>⁄<sub>س</sub> = −لو<sub>أ</sub> س</li><li>لو<sub>أ</sub> √<span style=\"text-decoration:overline\">س</span> = <sup>١</sup>⁄<sub>٢</sub> لو<sub>أ</sub> س</li></ul><p><b>أخطاء شائعة:</b></p><ul><li>✗ لو<sub>أ</sub> (س + ص) = لو<sub>أ</sub> س + لو<sub>أ</sub> ص ← لا يوجد قانون لجمع ما داخل اللوغاريتم</li><li>✗ <sup>لو<sub>أ</sub> س</sup>⁄<sub>لو<sub>أ</sub> ص</sub> = لو<sub>أ</sub> <sup>س</sup>⁄<sub>ص</sub> ← قانون القسمة للفرق وليس لخارج القسمة</li><li>✗ (لو<sub>أ</sub> س)<sup>٢</sup> = ٢ لو<sub>أ</sub> س ← قانون القوة للأس على س نفسها</li></ul>",
+  "warmup_html": "<p><b>التعلم القبلي:</b> بسّط: ٢<sup>٣</sup> × ٢<sup>٤</sup> ، <sup>٥<sup>٦</sup></sup>⁄<sub>٥<sup>٢</sup></sub> ، (٣<sup>٢</sup>)<sup>٤</sup> <i>(الإجابة: ٢<sup>٧</sup> ، ٥<sup>٤</sup> ، ٣<sup>٨</sup>)</i></p><p><b>التمهيد:</b> «اللوغاريتم أس، فهل لقوانين الأسس قوانين مقابلة في اللوغاريتمات؟» ⟵ احسب لو<sub>٢</sub> (٤ × ٨) ثم لو<sub>٢</sub> ٤ + لو<sub>٢</sub> ٨ وقارن: ٥ = ٢ + ٣</p>",
+  "procedures_html": "<table border='1' cellpadding='6' style='border-collapse:collapse;width:100%'><tr><th>المرحلة والزمن</th><th>دور المعلم</th><th>دور الطالب</th><th>الاستراتيجية</th></tr><tr><td>تمهيد (٥ د)</td><td>يطرح سؤال التعلم القبلي والتمهيد</td><td>يجيب ويتوقع</td><td>العصف الذهني</td></tr><tr><td>استكشاف (٧ د)</td><td>ينفّذ «استكشف ٤»: يحسب الطلاب أزواجًا مثل لو<sub>٣</sub> (٣ × ٣) و لو<sub>٣</sub> ٣ + لو<sub>٣</sub> ٣، ويستنتجون قوانين الضرب والقسمة والقوة بأنفسهم</td><td>يلاحظ ويستنتج القاعدة</td><td>التعلم بالاكتشاف</td></tr><tr><td>نمذجة: مثال ١ (٦ د)</td><td>اكتب كل عبارة في صورة لوغاريتم واحد: أ) لو<sub>٥</sub> ٤ + لو<sub>٥</sub> ٣ ب) ٢ لو<sub>٣</sub> ٦ − لو<sub>٣</sub> ٤<br>أ) لو<sub>٥</sub> ٤ + لو<sub>٥</sub> ٣ = لو<sub>٥</sub> (٤ × ٣) = لو<sub>٥</sub> ١٢ <i>(قانون الضرب)</i><br>ب) ٢ لو<sub>٣</sub> ٦ = لو<sub>٣</sub> ٦<sup>٢</sup> = لو<sub>٣</sub> ٣٦ <i>(قانون القوة)</i><br>لو<sub>٣</sub> ٣٦ − لو<sub>٣</sub> ٤ = لو<sub>٣</sub> ٩ = ٢ <i>(قانون القسمة ثم ٩ = ٣<sup>٢</sup>)</i></td><td>يدوّن الخطوة وسببها</td><td>النمذجة</td></tr><tr><td>نمذجة: مثال ٢ (٦ د)</td><td>إذا كان لو<sub>أ</sub> ٢ = م ، لو<sub>أ</sub> ٣ = ن فعبّر عن لو<sub>أ</sub> ٧٢ بدلالة م ، ن<br>٧٢ = ٢<sup>٣</sup> × ٣<sup>٢</sup> <i>(حلّل إلى عوامل أولية)</i><br>لو<sub>أ</sub> ٧٢ = لو<sub>أ</sub> ٢<sup>٣</sup> + لو<sub>أ</sub> ٣<sup>٢</sup> <i>(قانون الضرب)</i><br>= ٣ لو<sub>أ</sub> ٢ + ٢ لو<sub>أ</sub> ٣ = ٣م + ٢ن <i>(قانون القوة)</i></td><td>يدوّن الخطوة وسببها</td><td>النمذجة</td></tr><tr><td>تطبيق (١١ د)</td><td><b>تمرين ١:</b> بسّط: أ) لو<sub>٢</sub> ٤٠ − لو<sub>٢</sub> ٥ ب) لو<sub>٦</sub> ٤ + لو<sub>٦</sub> ٩ جـ) ٣ لو<sub>٤</sub> ٢ + لو<sub>٤</sub> ٨ <i>(الإجابة: أ) ٣ ب) ٢ جـ) ٣)</i><br><b>تمرين ٢:</b> إذا كان لو<sub>أ</sub> س = ٢ ، لو<sub>أ</sub> ص = ٥ فأوجد: أ) لو<sub>أ</sub> (س<sup>٣</sup> ص) ب) لو<sub>أ</sub> <sup>س<sup>٢</sup></sup>⁄<sub>ص</sub> <i>(الإجابة: أ) ١١ ب) −١)</i></td><td>يحل ثنائيًا ويصحح مع زميله</td><td>التعلم التعاوني والمتمايز</td></tr><tr><td>غلق (٥ د)</td><td>يلخص القواعد والأخطاء الشائعة</td><td>يجيب تذكرة الخروج</td><td>—</td></tr></table>",
+  "formative_html": "<p><b>نشاط فردي/ثنائي:</b> بسّط <sup>لو<sub>٣</sub> ٢٧</sup>⁄<sub>لو<sub>٣</sub> <sup>١</sup>⁄<sub>٩</sub></sub> <i>(الإجابة: <sup>−٣</sup>⁄<sub>٢</sub>)</i></p><p><b>نشاط علاجي للمتعثرين:</b> قيمة لو<sub>٣</sub> ٥٤ − لو<sub>٣</sub> ٢ تساوي: ٣ / ٢٧ / ٥٢ / ٢ <i>(تلميح: قانون القسمة: ٥٤ ÷ ٢ = ٢٧ = ٣<sup>٣</sup>)</i></p><p><b>سؤال قدرات عليا للمتميزين:</b> اكتب ٢ + لو<sub>٣</sub> ٥ في صورة لوغاريتم واحد للأساس ٣ <i>(الإجابة: لو<sub>٣</sub> ٤٥)</i></p>",
+  "final_html": "<p><b>تذكرة خروج:</b> المقدار لو<sub>أ</sub> <sup>س<sup>٢</sup></sup>⁄<sub>ص</sub> يساوي:</p><p>⬭ ٢ لو<sub>أ</sub> س − لو<sub>أ</sub> ص<br>⬭ <sup>٢ لو<sub>أ</sub> س</sup>⁄<sub>لو<sub>أ</sub> ص</sub><br>⬭ ٢ لو<sub>أ</sub> س + لو<sub>أ</sub> ص<br>⬭ لو<sub>أ</sub> س<sup>٢</sup> × لو<sub>أ</sub> ص</p><p><b>الواجب:</b> واجب إلكتروني على منصة نور، ومراجعة الدرس وبنك أسئلته على منصة «إمبراطورية الرياضيات».</p>",
+  "homework": [
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "إذا كان لوأ ٢ = م فإن لوأ ٨ يساوي:",
+    "html": "إذا كان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msub><mi mathvariant=\"normal\">لو</mi><mrow><mi mathvariant=\"normal\">أ</mi></mrow></msub><mn>٢</mn><mo>=</mo><mi mathvariant=\"normal\">م</mi></math> فإن <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msub><mi mathvariant=\"normal\">لو</mi><mrow><mi mathvariant=\"normal\">أ</mi></mrow></msub><mn>٨</mn></math> يساوي:",
+    "options": [
+     "٣م",
+     "م³",
+     "٤م",
+     "م + ٣"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "إذا كان لوأ ٢ = م و لوأ ٣ = ن فإن لوأ ١٢ يساوي:",
+    "html": "إذا كان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msub><mi mathvariant=\"normal\">لو</mi><mrow><mi mathvariant=\"normal\">أ</mi></mrow></msub><mn>٢</mn><mo>=</mo><mi mathvariant=\"normal\">م</mi></math> و <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msub><mi mathvariant=\"normal\">لو</mi><mrow><mi mathvariant=\"normal\">أ</mi></mrow></msub><mn>٣</mn><mo>=</mo><mi mathvariant=\"normal\">ن</mi></math> فإن <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msub><mi mathvariant=\"normal\">لو</mi><mrow><mi mathvariant=\"normal\">أ</mi></mrow></msub><mn>١٢</mn></math> يساوي:",
+    "options": [
+     "٢م + ن",
+     "م + ٢ن",
+     "٢م ن",
+     "م² + ن"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "إذا كان لوأ ٢ = م و لوأ ٣ = ن فإن لوأ ١٨ يساوي:",
+    "html": "إذا كان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msub><mi mathvariant=\"normal\">لو</mi><mrow><mi mathvariant=\"normal\">أ</mi></mrow></msub><mn>٢</mn><mo>=</mo><mi mathvariant=\"normal\">م</mi></math> و <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msub><mi mathvariant=\"normal\">لو</mi><mrow><mi mathvariant=\"normal\">أ</mi></mrow></msub><mn>٣</mn><mo>=</mo><mi mathvariant=\"normal\">ن</mi></math> فإن <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msub><mi mathvariant=\"normal\">لو</mi><mrow><mi mathvariant=\"normal\">أ</mi></mrow></msub><mn>١٨</mn></math> يساوي:",
+    "options": [
+     "م + ٢ن",
+     "٢م + ن",
+     "م ن²",
+     "٣م + ن"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "قيمة لو٢ √٣٢ تساوي:",
+    "html": "قيمة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msub><mi mathvariant=\"normal\">لو</mi><mrow><mn>٢</mn></mrow></msub><msqrt><mn>٣٢</mn></msqrt></math> تساوي:",
+    "options": [
+     "٥/٢",
+     "٥",
+     "٢/٥",
+     "١٦"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "قيمة لو٣ √(١/٣) تساوي:",
+    "html": "قيمة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msub><mi mathvariant=\"normal\">لو</mi><mrow><mn>٣</mn></mrow></msub><msqrt><mfrac><mrow><mn>١</mn></mrow><mrow><mn>٣</mn></mrow></mfrac></msqrt></math> تساوي:",
+    "options": [
+     "−١/٢",
+     "١/٢",
+     "−٢",
+     "٢"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "tf",
+    "level": 2,
+    "degree": 1,
+    "text": "لوأ ١/س = −لوأ س حيث س > ٠",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msub><mi mathvariant=\"normal\">لو</mi><mrow><mi mathvariant=\"normal\">أ</mi></mrow></msub><mfrac><mrow><mn>١</mn></mrow><mrow><mi mathvariant=\"normal\">س</mi></mrow></mfrac><mo>=</mo><mo>−</mo><msub><mi mathvariant=\"normal\">لو</mi><mrow><mi mathvariant=\"normal\">أ</mi></mrow></msub><mi mathvariant=\"normal\">س</mi></math> حيث <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi><mo>&gt;</mo><mn>٠</mn></math>",
+    "answer": true
+   },
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "قيمة لو٥ ١٢٥ + لو٥ ١/٥ تساوي:",
+    "html": "قيمة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msub><mi mathvariant=\"normal\">لو</mi><mrow><mn>٥</mn></mrow></msub><mn>١٢٥</mn><mo>+</mo><msub><mi mathvariant=\"normal\">لو</mi><mrow><mn>٥</mn></mrow></msub><mfrac><mrow><mn>١</mn></mrow><mrow><mn>٥</mn></mrow></mfrac></math> تساوي:",
+    "options": [
+     "٢",
+     "٣",
+     "٤",
+     "٢٥"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "إذا كان لوأ س = ٣ و لوأ ص = ٢ فإن لوأ (س² ص³) يساوي:",
+    "html": "إذا كان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msub><mi mathvariant=\"normal\">لو</mi><mrow><mi mathvariant=\"normal\">أ</mi></mrow></msub><mi mathvariant=\"normal\">س</mi><mo>=</mo><mn>٣</mn></math> و <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msub><mi mathvariant=\"normal\">لو</mi><mrow><mi mathvariant=\"normal\">أ</mi></mrow></msub><mi mathvariant=\"normal\">ص</mi><mo>=</mo><mn>٢</mn></math> فإن <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msub><mi mathvariant=\"normal\">لو</mi><mrow><mi mathvariant=\"normal\">أ</mi></mrow></msub><mo>(</mo><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٢</mn></mrow></msup><msup><mi mathvariant=\"normal\">ص</mi><mrow><mn>٣</mn></mrow></msup><mo>)</mo></math> يساوي:",
+    "options": [
+     "١٢",
+     "٣٦",
+     "١٣",
+     "٦"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "إذا كان لوأ س = ٣ و لوأ ص = ٢ فإن لوأ س/ص² يساوي:",
+    "html": "إذا كان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msub><mi mathvariant=\"normal\">لو</mi><mrow><mi mathvariant=\"normal\">أ</mi></mrow></msub><mi mathvariant=\"normal\">س</mi><mo>=</mo><mn>٣</mn></math> و <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msub><mi mathvariant=\"normal\">لو</mi><mrow><mi mathvariant=\"normal\">أ</mi></mrow></msub><mi mathvariant=\"normal\">ص</mi><mo>=</mo><mn>٢</mn></math> فإن <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msub><mi mathvariant=\"normal\">لو</mi><mrow><mi mathvariant=\"normal\">أ</mi></mrow></msub><mfrac><mrow><mi mathvariant=\"normal\">س</mi></mrow><mrow><msup><mi mathvariant=\"normal\">ص</mi><mrow><mn>٢</mn></mrow></msup></mrow></mfrac></math> يساوي:",
+    "options": [
+     "−١",
+     "٣/٤",
+     "١",
+     "−١/٢"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "tf",
+    "level": 1,
+    "degree": 1,
+    "text": "لو١٠ ١٠٠ − لو١٠ ١٠ = لو١٠ ٩٠",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msub><mi mathvariant=\"normal\">لو</mi><mrow><mn>١٠</mn></mrow></msub><mn>١٠٠</mn><mo>−</mo><msub><mi mathvariant=\"normal\">لو</mi><mrow><mn>١٠</mn></mrow></msub><mn>١٠</mn><mo>=</mo><msub><mi mathvariant=\"normal\">لو</mi><mrow><mn>١٠</mn></mrow></msub><mn>٩٠</mn></math>",
+    "answer": false
+   },
+   {
+    "type": "tf",
+    "level": 1,
+    "degree": 1,
+    "text": "لوأ (س ص) = لوأ س + لوأ ص حيث س، ص > ٠",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msub><mi mathvariant=\"normal\">لو</mi><mrow><mi mathvariant=\"normal\">أ</mi></mrow></msub><mo>(</mo><mi mathvariant=\"normal\">س</mi><mi mathvariant=\"normal\">ص</mi><mo>)</mo><mo>=</mo><msub><mi mathvariant=\"normal\">لو</mi><mrow><mi mathvariant=\"normal\">أ</mi></mrow></msub><mi mathvariant=\"normal\">س</mi><mo>+</mo><msub><mi mathvariant=\"normal\">لو</mi><mrow><mi mathvariant=\"normal\">أ</mi></mrow></msub><mi mathvariant=\"normal\">ص</mi></math> حيث <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi><mo>،</mo><mi mathvariant=\"normal\">ص</mi><mo>&gt;</mo><mn>٠</mn></math>",
+    "answer": true
+   },
+   {
+    "type": "tf",
+    "level": 2,
+    "degree": 1,
+    "text": "لوأ (س + ص) = لوأ س + لوأ ص",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msub><mi mathvariant=\"normal\">لو</mi><mrow><mi mathvariant=\"normal\">أ</mi></mrow></msub><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>+</mo><mi mathvariant=\"normal\">ص</mi><mo>)</mo><mo>=</mo><msub><mi mathvariant=\"normal\">لو</mi><mrow><mi mathvariant=\"normal\">أ</mi></mrow></msub><mi mathvariant=\"normal\">س</mi><mo>+</mo><msub><mi mathvariant=\"normal\">لو</mi><mrow><mi mathvariant=\"normal\">أ</mi></mrow></msub><mi mathvariant=\"normal\">ص</mi></math>",
+    "answer": false
+   },
+   {
+    "type": "tf",
+    "level": 2,
+    "degree": 1,
+    "text": "(لوأ س)/(لوأ ص) = لوأ س/ص",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mfrac><mrow><msub><mi mathvariant=\"normal\">لو</mi><mrow><mi mathvariant=\"normal\">أ</mi></mrow></msub><mi mathvariant=\"normal\">س</mi></mrow><mrow><msub><mi mathvariant=\"normal\">لو</mi><mrow><mi mathvariant=\"normal\">أ</mi></mrow></msub><mi mathvariant=\"normal\">ص</mi></mrow></mfrac><mo>=</mo><msub><mi mathvariant=\"normal\">لو</mi><mrow><mi mathvariant=\"normal\">أ</mi></mrow></msub><mfrac><mrow><mi mathvariant=\"normal\">س</mi></mrow><mrow><mi mathvariant=\"normal\">ص</mi></mrow></mfrac></math>",
+    "answer": false
+   }
+  ]
+ },
+ {
+  "id": "g11a-s2-7-3c",
+  "track": "g11a",
+  "grade": "الصف الحادي عشر متقدم",
+  "unit": "الوحدة السابعة: المزيد من الدوال",
+  "lesson": "٧-٣ جـ الدالة اللوغاريتمية: اللوغاريتم الاعتيادي (للأساس ١٠)",
+  "extra_objective": "أستطيع أن أحوّل بين الصورة الأسية للأساس ١٠ والصورة اللوغاريتمية، وأستخدم الحاسبة لإيجاد قيمة اللوغاريتم الاعتيادي، وأحل معادلات بسيطة مقرّبًا الناتج.",
+  "criteria": "all",
+  "taxonomies": [
+   "604",
+   "605"
+  ],
+  "strategies": [
+   "4",
+   "8",
+   "1",
+   "9"
+  ],
+  "teaching_aids": [
+   "0",
+   "3",
+   "5",
+   "6"
+  ],
+  "concepts_html": "<p><b>اللوغاريتم الاعتيادي</b></p><ul><li>لو<sub>١٠</sub> س يُكتب لو س دون كتابة الأساس</li><li>ص = ١٠<sup>س</sup> ⟸ س = لو ص</li><li>لو ١٠ = ١ ، لو ١ = ٠ ، لو ١٠<sup>س</sup> = س ، ١٠<sup>لو س</sup> = س</li></ul><p><b>منحنيا ص = لو س و ص = ١٠<sup>س</sup></b></p><ul><li>كل منهما انعكاس للآخر حول المستقيم ص = س، فكل منهما دالة عكسية للأخرى</li><li>منحنى ص = لو س يمر بالنقطة (١، ٠)، ومجاله س &gt; ٠</li></ul><p><b>استخدام الحاسبة</b></p><ul><li>مفتاح لو (log) يعطي اللوغاريتم الاعتيادي، ونقرّب الناتج عادة إلى ٣ أرقام معنوية</li></ul><p><b>أخطاء شائعة:</b></p><ul><li>✗ لو ١٠ = ١٠ ← الصحيح: لو ١٠ = ١</li><li>✗ لو (−١٠٠) = −٢ ← الصحيح: غير معرّف</li><li>✗ التقريب إلى ٣ منازل عشرية بدل ٣ أرقام معنوية: ١٫٧٦٣٤ ≈ ١٫٧٦ وليس ١٫٧٦٣</li></ul>",
+  "warmup_html": "<p><b>التعلم القبلي:</b> أكمل: ١٠<sup>?</sup> = ١٠٠٠ ، ١٠<sup>?</sup> = ٠٫٠١ ، ١٠<sup>?</sup> = ١ <i>(الإجابة: ٣ ، −٢ ، ٠)</i></p><p><b>التمهيد:</b> «مقياس ريختر للزلازل مبني على قوى العدد ١٠: زلزال قوته ٦ أقوى ١٠ مرات من زلزال قوته ٥.» ⟵ اللوغاريتم للأساس ١٠ هو أداة هذه المقاييس</p>",
+  "procedures_html": "<table border='1' cellpadding='6' style='border-collapse:collapse;width:100%'><tr><th>المرحلة والزمن</th><th>دور المعلم</th><th>دور الطالب</th><th>الاستراتيجية</th></tr><tr><td>تمهيد (٥ د)</td><td>يطرح سؤال التعلم القبلي والتمهيد</td><td>يجيب ويتوقع</td><td>العصف الذهني</td></tr><tr><td>استكشاف (٧ د)</td><td>ينفّذ «استكشف ٥»: يملأ الطلاب جدول لو ٠٫٠١ ، لو ٠٫١ ، … ، لو ١٠٠٠ دون حاسبة، ويكتشفون أن لو ١٠<sup>س</sup> = س</td><td>يلاحظ ويستنتج القاعدة</td><td>التعلم بالاكتشاف</td></tr><tr><td>نمذجة: مثال ١ (٦ د)</td><td>أوجد دون استخدام الحاسبة: أ) لو ١٠٠٠٠ ب) لو ٠٫٠٠١ جـ) لو (١٠٠ √<span style=\"text-decoration:overline\">١٠</span>)<br>لو ١٠٠٠٠ = لو ١٠<sup>٤</sup> = ٤ <i>(اكتب العدد قوة للعدد ١٠)</i><br>لو ٠٫٠٠١ = لو ١٠<sup>−٣</sup> = −٣<br>١٠٠ √<span style=\"text-decoration:overline\">١٠</span> = ١٠<sup>٢</sup> × ١٠<sup>٠٫٥</sup> = ١٠<sup>٢٫٥</sup> ⟸ لو (١٠٠ √<span style=\"text-decoration:overline\">١٠</span>) = ٢٫٥ <i>(قوانين الأسس)</i></td><td>يدوّن الخطوة وسببها</td><td>النمذجة</td></tr><tr><td>نمذجة: مثال ٢ (٦ د)</td><td>أ) حل ١٠<sup>س</sup> = ٧٢ مقربًا الناتج إلى ٣ أرقام معنوية. ب) حل لو س = ٢٫٤<br>أ) ١٠<sup>س</sup> = ٧٢ ⟸ س = لو ٧٢ <i>(نحوّل إلى الصورة اللوغاريتمية)</i><br>س ≈ ١٫٨٦ <i>(باستخدام الحاسبة)</i><br>ب) لو س = ٢٫٤ ⟸ س = ١٠<sup>٢٫٤</sup> ≈ ٢٥١ <i>(نحوّل إلى الصورة الأسية)</i></td><td>يدوّن الخطوة وسببها</td><td>النمذجة</td></tr><tr><td>تطبيق (١١ د)</td><td><b>تمرين ١:</b> أوجد دون حاسبة: أ) لو ١٠٠٠٠٠ ب) لو ٠٫١ جـ) لو √<span style=\"text-decoration:overline\">١٠٠٠</span> <i>(الإجابة: أ) ٥ ب) −١ جـ) ١٫٥)</i><br><b>تمرين ٢:</b> حل مقربًا إلى ٣ أرقام معنوية: أ) ١٠<sup>س</sup> = ٤٥ ب) لو س = ٠٫٨ <i>(الإجابة: أ) س ≈ ١٫٦٥ ب) س ≈ ٦٫٣١)</i></td><td>يحل ثنائيًا ويصحح مع زميله</td><td>التعلم التعاوني والمتمايز</td></tr><tr><td>غلق (٥ د)</td><td>يلخص القواعد والأخطاء الشائعة</td><td>يجيب تذكرة الخروج</td><td>—</td></tr></table>",
+  "formative_html": "<p><b>نشاط فردي/ثنائي:</b> أوجد الدالة العكسية للدالة د(س) = ١٠<sup>س</sup> + ٢ <i>(الإجابة: د<sup>−١</sup>(س) = لو (س − ٢) حيث س &gt; ٢)</i></p><p><b>نشاط علاجي للمتعثرين:</b> قيمة لو ٠٫٠٠١ تساوي: −٣ / ٣ / −٤ / ٠٫٠٠١ <i>(تلميح: ٠٫٠٠١ = ١٠<sup>−٣</sup>)</i></p><p><b>سؤال قدرات عليا للمتميزين:</b> إذا علمت أن لو ٢ ≈ ٠٫٣٠١ فأوجد لو ٥ دون حاسبة <i>(الإجابة: لو ٥ = لو ١٠ − لو ٢ ≈ ٠٫٦٩٩)</i></p>",
+  "final_html": "<p><b>تذكرة خروج:</b> الصورة الأسية للمعادلة لو س = ٢٫١ هي:</p><p>⬭ س = ١٠<sup>٢٫١</sup><br>⬭ س = ٢٫١<sup>١٠</sup><br>⬭ ١٠ = س<sup>٢٫١</sup><br>⬭ س = ٢١</p><p><b>الواجب:</b> واجب إلكتروني على منصة نور، ومراجعة الدرس وبنك أسئلته على منصة «إمبراطورية الرياضيات».</p>",
+  "homework": [
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "قيمة لو ٠٫٠٠١ تساوي:",
+    "html": "قيمة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">لو</mi><mn>٠٫٠٠١</mn></math> تساوي:",
+    "options": [
+     "−٣",
+     "٣",
+     "−٤",
+     "٠٫٠٠١"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "قيمة لو (١٠ √١٠) تساوي:",
+    "html": "قيمة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">لو</mi><mo>(</mo><mn>١٠</mn><msqrt><mn>١٠</mn></msqrt><mo>)</mo></math> تساوي:",
+    "options": [
+     "٣/٢",
+     "١٠",
+     "١/٢",
+     "٢"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "tf",
+    "level": 1,
+    "degree": 1,
+    "text": "لو ١ = ٠",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">لو</mi><mn>١</mn><mo>=</mo><mn>٠</mn></math>",
+    "answer": true
+   },
+   {
+    "type": "tf",
+    "level": 1,
+    "degree": 1,
+    "text": "لو ١٠ = ١٠",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">لو</mi><mn>١٠</mn><mo>=</mo><mn>١٠</mn></math>",
+    "answer": false
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "قيمة ١٠^(لو ٧) تساوي:",
+    "html": "قيمة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msup><mn>١٠</mn><mrow><mi mathvariant=\"normal\">لو</mi><mn>٧</mn></mrow></msup></math> تساوي:",
+    "options": [
+     "٧",
+     "١٠",
+     "٧٠",
+     "لو ٧"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "قيمة لو ١٠^٣٫٥ تساوي:",
+    "html": "قيمة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">لو</mi><msup><mn>١٠</mn><mrow><mn>٣٫٥</mn></mrow></msup></math> تساوي:",
+    "options": [
+     "٣٫٥",
+     "٣٥",
+     "١٠",
+     "٠٫٣٥"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "الصورة اللوغاريتمية للمعادلة ١٠² = ١٠٠ هي:",
+    "html": "الصورة اللوغاريتمية للمعادلة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msup><mn>١٠</mn><mrow><mn>٢</mn></mrow></msup><mo>=</mo><mn>١٠٠</mn></math> هي:",
+    "options": [
+     "لو ١٠٠ = ٢",
+     "لو ٢ = ١٠٠",
+     "لو ١٠ = ٢",
+     "لو ١٠٠ = ١٠"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "حل المعادلة ١٠^س = ٥٢ مقرّبًا إلى ٣ أرقام معنوية هو:",
+    "html": "حل المعادلة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msup><mn>١٠</mn><mrow><mi mathvariant=\"normal\">س</mi></mrow></msup><mo>=</mo><mn>٥٢</mn></math> مقرّبًا إلى <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>٣</mo></math> أرقام معنوية هو:",
+    "options": [
+     "١٫٧٢",
+     "٠٫٧١٦",
+     "٥٫٢٠",
+     "١٧٫٢"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "حل المعادلة لو س = ١٫٨٨ مقرّبًا إلى ٣ أرقام معنوية هو:",
+    "html": "حل المعادلة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">لو</mi><mi mathvariant=\"normal\">س</mi><mo>=</mo><mn>١٫٨٨</mn></math> مقرّبًا إلى <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>٣</mo></math> أرقام معنوية هو:",
+    "options": [
+     "٧٥٫٩",
+     "١٨٫٨",
+     "٦٫٥٥",
+     "٠٫٢٧٤"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "مجال الدالة د(س) = لو (٢س − ٤) هو:",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">مجال</mi></math> الدالة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">د</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>)</mo><mo>=</mo><mi mathvariant=\"normal\">لو</mi><mo>(</mo><mn>٢</mn><mi mathvariant=\"normal\">س</mi><mo>−</mo><mn>٤</mn><mo>)</mo></math> هو:",
+    "options": [
+     "س > ٢",
+     "س > ٤",
+     "س ≥ ٢",
+     "س > ٠"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "tf",
+    "level": 1,
+    "degree": 1,
+    "text": "منحنى الدالة ص = لو س هو انعكاس منحنى الدالة ص = ١٠^س حول المستقيم ص = س",
+    "html": "منحنى الدالة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ص</mi><mo>=</mo><mi mathvariant=\"normal\">لو</mi><mi mathvariant=\"normal\">س</mi></math> هو انعكاس منحنى الدالة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ص</mi><mo>=</mo><msup><mn>١٠</mn><mrow><mi mathvariant=\"normal\">س</mi></mrow></msup></math> حول المستقيم <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ص</mi><mo>=</mo><mi mathvariant=\"normal\">س</mi></math>",
+    "answer": true
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "إذا علمت أن لو ٢ ≈ ٠٫٣٠١ فإن لو ٢٠ تساوي تقريبًا:",
+    "html": "إذا علمت أن <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">لو</mi><mn>٢</mn><mo>≈</mo><mn>٠٫٣٠١</mn></math> فإن <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">لو</mi><mn>٢٠</mn></math> تساوي تقريبًا:",
+    "options": [
+     "١٫٣٠١",
+     "٠٫٦٠٢",
+     "٣٫٠١",
+     "٠٫٠٣٠١"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "tf",
+    "level": 1,
+    "degree": 1,
+    "text": "لو (−١٠٠) = −٢",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">لو</mi><mo>(</mo><mo>−</mo><mn>١٠٠</mn><mo>)</mo><mo>=</mo><mo>−</mo><mn>٢</mn></math>",
+    "answer": false
+   }
+  ]
+ },
+ {
+  "id": "g11a-s2-7-3d",
+  "track": "g11a",
+  "grade": "الصف الحادي عشر متقدم",
+  "unit": "الوحدة السابعة: المزيد من الدوال",
+  "lesson": "٧-٣ د الدالة اللوغاريتمية: اللوغاريتم الطبيعي (للأساس هـ)",
+  "extra_objective": "أستطيع أن أتعرف العدد هـ والدالة الأسية الطبيعية واللوغاريتم الطبيعي، وأستخدم العلاقة بينهما لحل معادلات بسيطة وكتابة الإجابة بدلالة لط.",
+  "criteria": "all",
+  "taxonomies": [
+   "604",
+   "605"
+  ],
+  "strategies": [
+   "4",
+   "8",
+   "1",
+   "9"
+  ],
+  "teaching_aids": [
+   "0",
+   "3",
+   "5",
+   "6"
+  ],
+  "concepts_html": "<p><b>العدد هـ والدالة الأسية الطبيعية</b></p><ul><li>هـ عدد غير نسبي، هـ ≈ ٢٫٧١٨ ، ويُسمّى العدد النيبيري</li><li>الدالة ص = هـ<sup>س</sup> تُسمّى الدالة الأسية الطبيعية</li></ul><p><b>اللوغاريتم الطبيعي</b></p><ul><li>لو<sub>هـ</sub> س يُكتب لط س</li><li>ص = هـ<sup>س</sup> ⟸ س = لط ص حيث ص &gt; ٠</li><li>لط هـ = ١ ، لط ١ = ٠ ، لط هـ<sup>س</sup> = س ، هـ<sup>لط س</sup> = س</li></ul><p><b>المنحنى والقوانين</b></p><ul><li>منحنى ص = لط س انعكاس منحنى ص = هـ<sup>س</sup> حول المستقيم ص = س</li><li>جميع قوانين اللوغاريتمات (الضرب والقسمة والقوة) تنطبق على لط</li></ul><p><b>أخطاء شائعة:</b></p><ul><li>✗ لط (س + ص) = لط س + لط ص ← لا يوجد قانون للجمع داخل اللوغاريتم</li><li>✗ هـ<sup>لط ٥ + لط ٢</sup> = ٧ ← الصحيح: هـ<sup>لط ١٠</sup> = ١٠</li><li>✗ لط (−٢) قيمة سالبة ← الصحيح: غير معرّف</li></ul>",
+  "warmup_html": "<p><b>التعلم القبلي:</b> إذا كان لو<sub>أ</sub> ص = س فاكتب ص بدلالة أ ، س. ثم بسّط لو<sub>٣</sub> ٣<sup>٧</sup> <i>(الإجابة: ص = أ<sup>س</sup> ، ٧)</i></p><p><b>التمهيد:</b> «بنك يضيف الفائدة باستمرار: المقدار (١ + <sup>١</sup>⁄<sub>ن</sub>)<sup>ن</sup> يقترب من ٢٫٧١٨ كلما كبرت ن.» ⟵ هذا هو العدد هـ</p>",
+  "procedures_html": "<table border='1' cellpadding='6' style='border-collapse:collapse;width:100%'><tr><th>المرحلة والزمن</th><th>دور المعلم</th><th>دور الطالب</th><th>الاستراتيجية</th></tr><tr><td>تمهيد (٥ د)</td><td>يطرح سؤال التعلم القبلي والتمهيد</td><td>يجيب ويتوقع</td><td>العصف الذهني</td></tr><tr><td>استكشاف (٧ د)</td><td>يحسب الطلاب بالحاسبة (١ + <sup>١</sup>⁄<sub>ن</sub>)<sup>ن</sup> عند ن = ١٠ ، ١٠٠ ، ١٠٠٠ ، ١٠٠٠٠ ويلاحظون اقترابه من هـ، ثم يقارنون منحنيي ص = هـ<sup>س</sup> و ص = لط س</td><td>يلاحظ ويستنتج القاعدة</td><td>التعلم بالاكتشاف</td></tr><tr><td>نمذجة: مثال ١ (٦ د)</td><td>أوجد دون استخدام الحاسبة: أ) هـ<sup>لط ٤</sup> ب) لط هـ<sup>٣</sup> جـ) ٢هـ<sup>لط ٥</sup><br>هـ<sup>لط ٤</sup> = ٤ <i>(هـ<sup>لط س</sup> = س)</i><br>لط هـ<sup>٣</sup> = ٣ <i>(لط هـ<sup>س</sup> = س)</i><br>٢هـ<sup>لط ٥</sup> = ٢ × ٥ = ١٠</td><td>يدوّن الخطوة وسببها</td><td>النمذجة</td></tr><tr><td>نمذجة: مثال ٢ (٦ د)</td><td>حل المعادلة هـ<sup>٢س − ١</sup> = ٩، واكتب الحل بدلالة لط ثم مقربًا إلى ٣ أرقام معنوية<br>٢س − ١ = لط ٩ <i>(خذ لط للطرفين)</i><br>س = <sup>لط ٩ + ١</sup>⁄<sub>٢</sub> <i>(الحل الدقيق)</i><br>س ≈ ١٫٦٠ <i>(باستخدام الحاسبة)</i></td><td>يدوّن الخطوة وسببها</td><td>النمذجة</td></tr><tr><td>تطبيق (١١ د)</td><td><b>تمرين ١:</b> أوجد مقربًا إلى ٣ أرقام معنوية: أ) هـ<sup>١٫٥</sup> ب) لط ٧ <i>(الإجابة: أ) ٤٫٤٨ ب) ١٫٩٥)</i><br><b>تمرين ٢:</b> حل: أ) لط س = ٢ ب) هـ<sup>س</sup> = ١٥ <i>(الإجابة: أ) س = هـ<sup>٢</sup> ≈ ٧٫٣٩ ب) س = لط ١٥ ≈ ٢٫٧١)</i></td><td>يحل ثنائيًا ويصحح مع زميله</td><td>التعلم التعاوني والمتمايز</td></tr><tr><td>غلق (٥ د)</td><td>يلخص القواعد والأخطاء الشائعة</td><td>يجيب تذكرة الخروج</td><td>—</td></tr></table>",
+  "formative_html": "<p><b>نشاط فردي/ثنائي:</b> عبّر عن ص بدلالة س إذا كان لط ص = ٢ + لط س <i>(الإجابة: ص = هـ<sup>٢</sup> س)</i></p><p><b>نشاط علاجي للمتعثرين:</b> قيمة هـ<sup>لط ٥</sup> تساوي: ٥ / هـ<sup>٥</sup> / لط ٥ / ١ <i>(تلميح: هـ<sup>لط س</sup> = س)</i></p><p><b>سؤال قدرات عليا للمتميزين:</b> أوجد الدالة العكسية للدالة د(س) = ٥هـ<sup>س</sup> + ٢ <i>(الإجابة: د<sup>−١</sup>(س) = لط <sup>س − ٢</sup>⁄<sub>٥</sub> حيث س &gt; ٢)</i></p>",
+  "final_html": "<p><b>تذكرة خروج:</b> الصورة الأسية للمعادلة لط س = ٣ هي:</p><p>⬭ س = هـ<sup>٣</sup><br>⬭ س = ٣<sup>هـ</sup><br>⬭ س = ١٠<sup>٣</sup><br>⬭ هـ = س<sup>٣</sup></p><p><b>الواجب:</b> واجب إلكتروني على منصة نور، ومراجعة الدرس وبنك أسئلته على منصة «إمبراطورية الرياضيات».</p>",
+  "homework": [
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "القيمة التقريبية للعدد النيبيري هـ هي:",
+    "html": "القيمة التقريبية للعدد النيبيري <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">هـ</mi></math> هي:",
+    "options": [
+     "٢٫٧١٨",
+     "٣٫١٤٢",
+     "١٫٦١٨",
+     "٢٫٣٠٣"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "قيمة هـ^(لط ٥) تساوي:",
+    "html": "قيمة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msup><mi mathvariant=\"normal\">هـ</mi><mrow><mi mathvariant=\"normal\">لط</mi><mn>٥</mn></mrow></msup></math> تساوي:",
+    "options": [
+     "٥",
+     "هـ⁵",
+     "لط ٥",
+     "١"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "حل المعادلة لط هـ^(٢س) = ٩ هو:",
+    "html": "حل المعادلة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">لط</mi><msup><mi mathvariant=\"normal\">هـ</mi><mrow><mn>٢</mn><mi mathvariant=\"normal\">س</mi></mrow></msup><mo>=</mo><mn>٩</mn></math> هو:",
+    "options": [
+     "س = ٤٫٥",
+     "س = ٩",
+     "س = ١٨",
+     "س = ٣"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "tf",
+    "level": 1,
+    "degree": 1,
+    "text": "لط ١ = ٠",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">لط</mi><mn>١</mn><mo>=</mo><mn>٠</mn></math>",
+    "answer": true
+   },
+   {
+    "type": "tf",
+    "level": 1,
+    "degree": 1,
+    "text": "لط هـ = ١",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">لط</mi><mi mathvariant=\"normal\">هـ</mi><mo>=</mo><mn>١</mn></math>",
+    "answer": true
+   },
+   {
+    "type": "tf",
+    "level": 1,
+    "degree": 1,
+    "text": "المقدار لط (−٢) معرّف",
+    "html": "المقدار <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">لط</mi><mo>(</mo><mo>−</mo><mn>٢</mn><mo>)</mo></math> معرّف",
+    "answer": false
+   },
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "قيمة هـ² مقرّبة إلى ٣ أرقام معنوية هي:",
+    "html": "قيمة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msup><mi mathvariant=\"normal\">هـ</mi><mrow><mn>٢</mn></mrow></msup></math> مقرّبة إلى <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>٣</mo></math> أرقام معنوية هي:",
+    "options": [
+     "٧٫٣٩",
+     "٥٫٤٤",
+     "٤٫٠٠",
+     "٧٫٣٨"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "الصورة اللوغاريتمية للمعادلة هـ^س = ٧ هي:",
+    "html": "الصورة اللوغاريتمية للمعادلة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msup><mi mathvariant=\"normal\">هـ</mi><mrow><mi mathvariant=\"normal\">س</mi></mrow></msup><mo>=</mo><mn>٧</mn></math> هي:",
+    "options": [
+     "س = لط ٧",
+     "س = لو ٧",
+     "٧ = لط س",
+     "س = ٧ لط هـ"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "حل المعادلة هـ^س = ٢٠ مقرّبًا إلى ٣ أرقام معنوية هو:",
+    "html": "حل المعادلة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msup><mi mathvariant=\"normal\">هـ</mi><mrow><mi mathvariant=\"normal\">س</mi></mrow></msup><mo>=</mo><mn>٢٠</mn></math> مقرّبًا إلى <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>٣</mo></math> أرقام معنوية هو:",
+    "options": [
+     "٣٫٠٠",
+     "١٫٣٠",
+     "٧٫٣٦",
+     "٢٫٩٩"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "حل المعادلة لط س = ٢٫٧٦ مقرّبًا إلى ٣ أرقام معنوية هو:",
+    "html": "حل المعادلة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">لط</mi><mi mathvariant=\"normal\">س</mi><mo>=</mo><mn>٢٫٧٦</mn></math> مقرّبًا إلى <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>٣</mo></math> أرقام معنوية هو:",
+    "options": [
+     "١٥٫٨",
+     "١٫٠٢",
+     "٥٧٥",
+     "٧٫٥٠"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "قيمة هـ^(−لط ٢) تساوي:",
+    "html": "قيمة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msup><mi mathvariant=\"normal\">هـ</mi><mrow><mo>−</mo><mi mathvariant=\"normal\">لط</mi><mn>٢</mn></mrow></msup></math> تساوي:",
+    "options": [
+     "١/٢",
+     "−٢",
+     "٢",
+     "−١/٢"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "المقدار لط ٦ + لط ٥ − لط ٣ يساوي:",
+    "html": "المقدار <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">لط</mi><mn>٦</mn><mo>+</mo><mi mathvariant=\"normal\">لط</mi><mn>٥</mn><mo>−</mo><mi mathvariant=\"normal\">لط</mi><mn>٣</mn></math> يساوي:",
+    "options": [
+     "لط ١٠",
+     "لط ٨",
+     "لط ٢٧",
+     "لط ٣٣"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "tf",
+    "level": 1,
+    "degree": 1,
+    "text": "منحنى الدالة ص = لط س هو انعكاس منحنى الدالة ص = هـ^س حول المستقيم ص = س",
+    "html": "منحنى الدالة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ص</mi><mo>=</mo><mi mathvariant=\"normal\">لط</mi><mi mathvariant=\"normal\">س</mi></math> هو انعكاس منحنى الدالة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ص</mi><mo>=</mo><msup><mi mathvariant=\"normal\">هـ</mi><mrow><mi mathvariant=\"normal\">س</mi></mrow></msup></math> حول المستقيم <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ص</mi><mo>=</mo><mi mathvariant=\"normal\">س</mi></math>",
+    "answer": true
+   }
+  ]
+ },
+ {
+  "id": "g11a-s2-7-4",
+  "track": "g11a",
+  "grade": "الصف الحادي عشر متقدم",
+  "unit": "الوحدة السابعة: المزيد من الدوال",
+  "lesson": "٧-٤ حل المعادلات الأسية",
+  "extra_objective": "أستطيع أن أحل معادلات أسية لا يمكن توحيد أساساتها بأخذ اللوغاريتم للطرفين، وأحل معادلات أسية تؤول إلى معادلة تربيعية، وأقرّب الحل إلى ٣ أرقام معنوية.",
+  "criteria": "all",
+  "taxonomies": [
+   "604",
+   "605"
+  ],
+  "strategies": [
+   "4",
+   "8",
+   "1",
+   "9"
+  ],
+  "teaching_aids": [
+   "0",
+   "3",
+   "5",
+   "6"
+  ],
+  "concepts_html": "<p><b>طريقة الحل</b></p><ul><li>خذ اللوغاريتم (لو أو لط) للطرفين</li><li>استخدم قانون القوة لإنزال الأس: لو أ<sup>س</sup> = س لو أ</li><li>اجمع الحدود التي تحتوي على س في طرف واحد، ثم أخرج س عاملًا مشتركًا واقسم</li></ul><p><b>معادلات تؤول إلى معادلة تربيعية</b></p><ul><li>ضع ص = أ<sup>س</sup>، ولاحظ أن أ<sup>٢س</sup> = ص<sup>٢</sup> ، أ<sup>س + ١</sup> = أ ص</li><li>أ<sup>س</sup> &gt; ٠ دائمًا، فارفض أي قيمة سالبة أو صفرية لـ ص</li></ul><p><b>أخطاء شائعة:</b></p><ul><li>✗ <sup>لو ٧</sup>⁄<sub>لو ٥</sub> = لو ٧ − لو ٥ ← قانون القسمة لـ لو <sup>٧</sup>⁄<sub>٥</sub> وليس لخارج قسمة لوغاريتمين</li><li>✗ قبول حل لـ ٣<sup>س</sup> = −٥ ← لا يوجد حل لأن ٣<sup>س</sup> &gt; ٠</li><li>✗ لو ٥<sup>٢س + ١</sup> = ٢س + ١ لو ٥ ← الصحيح: (٢س + ١) لو ٥ بالأقواس</li></ul>",
+  "warmup_html": "<p><b>التعلم القبلي:</b> حل: ٢<sup>س</sup> = ١٦ ، ٣<sup>س + ١</sup> = ٢٧ <i>(الإجابة: س = ٤ ، س = ٢)</i></p><p><b>التمهيد:</b> «وماذا عن ٥<sup>س</sup> = ٧ ؟ لا يمكن كتابة ٧ قوة للعدد ٥.» ⟵ نأخذ اللوغاريتم للطرفين</p>",
+  "procedures_html": "<table border='1' cellpadding='6' style='border-collapse:collapse;width:100%'><tr><th>المرحلة والزمن</th><th>دور المعلم</th><th>دور الطالب</th><th>الاستراتيجية</th></tr><tr><td>تمهيد (٥ د)</td><td>يطرح سؤال التعلم القبلي والتمهيد</td><td>يجيب ويتوقع</td><td>العصف الذهني</td></tr><tr><td>استكشاف (٧ د)</td><td>يجرّب الطلاب حل ٥<sup>س</sup> = ٧ بالتخمين بالحاسبة (س بين ١ و ٢)، ثم يقارنون تخمينهم بالحل لو ٧ ÷ لو ٥ ≈ ١٫٢١</td><td>يلاحظ ويستنتج القاعدة</td><td>التعلم بالاكتشاف</td></tr><tr><td>نمذجة: مثال ١ (٦ د)</td><td>حل المعادلة ٤<sup>٢س − ١</sup> = ٩ مقربًا الناتج إلى ٣ أرقام معنوية<br>لو ٤<sup>٢س − ١</sup> = لو ٩ <i>(خذ لو للطرفين)</i><br>(٢س − ١) لو ٤ = لو ٩ <i>(قانون القوة)</i><br>٢س − ١ = <sup>لو ٩</sup>⁄<sub>لو ٤</sub> ⟸ س = <sup>١</sup>⁄<sub>٢</sub>(١ + <sup>لو ٩</sup>⁄<sub>لو ٤</sub>) <i>(أعد الترتيب)</i><br>س ≈ ١٫٢٩ <i>(باستخدام الحاسبة)</i></td><td>يدوّن الخطوة وسببها</td><td>النمذجة</td></tr><tr><td>نمذجة: مثال ٢ (٦ د)</td><td>حل المعادلة ٣<sup>٢س</sup> − ٧ × ٣<sup>س</sup> + ١٠ = ٠ مقربًا الناتج إلى ٣ أرقام معنوية<br>ضع ص = ٣<sup>س</sup>: ص<sup>٢</sup> − ٧ص + ١٠ = ٠ <i>(معادلة تربيعية)</i><br>(ص − ٢)(ص − ٥) = ٠ ⟸ ص = ٢ أو ص = ٥ <i>(حلّل إلى عوامل)</i><br>٣<sup>س</sup> = ٢ ⟸ س = <sup>لو ٢</sup>⁄<sub>لو ٣</sub> ≈ ٠٫٦٣١<br>٣<sup>س</sup> = ٥ ⟸ س = <sup>لو ٥</sup>⁄<sub>لو ٣</sub> ≈ ١٫٤٦ <i>(كلا القيمتين موجبة فالحلان مقبولان)</i></td><td>يدوّن الخطوة وسببها</td><td>النمذجة</td></tr><tr><td>تطبيق (١١ د)</td><td><b>تمرين ١:</b> حل مقربًا إلى ٣ أرقام معنوية: أ) ٦<sup>س</sup> = ٤٠ ب) ٢<sup>س + ٣</sup> = ٥٠ <i>(الإجابة: أ) س ≈ ٢٫٠٦ ب) س ≈ ٢٫٦٤)</i><br><b>تمرين ٢:</b> حل المعادلة ٥<sup>س</sup> = ٣<sup>س + ٢</sup> مقربًا إلى ٣ أرقام معنوية <i>(الإجابة: س = <sup>٢ لو ٣</sup>⁄<sub>لو ٥ − لو ٣</sub> ≈ ٤٫٣٠)</i></td><td>يحل ثنائيًا ويصحح مع زميله</td><td>التعلم التعاوني والمتمايز</td></tr><tr><td>غلق (٥ د)</td><td>يلخص القواعد والأخطاء الشائعة</td><td>يجيب تذكرة الخروج</td><td>—</td></tr></table>",
+  "formative_html": "<p><b>نشاط فردي/ثنائي:</b> حل المعادلة ٢<sup>٢س</sup> − ٦ × ٢<sup>س</sup> + ٨ = ٠ <i>(الإجابة: س = ١ أو س = ٢)</i></p><p><b>نشاط علاجي للمتعثرين:</b> حل المعادلة ٧<sup>س</sup> = ١٢ هو: س = <sup>لو ١٢</sup>⁄<sub>لو ٧</sub> / س = لو <sup>١٢</sup>⁄<sub>٧</sub> / س = <sup>١٢</sup>⁄<sub>٧</sub> / س = لو ١٢ − لو ٧ <i>(تلميح: خذ لو للطرفين ثم اقسم على لو ٧)</i></p><p><b>سؤال قدرات عليا للمتميزين:</b> حل المعادلة ٣<sup>٢س</sup> = ٥<sup>س + ١</sup> مقربًا إلى ٣ أرقام معنوية <i>(الإجابة: س ≈ ٢٫٧٤)</i></p>",
+  "final_html": "<p><b>تذكرة خروج:</b> حل المعادلة ٢<sup>س</sup> = ٥٠ مقرّبًا إلى ٣ أرقام معنوية هو:</p><p>⬭ ٥٫٦٤<br>⬭ ٢٥<br>⬭ ١٫٧٠<br>⬭ ٥٫٦٥</p><p><b>الواجب:</b> واجب إلكتروني على منصة نور، ومراجعة الدرس وبنك أسئلته على منصة «إمبراطورية الرياضيات».</p>",
+  "homework": [
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "حل المعادلة ٧^س = ١٢ هو:",
+    "html": "حل المعادلة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msup><mn>٧</mn><mrow><mi mathvariant=\"normal\">س</mi></mrow></msup><mo>=</mo><mn>١٢</mn></math> هو:",
+    "options": [
+     "س = (لو ١٢)/(لو ٧)",
+     "س = لو ١٢/٧",
+     "س = ١٢/٧",
+     "س = لو ١٢ − لو ٧"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "tf",
+    "level": 2,
+    "degree": 1,
+    "text": "حل المعادلة ٥^س = ١٨ هو س = لو ١٨ − لو ٥",
+    "html": "حل المعادلة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msup><mn>٥</mn><mrow><mi mathvariant=\"normal\">س</mi></mrow></msup><mo>=</mo><mn>١٨</mn></math> هو <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi><mo>=</mo><mi mathvariant=\"normal\">لو</mi><mn>١٨</mn><mo>−</mo><mi mathvariant=\"normal\">لو</mi><mn>٥</mn></math>",
+    "answer": false
+   },
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "حل المعادلة ٩^س = ٢٧ هو:",
+    "html": "حل المعادلة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msup><mn>٩</mn><mrow><mi mathvariant=\"normal\">س</mi></mrow></msup><mo>=</mo><mn>٢٧</mn></math> هو:",
+    "options": [
+     "٣/٢",
+     "٣",
+     "٢/٣",
+     "١٨"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "الحل الدقيق للمعادلة هـ^(٢س) = ٩ هو:",
+    "html": "الحل الدقيق للمعادلة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msup><mi mathvariant=\"normal\">هـ</mi><mrow><mn>٢</mn><mi mathvariant=\"normal\">س</mi></mrow></msup><mo>=</mo><mn>٩</mn></math> هو:",
+    "options": [
+     "س = لط ٣",
+     "س = ٩/٢",
+     "س = لط ٤٫٥",
+     "س = ٢ لط ٩"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "حل المعادلة ٥^(٢س + ١) = ٧ مقرّبًا إلى ٣ أرقام معنوية هو:",
+    "html": "حل المعادلة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msup><mn>٥</mn><mrow><mn>٢</mn><mi mathvariant=\"normal\">س</mi><mo>+</mo><mn>١</mn></mrow></msup><mo>=</mo><mn>٧</mn></math> مقرّبًا إلى <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>٣</mo></math> أرقام معنوية هو:",
+    "options": [
+     "٠٫١٠٥",
+     "٠٫٦٠٥",
+     "١٫٢١",
+     "٠٫٢٠٩"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "tf",
+    "level": 1,
+    "degree": 1,
+    "text": "أ^س > ٠ لجميع قيم س عندما أ > ٠",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msup><mi mathvariant=\"normal\">أ</mi><mrow><mi mathvariant=\"normal\">س</mi></mrow></msup><mo>&gt;</mo><mn>٠</mn></math> لجميع قيم <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi></math> عندما <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">أ</mi><mo>&gt;</mo><mn>٠</mn></math>",
+    "answer": true
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "عدد الحلول الحقيقية للمعادلة ٣^(٢س) + ٣^س + ١ = ٠ هو:",
+    "html": "عدد الحلول الحقيقية للمعادلة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msup><mn>٣</mn><mrow><mn>٢</mn><mi mathvariant=\"normal\">س</mi></mrow></msup><mo>+</mo><msup><mn>٣</mn><mrow><mi mathvariant=\"normal\">س</mi></mrow></msup><mo>+</mo><mn>١</mn><mo>=</mo><mn>٠</mn></math> هو:",
+    "options": [
+     "٠",
+     "١",
+     "٢",
+     "٣"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "حل المعادلة ٥^س = ٢٠ مقرّبًا إلى ٣ أرقام معنوية هو:",
+    "html": "حل المعادلة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msup><mn>٥</mn><mrow><mi mathvariant=\"normal\">س</mi></mrow></msup><mo>=</mo><mn>٢٠</mn></math> مقرّبًا إلى <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>٣</mo></math> أرقام معنوية هو:",
+    "options": [
+     "١٫٨٦",
+     "٤",
+     "٠٫٥٣٧",
+     "١٫٣٠"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "حل المعادلة ٤(٣^س) = ١٠ مقرّبًا إلى ٣ أرقام معنوية هو:",
+    "html": "حل المعادلة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mn>٤</mn><mo>(</mo><msup><mn>٣</mn><mrow><mi mathvariant=\"normal\">س</mi></mrow></msup><mo>)</mo><mo>=</mo><mn>١٠</mn></math> مقرّبًا إلى <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>٣</mo></math> أرقام معنوية هو:",
+    "options": [
+     "٠٫٨٣٤",
+     "٢٫١٠",
+     "٠٫٣٩٨",
+     "١٫٢٠"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "حل المعادلة ٢^(س + ١) = ٣٠ مقرّبًا إلى ٣ أرقام معنوية هو:",
+    "html": "حل المعادلة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msup><mn>٢</mn><mrow><mi mathvariant=\"normal\">س</mi><mo>+</mo><mn>١</mn></mrow></msup><mo>=</mo><mn>٣٠</mn></math> مقرّبًا إلى <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>٣</mo></math> أرقام معنوية هو:",
+    "options": [
+     "٣٫٩١",
+     "٤٫٩١",
+     "١٤",
+     "٣٫٤٠"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "حل المعادلة ٣^س = ٢^(س + ١) مقرّبًا إلى ٣ أرقام معنوية هو:",
+    "html": "حل المعادلة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msup><mn>٣</mn><mrow><mi mathvariant=\"normal\">س</mi></mrow></msup><mo>=</mo><msup><mn>٢</mn><mrow><mi mathvariant=\"normal\">س</mi><mo>+</mo><mn>١</mn></mrow></msup></math> مقرّبًا إلى <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>٣</mo></math> أرقام معنوية هو:",
+    "options": [
+     "١٫٧١",
+     "٢",
+     "٠٫٥٨٥",
+     "−١٫٧١"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "حل المعادلة ٣^(٢س) − ٤(٣^س) + ٣ = ٠ هو:",
+    "html": "حل المعادلة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msup><mn>٣</mn><mrow><mn>٢</mn><mi mathvariant=\"normal\">س</mi></mrow></msup><mo>−</mo><mn>٤</mn><mo>(</mo><msup><mn>٣</mn><mrow><mi mathvariant=\"normal\">س</mi></mrow></msup><mo>)</mo><mo>+</mo><mn>٣</mn><mo>=</mo><mn>٠</mn></math> هو:",
+    "options": [
+     "س = ٠ أو س = ١",
+     "س = ١ أو س = ٣",
+     "س = ١ فقط",
+     "س = ٠ فقط"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "tf",
+    "level": 1,
+    "degree": 1,
+    "text": "المعادلة ٣^س = −٥ ليس لها حل",
+    "html": "المعادلة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msup><mn>٣</mn><mrow><mi mathvariant=\"normal\">س</mi></mrow></msup><mo>=</mo><mo>−</mo><mn>٥</mn></math> ليس لها حل",
+    "answer": true
+   }
+  ]
+ },
+ {
+  "id": "g11a-s2-7-5",
+  "track": "g11a",
+  "grade": "الصف الحادي عشر متقدم",
+  "unit": "الوحدة السابعة: المزيد من الدوال",
+  "lesson": "٧-٥ حل المعادلات اللوغاريتمية",
+  "extra_objective": "أستطيع أن أحل معادلات لوغاريتمية باستخدام قوانين اللوغاريتمات والتحويل إلى الصورة الأسية، وأتحقق من الحلول وأستبعد ما يجعل اللوغاريتم غير معرّف.",
+  "criteria": "all",
+  "taxonomies": [
+   "604",
+   "605"
+  ],
+  "strategies": [
+   "4",
+   "8",
+   "1",
+   "9"
+  ],
+  "teaching_aids": [
+   "0",
+   "3",
+   "5",
+   "6"
+  ],
+  "concepts_html": "<p><b>شروط التعريف</b></p><ul><li>لو<sub>أ</sub> س معرّف فقط عندما س &gt; ٠ ، أ &gt; ٠ ، أ ≠ ١</li><li>يجب التحقق من صحة الحل بالتعويض بجميع الجذور في المعادلة الأصلية</li></ul><p><b>طرق الحل</b></p><ul><li>اجمع اللوغاريتمات في لوغاريتم واحد في كل طرف بقوانين الضرب والقسمة والقوة</li><li>إذا كان لو<sub>أ</sub> س = لو<sub>أ</sub> ص فإن س = ص</li><li>إذا كان لو<sub>أ</sub> س = ك فإن س = أ<sup>ك</sup></li></ul><p><b>أخطاء شائعة:</b></p><ul><li>✗ قبول س = −٥ في ٢ لو<sub>٣</sub> (س + ٢) = لو<sub>٣</sub> (٢س + ١٩) ← مرفوض لأن لو<sub>٣</sub> (−٣) غير معرّف</li><li>✗ لو<sub>٢</sub> س + لو<sub>٢</sub> (س − ٢) = لو<sub>٢</sub> (٢س − ٢) ← الصحيح: لو<sub>٢</sub> (س(س − ٢))</li><li>✗ لو<sub>٢</sub> س = ٣ ⟸ س = ٦ ← الصحيح: س = ٢<sup>٣</sup> = ٨</li></ul>",
+  "warmup_html": "<p><b>التعلم القبلي:</b> حوّل إلى الصورة الأسية: لو<sub>٣</sub> س = ٤، ثم اكتب لو<sub>٢</sub> س + لو<sub>٢</sub> ٥ في صورة لوغاريتم واحد <i>(الإجابة: س = ٨١ ، لو<sub>٢</sub> ٥س)</i></p><p><b>التمهيد:</b> «حللنا لو<sub>٢</sub> س = ٣ بسهولة، فكيف نحل لو<sub>٢</sub> س + لو<sub>٢</sub> (س − ٢) = ٣ ؟» ⟵ نجمع اللوغاريتمين أولًا ثم نتحقق من الحلول</p>",
+  "procedures_html": "<table border='1' cellpadding='6' style='border-collapse:collapse;width:100%'><tr><th>المرحلة والزمن</th><th>دور المعلم</th><th>دور الطالب</th><th>الاستراتيجية</th></tr><tr><td>تمهيد (٥ د)</td><td>يطرح سؤال التعلم القبلي والتمهيد</td><td>يجيب ويتوقع</td><td>العصف الذهني</td></tr><tr><td>استكشاف (٧ د)</td><td>يعوّض الطلاب س = −٢ في لو<sub>٢</sub> س + لو<sub>٢</sub> (س − ٢) = ٣ ويناقشون لماذا يرفض مع أنه جذر للمعادلة التربيعية الناتجة</td><td>يلاحظ ويستنتج القاعدة</td><td>التعلم بالاكتشاف</td></tr><tr><td>نمذجة: مثال ١ (٦ د)</td><td>حل المعادلة لو<sub>٢</sub> س + لو<sub>٢</sub> (س − ٢) = ٣<br>لو<sub>٢</sub> (س(س − ٢)) = ٣ <i>(قانون الضرب)</i><br>س<sup>٢</sup> − ٢س = ٢<sup>٣</sup> ⟸ س<sup>٢</sup> − ٢س − ٨ = ٠ <i>(حوّل إلى الصورة الأسية)</i><br>(س − ٤)(س + ٢) = ٠ ⟸ س = ٤ أو س = −٢<br>س = −٢ مرفوض لأن لو<sub>٢</sub> (−٢) غير معرّف ⟸ الحل: س = ٤ <i>(تحقق من الحلول)</i></td><td>يدوّن الخطوة وسببها</td><td>النمذجة</td></tr><tr><td>نمذجة: مثال ٢ (٦ د)</td><td>حل المعادلة ٢ لو<sub>٥</sub> (س + ١) = لو<sub>٥</sub> (س + ٧)<br>لو<sub>٥</sub> (س + ١)<sup>٢</sup> = لو<sub>٥</sub> (س + ٧) <i>(قانون القوة)</i><br>(س + ١)<sup>٢</sup> = س + ٧ ⟸ س<sup>٢</sup> + س − ٦ = ٠ <i>(قانون المساواة)</i><br>(س + ٣)(س − ٢) = ٠ ⟸ س = −٣ أو س = ٢<br>س = −٣ مرفوض لأن لو<sub>٥</sub> (−٢) غير معرّف ⟸ الحل: س = ٢ <i>(تحقق من الحلول)</i></td><td>يدوّن الخطوة وسببها</td><td>النمذجة</td></tr><tr><td>تطبيق (١١ د)</td><td><b>تمرين ١:</b> حل: أ) لو<sub>٣</sub> (٢س − ١) = ٢ ب) لو س + لو ٤ = لو ٢٠ جـ) لو<sub>٦</sub> س + لو<sub>٦</sub> (س − ٥) = ٢ <i>(الإجابة: أ) س = ٥ ب) س = ٥ جـ) س = ٩، و س = −٤ مرفوض)</i><br><b>تمرين ٢:</b> حل المعادلة لو (س + ٦) − لو (س − ٣) = ١ <i>(الإجابة: س = ٤)</i></td><td>يحل ثنائيًا ويصحح مع زميله</td><td>التعلم التعاوني والمتمايز</td></tr><tr><td>غلق (٥ د)</td><td>يلخص القواعد والأخطاء الشائعة</td><td>يجيب تذكرة الخروج</td><td>—</td></tr></table>",
+  "formative_html": "<p><b>نشاط فردي/ثنائي:</b> حل المعادلة (لو<sub>٢</sub> س)<sup>٢</sup> − ٣ لو<sub>٢</sub> س + ٢ = ٠ <i>(الإجابة: س = ٢ أو س = ٤)</i></p><p><b>نشاط علاجي للمتعثرين:</b> حل المعادلة لو<sub>٢</sub> (٤س − ٣) = ٣ هو: س = <sup>١١</sup>⁄<sub>٤</sub> / س = <sup>٣</sup>⁄<sub>٢</sub> / س = ٣ / س = <sup>٩</sup>⁄<sub>٤</sub> <i>(تلميح: حوّل إلى الصورة الأسية: ٤س − ٣ = ٢<sup>٣</sup>)</i></p><p><b>سؤال قدرات عليا للمتميزين:</b> حل المعادلة لو<sub>س</sub> (٦ − س) = ٢ <i>(الإجابة: س = ٢، و س = −٣ مرفوض لأن الأساس يجب أن يكون موجبًا)</i></p>",
+  "final_html": "<p><b>تذكرة خروج:</b> حل المعادلة لط س + لط (س + ٣) = لط ١٠ هو:</p><p>⬭ س = ٢ فقط<br>⬭ س = ٢ أو س = −٥<br>⬭ س = ٥<br>⬭ س = <sup>٧</sup>⁄<sub>٢</sub></p><p><b>الواجب:</b> واجب إلكتروني على منصة نور، ومراجعة الدرس وبنك أسئلته على منصة «إمبراطورية الرياضيات».</p>",
+  "homework": [
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "حل المعادلة لو٢ (٤س − ٣) = ٣ هو:",
+    "html": "حل المعادلة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msub><mi mathvariant=\"normal\">لو</mi><mrow><mn>٢</mn></mrow></msub><mo>(</mo><mn>٤</mn><mi mathvariant=\"normal\">س</mi><mo>−</mo><mn>٣</mn><mo>)</mo><mo>=</mo><mn>٣</mn></math> هو:",
+    "options": [
+     "س = ١١/٤",
+     "س = ٣/٢",
+     "س = ٣",
+     "س = ٩/٤"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "حل المعادلة ٢ لو٣ (س + ١) = لو٣ (س + ٧) هو:",
+    "html": "حل المعادلة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mn>٢</mn><msub><mi mathvariant=\"normal\">لو</mi><mrow><mn>٣</mn></mrow></msub><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>+</mo><mn>١</mn><mo>)</mo><mo>=</mo><msub><mi mathvariant=\"normal\">لو</mi><mrow><mn>٣</mn></mrow></msub><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>+</mo><mn>٧</mn><mo>)</mo></math> هو:",
+    "options": [
+     "س = ٢ فقط",
+     "س = ٢ أو س = −٣",
+     "س = −٣ فقط",
+     "س = ٦"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "حل المعادلة لو٢ س + لو٢ (س − ٢) = ٣ هو:",
+    "html": "حل المعادلة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msub><mi mathvariant=\"normal\">لو</mi><mrow><mn>٢</mn></mrow></msub><mi mathvariant=\"normal\">س</mi><mo>+</mo><msub><mi mathvariant=\"normal\">لو</mi><mrow><mn>٢</mn></mrow></msub><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>−</mo><mn>٢</mn><mo>)</mo><mo>=</mo><mn>٣</mn></math> هو:",
+    "options": [
+     "س = ٤ فقط",
+     "س = ٤ أو س = −٢",
+     "س = −٢ فقط",
+     "س = ٥"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "حل المعادلة لو٢ (س + ١) + لو٢ (س − ١) = ٣ هو:",
+    "html": "حل المعادلة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msub><mi mathvariant=\"normal\">لو</mi><mrow><mn>٢</mn></mrow></msub><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>+</mo><mn>١</mn><mo>)</mo><mo>+</mo><msub><mi mathvariant=\"normal\">لو</mi><mrow><mn>٢</mn></mrow></msub><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>−</mo><mn>١</mn><mo>)</mo><mo>=</mo><mn>٣</mn></math> هو:",
+    "options": [
+     "س = ٣",
+     "س = ±٣",
+     "س = ٤",
+     "س = √٨"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "tf",
+    "level": 1,
+    "degree": 1,
+    "text": "عند حل المعادلات اللوغاريتمية يجب التحقق من الحلول بالتعويض في المعادلة الأصلية",
+    "html": "عند حل المعادلات اللوغاريتمية يجب التحقق من الحلول بالتعويض في المعادلة الأصلية",
+    "answer": true
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "حل المعادلة لط س + لط (س + ٣) = لط ١٠ هو:",
+    "html": "حل المعادلة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">لط</mi><mi mathvariant=\"normal\">س</mi><mo>+</mo><mi mathvariant=\"normal\">لط</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>+</mo><mn>٣</mn><mo>)</mo><mo>=</mo><mi mathvariant=\"normal\">لط</mi><mn>١٠</mn></math> هو:",
+    "options": [
+     "س = ٢ فقط",
+     "س = ٢ أو س = −٥",
+     "س = ٥",
+     "س = ٧/٢"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "حل المعادلة لو٩ س = −١/٢ هو:",
+    "html": "حل المعادلة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msub><mi mathvariant=\"normal\">لو</mi><mrow><mn>٩</mn></mrow></msub><mi mathvariant=\"normal\">س</mi><mo>=</mo><mfrac><mrow><mo>−</mo><mn>١</mn></mrow><mrow><mn>٢</mn></mrow></mfrac></math> هو:",
+    "options": [
+     "١/٣",
+     "−٣",
+     "٣",
+     "−٩/٢"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "حل المعادلة لو٢ (س² − ١) = ٣ هو:",
+    "html": "حل المعادلة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msub><mi mathvariant=\"normal\">لو</mi><mrow><mn>٢</mn></mrow></msub><mo>(</mo><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٢</mn></mrow></msup><mo>−</mo><mn>١</mn><mo>)</mo><mo>=</mo><mn>٣</mn></math> هو:",
+    "options": [
+     "س = ٣ أو س = −٣",
+     "س = ٣ فقط",
+     "س = −٣ فقط",
+     "س = ٢"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "tf",
+    "level": 2,
+    "degree": 1,
+    "text": "العدد −١ حل للمعادلة لو٣ (س² + ٨) = ٢",
+    "html": "العدد <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>−</mo><mn>١</mn></math> حل للمعادلة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msub><mi mathvariant=\"normal\">لو</mi><mrow><mn>٣</mn></mrow></msub><mo>(</mo><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٢</mn></mrow></msup><mo>+</mo><mn>٨</mn><mo>)</mo><mo>=</mo><mn>٢</mn></math>",
+    "answer": true
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "حل المعادلة لط (س + ٢) − لط س = لط ٣ هو:",
+    "html": "حل المعادلة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">لط</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>+</mo><mn>٢</mn><mo>)</mo><mo>−</mo><mi mathvariant=\"normal\">لط</mi><mi mathvariant=\"normal\">س</mi><mo>=</mo><mi mathvariant=\"normal\">لط</mi><mn>٣</mn></math> هو:",
+    "options": [
+     "س = ١",
+     "س = ٣",
+     "س = ١/٣",
+     "س = ٢"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "حل المعادلة لو٢ (س − ٣) = لو٢ (٥ − س) هو:",
+    "html": "حل المعادلة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msub><mi mathvariant=\"normal\">لو</mi><mrow><mn>٢</mn></mrow></msub><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>−</mo><mn>٣</mn><mo>)</mo><mo>=</mo><msub><mi mathvariant=\"normal\">لو</mi><mrow><mn>٢</mn></mrow></msub><mo>(</mo><mn>٥</mn><mo>−</mo><mi mathvariant=\"normal\">س</mi><mo>)</mo></math> هو:",
+    "options": [
+     "س = ٤",
+     "س = ٨",
+     "س = ١",
+     "لا يوجد حل"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 3,
+    "degree": 1,
+    "text": "حل المعادلة لو٢ (س + ١) = ١ + لو٢ (س − ١) هو:",
+    "html": "حل المعادلة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msub><mi mathvariant=\"normal\">لو</mi><mrow><mn>٢</mn></mrow></msub><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>+</mo><mn>١</mn><mo>)</mo><mo>=</mo><mn>١</mn><mo>+</mo><msub><mi mathvariant=\"normal\">لو</mi><mrow><mn>٢</mn></mrow></msub><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>−</mo><mn>١</mn><mo>)</mo></math> هو:",
+    "options": [
+     "س = ٣",
+     "س = ١",
+     "س = ٢",
+     "س = −٣"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "tf",
+    "level": 3,
+    "degree": 1,
+    "text": "المعادلة لو٢ (س − ٥) = لو٢ (٢س − ٣) ليس لها حل",
+    "html": "المعادلة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msub><mi mathvariant=\"normal\">لو</mi><mrow><mn>٢</mn></mrow></msub><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>−</mo><mn>٥</mn><mo>)</mo><mo>=</mo><msub><mi mathvariant=\"normal\">لو</mi><mrow><mn>٢</mn></mrow></msub><mo>(</mo><mn>٢</mn><mi mathvariant=\"normal\">س</mi><mo>−</mo><mn>٣</mn><mo>)</mo></math> ليس لها حل",
+    "answer": true
+   }
+  ]
  }
 ]
