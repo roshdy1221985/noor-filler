@@ -167,7 +167,12 @@
   function score(name, t, tn, raw) {
     var pre = /^[\s٠-٩0-9\-–()أبجـد]+(?=\s)/, n = norm(dropPart(String(name).replace(pre, '')));
     var nb = tn && nums(name) === tn ? 1 : 0;
-    if (n && (t.indexOf(n) > -1 || n.indexOf(t.replace(/^\d+/, '')) > -1)) return 3 + nb;
+    if (n && (t.indexOf(n) > -1 || n.indexOf(t.replace(/^\d+/, '')) > -1)) {
+      // لو اسم جزء جوه اسم جزء تاني (زي «أ تباديل ن من العناصر المختلفة» و«جـ … بوجود القيود»): حرف الجزء بيرجّح
+      var pl = function (x) { var m = x && String(x).match(/^(أ|ب|جـ|ج|د)(?=\s)/); return m ? m[1].replace('جـ', 'ج') : ''; };
+      var lp = pl(String(name).replace(/^[\s٠-٩0-9\-–()]+/, '')), tp = pl(String(raw || '').split(':')[1] ? String(raw).split(':').slice(1).join(':').trim() : '');
+      return 3 + nb + (lp && lp === tp ? 0.5 : 0);
+    }
     // جزء من درس متقسم بصياغة مختلفة: نفس الرقم ونفس الاسم قبل «:» ← نقارن كلمات اسم الجزء (أقل من التطابق الكامل دايمًا)
     var a = String(name).split(':'), b = String(raw || '').split(':');
     if (!nb || a.length < 2 || b.length < 2) return 0;
