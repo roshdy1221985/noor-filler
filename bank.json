@@ -2400,6 +2400,3316 @@
   "track": "g12b"
  },
  {
+  "id": "g12b-u4-l1",
+  "track": "g12b",
+  "grade": "الثاني عشر أساسي",
+  "unit": "الوحدة الرابعة: توزيع ذي الحدين والتوزيعات الهندسية",
+  "lesson": "٤-١ توزيع ذي الحدين",
+  "extra_objective": "أستطيع أن أتعرف شروط توزيع ذي الحدين وأحسب احتمالاته.",
+  "criteria": "all",
+  "taxonomies": [
+   "604",
+   "605"
+  ],
+  "strategies": [
+   "4",
+   "8",
+   "1",
+   "9"
+  ],
+  "teaching_aids": [
+   "0",
+   "3",
+   "5",
+   "6"
+  ],
+  "concepts_html": "<p><b>توزيع ذي الحدين س ∼ ث(ن، ب)</b></p><ul><li>الشروط: ن محاولات مستقلة، لكل محاولة نتيجتان (نجاح/فشل)، واحتمال النجاح ب ثابت</li><li>ل(س = ر) = (ن فوق ر)ب<sup>ر</sup>(١ − ب)<sup>ن − ر</sup> حيث ر = ٠ ، ١ ، … ، ن</li><li>ل(س ≥ ١) = ١ − ل(س = ٠)</li></ul><p><b>أخطاء شائعة:</b></p><ul><li>✗ نسيان المعامل (ن فوق ر) ← احتمال صورتين في ٤ رميات = ٦ × (٠٫٥)<sup>٤</sup> وليس (٠٫٥)<sup>٤</sup></li></ul>",
+  "warmup_html": "<p><b>التعلم القبلي:</b> احسب (٥ فوق ٢) × (٠٫٥)<sup>٥</sup> <i>(الإجابة: <sup>١٠</sup>⁄<sub>٣٢</sub> = <sup>٥</sup>⁄<sub>١٦</sub>)</i></p><p><b>التمهيد:</b> «طالب يخمن إجابات ٥ أسئلة اختيار من متعدد، ما احتمال أن يصيب في ٣ منها؟»</p>",
+  "procedures_html": "<table border='1' cellpadding='6' style='border-collapse:collapse;width:100%'><tr><th>المرحلة والزمن</th><th>دور المعلم</th><th>دور الطالب</th><th>الاستراتيجية</th></tr><tr><td>تمهيد (٥ د)</td><td>يطرح سؤال التعلم القبلي والتمهيد</td><td>يجيب ويتوقع</td><td>العصف الذهني</td></tr><tr><td>استكشاف (٧ د)</td><td>يرمي الطلاب قطعة نقد ٤ مرات ويسجلون عدد الصور، ثم يقارنون التكرارات بالاحتمالات النظرية</td><td>يلاحظ ويستنتج القاعدة</td><td>التعلم بالاكتشاف</td></tr><tr><td>نمذجة: مثال ١ (٦ د)</td><td>إذا كان س ∼ ث(٥، ٠٫٢) فأوجد ل(س = ٢) و ل(س ≥ ١)<br>ل(س = ٢) = ١٠ × ٠٫٢<sup>٢</sup> × ٠٫٨<sup>٣</sup> = ٠٫٢٠٤٨<br>ل(س ≥ ١) = ١ − ٠٫٨<sup>٥</sup> = ٠٫٦٧٢</td><td>يدوّن الخطوة وسببها</td><td>النمذجة</td></tr><tr><td>تطبيق (١١ د)</td><td><b>تمرين ١:</b> رمي حجر نرد ٤ مرات. ما احتمال ظهور ٦ مرة واحدة بالضبط؟ <i>(الإجابة: <sup>١٢٥</sup>⁄<sub>٣٢٤</sub>)</i><br><b>تمرين ٢:</b> نسبة التالف ٥٪. في عينة من ١٠ قطع، ما احتمال وجود قطعة تالفة واحدة على الأكثر؟ <i>(الإجابة: ٠٫٩١٤)</i></td><td>يحل ثنائيًا ويصحح مع زميله</td><td>التعلم التعاوني والمتمايز</td></tr><tr><td>غلق (٥ د)</td><td>يلخص القواعد والأخطاء الشائعة</td><td>يجيب تذكرة الخروج</td><td>—</td></tr></table>",
+  "formative_html": "<p><b>نشاط فردي/ثنائي:</b> أسرة لها ٣ أطفال واحتمال المولود ولدًا ٠٫٥. ما احتمال وجود ولدين بالضبط؟ <i>(الإجابة: <sup>٣</sup>⁄<sub>٨</sub>)</i></p><p><b>نشاط علاجي للمتعثرين:</b> رميت قطعة نقد ٤ مرات. احتمال ظهور الصورة مرتين بالضبط: <sup>٣</sup>⁄<sub>٨</sub> / <sup>١</sup>⁄<sub>٤</sub> / <sup>١</sup>⁄<sub>٢</sub> / <sup>١</sup>⁄<sub>١٦</sub> <i>(تلميح: (٤ فوق ٢) × <sup>١</sup>⁄<sub>١٦</sub>)</i></p><p><b>سؤال قدرات عليا للمتميزين:</b> إذا كان س ∼ ث(٤، ب) و ل(س = ٠) = ٠٫٠٠٨١ فأوجد ب <i>(الإجابة: ٠٫٧)</i></p>",
+  "final_html": "<p><b>تذكرة خروج:</b> إذا كان س ∼ ث(١٠، ٠٫٣) فإن ل(س = ٠) لأقرب ثلاثة أرقام معنوية:</p><p>⬭ ٠٫٠٢٨٢<br>⬭ ٠٫٧<br>⬭ ٠٫١٢١<br>⬭ ٠٫٣</p><p><b>الواجب:</b> واجب إلكتروني على منصة نور، ومراجعة الدرس وبنك أسئلته على منصة «إمبراطورية الرياضيات».</p>",
+  "homework": [
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "إذا كان س ∼ ث(٥، ٠٫٤) فإن ل(س = ٥) تساوي",
+    "html": "إذا كان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi><mo>∼</mo><mi mathvariant=\"normal\">ث</mi><mo>(</mo><mn>٥</mn><mo>،</mo><mn>٠٫٤</mn><mo>)</mo></math> فإن <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ل</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>=</mo><mn>٥</mn><mo>)</mo></math> تساوي",
+    "options": [
+     "٠٫٠١٠٢٤",
+     "٠٫٤",
+     "٠٫٠٧٧٨",
+     "٢"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "إذا كان س ∼ ث(٣، ب) فإن ل(س = ٣) تساوي",
+    "html": "إذا كان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi><mo>∼</mo><mi mathvariant=\"normal\">ث</mi><mo>(</mo><mn>٣</mn><mo>،</mo><mi mathvariant=\"normal\">ب</mi><mo>)</mo></math> فإن <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ل</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>=</mo><mn>٣</mn><mo>)</mo></math> تساوي",
+    "options": [
+     "ب³",
+     "٣ب³",
+     "(١ − ب)³",
+     "٣ب"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "رُمي حجر نرد منتظم ٤ مرات، وكان ر عدد مرات ظهور العدد ٦. قيمة ل(ر = ٠) هي",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ر</mi><mo>ُ</mo><mi mathvariant=\"normal\">مي</mi></math> حجر نرد منتظم <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mn>٤</mn></math> مرات، وكان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ر</mi></math> عدد مرات ظهور العدد <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mn>٦</mn><mo>.</mo></math> قيمة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ل</mi><mo>(</mo><mi mathvariant=\"normal\">ر</mi><mo>=</mo><mn>٠</mn><mo>)</mo></math> هي",
+    "options": [
+     "٦٢٥/١٢٩٦",
+     "١/١٢٩٦",
+     "٥/٦",
+     "١٢٥/٣٢٤"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "رُميت قطعة نقد منتظمة ٥ مرات. احتمال ظهور الصورة مرتين بالضبط هو",
+    "html": "رُميت قطعة نقد منتظمة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mn>٥</mn></math> مرات. احتمال ظهور الصورة مرتين بالضبط هو",
+    "options": [
+     "٥/١٦",
+     "١/١٦",
+     "٢/٥",
+     "١/٤"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "رُميت قطعة نقد منتظمة ٤ مرات. احتمال ظهور الصورة مرتين بالضبط هو",
+    "html": "رُميت قطعة نقد منتظمة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mn>٤</mn></math> مرات. احتمال ظهور الصورة مرتين بالضبط هو",
+    "options": [
+     "٣/٨",
+     "١/٢",
+     "١/٤",
+     "١/١٦"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "أيّ المتغيرات الآتية يتبع توزيع ذي الحدين؟",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">أي</mi><mo>ّ</mo></math> المتغيرات الآتية يتبع توزيع <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ذي</mi></math> الحدين؟",
+    "options": [
+     "عدد الصور عند رمي قطعة نقد ٨ مرات",
+     "عدد الرميات حتى ظهور أول صورة",
+     "مجموع العددين عند رمي حجري نرد",
+     "طول طالب مختار عشوائيًا"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "إذا كان س ∼ ث(٣، ب) فإن ل(س = ١) تساوي",
+    "html": "إذا كان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi><mo>∼</mo><mi mathvariant=\"normal\">ث</mi><mo>(</mo><mn>٣</mn><mo>،</mo><mi mathvariant=\"normal\">ب</mi><mo>)</mo></math> فإن <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ل</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>=</mo><mn>١</mn><mo>)</mo></math> تساوي",
+    "options": [
+     "٣ب(١ − ب)²",
+     "ب(١ − ب)²",
+     "٣ب²(١ − ب)",
+     "(١ − ب)³"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "رُميت قطعة نقد منتظمة ٤ مرات. احتمال ظهور الصورة ٣ مرات على الأقل هو",
+    "html": "رُميت قطعة نقد منتظمة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mn>٤</mn></math> مرات. احتمال ظهور الصورة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mn>٣</mn></math> مرات على الأقل هو",
+    "options": [
+     "٥/١٦",
+     "١/٤",
+     "١/١٦",
+     "٣/٨"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "قرص دوّار خماسي منتظم أحد أجزائه عليه الحرف أ، دُوّر ١٠ مرات. احتمال أن يتوقف المؤشر عند الحرف أ ثلاث مرات بالضبط (لأقرب ثلاثة أرقام معنوية) هو",
+    "html": "قرص <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">دو</mi><mo>ّ</mo><mi mathvariant=\"normal\">ار</mi></math> خماسي منتظم أحد أجزائه عليه الحرف <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">أ</mi><mo>،</mo><mi mathvariant=\"normal\">د</mi><mo>ُ</mo><mi mathvariant=\"normal\">و</mi><mo>ّ</mo><mi mathvariant=\"normal\">ر</mi><mn>١٠</mn></math> مرات. احتمال أن يتوقف المؤشر عند الحرف <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">أ</mi></math> ثلاث مرات بالضبط (لأقرب ثلاثة أرقام معنوية) هو",
+    "options": [
+     "٠٫٢٠١",
+     "٠٫٤",
+     "٠٫٠٦٤٥",
+     "٠٫١٢٠"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "رُمي حجر نرد منتظم ٤ مرات، وكان ر عدد مرات ظهور العدد ٦. قيمة ل(ر = ١) هي",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ر</mi><mo>ُ</mo><mi mathvariant=\"normal\">مي</mi></math> حجر نرد منتظم <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mn>٤</mn></math> مرات، وكان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ر</mi></math> عدد مرات ظهور العدد <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mn>٦</mn><mo>.</mo></math> قيمة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ل</mi><mo>(</mo><mi mathvariant=\"normal\">ر</mi><mo>=</mo><mn>١</mn><mo>)</mo></math> هي",
+    "options": [
+     "١٢٥/٣٢٤",
+     "١/٣٢٤",
+     "١/٦",
+     "٢٥/٢١٦"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 3,
+    "degree": 1,
+    "text": "إذا كان س ∼ ث(٤، ب) و ل(س = ٠) = ٠٫٠٦٢٥ فإن قيمة ب هي",
+    "html": "إذا كان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi><mo>∼</mo><mi mathvariant=\"normal\">ث</mi><mo>(</mo><mn>٤</mn><mo>،</mo><mi mathvariant=\"normal\">ب</mi><mo>)</mo></math> و <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ل</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>=</mo><mn>٠</mn><mo>)</mo><mo>=</mo><mn>٠٫٠٦٢٥</mn></math> فإن قيمة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ب</mi></math> هي",
+    "options": [
+     "٠٫٥",
+     "٠٫٢٥",
+     "٠٫٠٦٢٥",
+     "٠٫٧٥"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 3,
+    "degree": 1,
+    "text": "لاعب يصيب الهدف باحتمال ١/٣ في كل رمية، ورمى ٧ رميات مستقلة. احتمال أن يصيب الهدف مرتين بالضبط هو",
+    "html": "لاعب يصيب الهدف باحتمال <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mfrac><mrow><mn>١</mn></mrow><mrow><mn>٣</mn></mrow></mfrac></math> في كل رمية، ورمى <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mn>٧</mn></math> رميات مستقلة. احتمال أن يصيب الهدف مرتين بالضبط هو",
+    "options": [
+     "٢٢٤/٧٢٩",
+     "٢/٧",
+     "٦٤/٢١٨٧",
+     "٨٠/٢٤٣"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 3,
+    "degree": 1,
+    "text": "إذا كان س ∼ ث(٨، ٠٫٧) فإن ل(س > ٦) لأقرب ثلاثة أرقام معنوية تساوي",
+    "html": "إذا كان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi><mo>∼</mo><mi mathvariant=\"normal\">ث</mi><mo>(</mo><mn>٨</mn><mo>،</mo><mn>٠٫٧</mn><mo>)</mo></math> فإن <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ل</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>&gt;</mo><mn>٦</mn><mo>)</mo></math> لأقرب ثلاثة أرقام معنوية تساوي",
+    "options": [
+     "٠٫٢٥٥",
+     "٠٫١٩٨",
+     "٠٫٠٥٧٦",
+     "٠٫٤٤٨"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 3,
+    "degree": 1,
+    "text": "إذا كان س ∼ ث(١٠، ٠٫٣) فإن ل(س ≤ ١) لأقرب ثلاثة أرقام معنوية تساوي",
+    "html": "إذا كان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi><mo>∼</mo><mi mathvariant=\"normal\">ث</mi><mo>(</mo><mn>١٠</mn><mo>،</mo><mn>٠٫٣</mn><mo>)</mo></math> فإن <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ل</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>≤</mo><mn>١</mn><mo>)</mo></math> لأقرب ثلاثة أرقام معنوية تساوي",
+    "options": [
+     "٠٫١٤٩",
+     "٠٫١٢١",
+     "٠٫٠٢٨٢",
+     "٠٫٣"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 3,
+    "degree": 1,
+    "text": "نسبة القطع التالفة في إنتاج مصنع ٥٪ ، اختيرت عينة من ١٠ قطع. احتمال أن يكون فيها قطعة تالفة واحدة على الأكثر (لأقرب ثلاثة أرقام معنوية) هو",
+    "html": "نسبة القطع التالفة في إنتاج مصنع <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mn>٥</mn><mo>٪</mo><mo>،</mo></math> اختيرت عينة من <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mn>١٠</mn></math> قطع. احتمال أن يكون فيها قطعة تالفة واحدة على الأكثر (لأقرب ثلاثة أرقام معنوية) هو",
+    "options": [
+     "٠٫٩١٤",
+     "٠٫٥٩٩",
+     "٠٫٣١٥",
+     "٠٫٩٨٨"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "g12b-u4-l2",
+  "track": "g12b",
+  "grade": "الثاني عشر أساسي",
+  "unit": "الوحدة الرابعة: توزيع ذي الحدين والتوزيعات الهندسية",
+  "lesson": "٤-٢ القيمة المتوقعة والتباين والانحراف المعياري لتوزيع ذي الحدين",
+  "extra_objective": "أستطيع أن أحسب القيمة المتوقعة والتباين والانحراف المعياري لتوزيع ذي الحدين.",
+  "criteria": "all",
+  "taxonomies": [
+   "604",
+   "605"
+  ],
+  "strategies": [
+   "4",
+   "8",
+   "1",
+   "9"
+  ],
+  "teaching_aids": [
+   "0",
+   "3",
+   "5",
+   "6"
+  ],
+  "concepts_html": "<p><b>التوقع والتباين</b></p><ul><li>إذا كان س ∼ ث(ن، ب) فإن ت(س) = ن ب</li><li>ع<sup>٢</sup>(س) = ن ب(١ − ب) ، ع(س) = √<span style=\"text-decoration:overline\">ن ب(١ − ب)</span></li><li>من ت(س) و ع<sup>٢</sup>(س) نجد ب = ١ − <sup>ع<sup>٢</sup>(س)</sup>⁄<sub>ت(س)</sub></li></ul><p><b>أخطاء شائعة:</b></p><ul><li>✗ ع(س) = ن ب(١ − ب) ← هذا التباين، والانحراف المعياري جذره</li></ul>",
+  "warmup_html": "<p><b>التعلم القبلي:</b> إذا رميت قطعة نقد ١٠٠ مرة، كم صورة تتوقع؟ <i>(الإجابة: ٥٠)</i></p><p><b>التمهيد:</b> «لاعب يسجل ٨٠٪ من رمياته، كم رمية يتوقع أن يسجل من ١٥؟»</p>",
+  "procedures_html": "<table border='1' cellpadding='6' style='border-collapse:collapse;width:100%'><tr><th>المرحلة والزمن</th><th>دور المعلم</th><th>دور الطالب</th><th>الاستراتيجية</th></tr><tr><td>تمهيد (٥ د)</td><td>يطرح سؤال التعلم القبلي والتمهيد</td><td>يجيب ويتوقع</td><td>العصف الذهني</td></tr><tr><td>استكشاف (٧ د)</td><td>يحسب الطلاب ت(س) لتوزيع ث(٣، ٠٫٥) من الجدول ويقارنونها بـ ن ب</td><td>يلاحظ ويستنتج القاعدة</td><td>التعلم بالاكتشاف</td></tr><tr><td>نمذجة: مثال ١ (٦ د)</td><td>إذا كان س ∼ ث(٢٠، ٠٫٢٥) فأوجد ت(س) و ع(س)<br>ت(س) = ٢٠ × ٠٫٢٥ = ٥<br>ع<sup>٢</sup>(س) = ٥ × ٠٫٧٥ = ٣٫٧٥ ⟸ ع(س) = ١٫٩٤ <i>(لأقرب ثلاثة أرقام معنوية)</i></td><td>يدوّن الخطوة وسببها</td><td>النمذجة</td></tr><tr><td>تطبيق (١١ د)</td><td><b>تمرين ١:</b> رمي حجر نرد ٣٠ مرة، و س عدد مرات ظهور ٦. أوجد ت(س) و ع<sup>٢</sup>(س) <i>(الإجابة: ٥ ، <sup>٢٥</sup>⁄<sub>٦</sub>)</i><br><b>تمرين ٢:</b> إذا كان ت(س) = ٦ و ع<sup>٢</sup>(س) = ٤٫٢ فأوجد ن و ب <i>(الإجابة: ب = ٠٫٣ ، ن = ٢٠)</i></td><td>يحل ثنائيًا ويصحح مع زميله</td><td>التعلم التعاوني والمتمايز</td></tr><tr><td>غلق (٥ د)</td><td>يلخص القواعد والأخطاء الشائعة</td><td>يجيب تذكرة الخروج</td><td>—</td></tr></table>",
+  "formative_html": "<p><b>نشاط فردي/ثنائي:</b> نسبة التالف ٢٪، و س عدد التالف في عينة من ٥٠٠. أوجد ع<sup>٢</sup>(س) <i>(الإجابة: ٩٫٨)</i></p><p><b>نشاط علاجي للمتعثرين:</b> إذا كان س ∼ ث(١٠، ٠٫٤) فإن ت(س) = ٤ / ٢٫٤ / ٠٫٤ / ٦ <i>(تلميح: ن × ب)</i></p><p><b>سؤال قدرات عليا للمتميزين:</b> إذا كان ت(س) = ٣ و ع<sup>٢</sup>(س) = ٢ فأوجد ن و ب <i>(الإجابة: ب = <sup>١</sup>⁄<sub>٣</sub> ، ن = ٩)</i></p>",
+  "final_html": "<p><b>تذكرة خروج:</b> إذا كان س ∼ ث(١٠، ٠٫٤) فإن ع<sup>٢</sup>(س) =</p><p>⬭ ٢٫٤<br>⬭ ٤<br>⬭ ١٫٦<br>⬭ ٠٫٢٤</p><p><b>الواجب:</b> واجب إلكتروني على منصة نور، ومراجعة الدرس وبنك أسئلته على منصة «إمبراطورية الرياضيات».</p>",
+  "homework": [
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "إذا كان س ∼ ث(١٠، ٠٫٤) فإن ت(س) تساوي",
+    "html": "إذا كان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi><mo>∼</mo><mi mathvariant=\"normal\">ث</mi><mo>(</mo><mn>١٠</mn><mo>،</mo><mn>٠٫٤</mn><mo>)</mo></math> فإن <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ت</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>)</mo></math> تساوي",
+    "options": [
+     "٤",
+     "٢٫٤",
+     "٠٫٤",
+     "٦"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "إذا كان س ∼ ث(١٠، ٠٫٤) فإن ع²(س) تساوي",
+    "html": "إذا كان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi><mo>∼</mo><mi mathvariant=\"normal\">ث</mi><mo>(</mo><mn>١٠</mn><mo>،</mo><mn>٠٫٤</mn><mo>)</mo></math> فإن <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msup><mi mathvariant=\"normal\">ع</mi><mrow><mn>٢</mn></mrow></msup><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>)</mo></math> تساوي",
+    "options": [
+     "٢٫٤",
+     "٤",
+     "١٫٦",
+     "٠٫٢٤"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "إذا كان س ∼ ث(٢٠، ٠٫٢٥) فإن ت(س) تساوي",
+    "html": "إذا كان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi><mo>∼</mo><mi mathvariant=\"normal\">ث</mi><mo>(</mo><mn>٢٠</mn><mo>،</mo><mn>٠٫٢٥</mn><mo>)</mo></math> فإن <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ت</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>)</mo></math> تساوي",
+    "options": [
+     "٥",
+     "١٥",
+     "٠٫٢٥",
+     "٣٫٧٥"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "رُمي حجر نرد منتظم ٣٠ مرة، وكان س عدد مرات ظهور العدد ٦. قيمة ت(س) هي",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ر</mi><mo>ُ</mo><mi mathvariant=\"normal\">مي</mi></math> حجر نرد منتظم <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mn>٣٠</mn></math> مرة، وكان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi></math> عدد مرات ظهور العدد <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mn>٦</mn><mo>.</mo></math> قيمة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ت</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>)</mo></math> هي",
+    "options": [
+     "٥",
+     "٦",
+     "٢٥",
+     "١/٦"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "رُميت قطعة نقد منتظمة ١٠٠ مرة. القيمة المتوقعة لعدد الصور هي",
+    "html": "رُميت قطعة نقد منتظمة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mn>١٠٠</mn></math> مرة. القيمة المتوقعة لعدد الصور هي",
+    "options": [
+     "٥٠",
+     "١٠٠",
+     "٢٥",
+     "٥"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "إذا كان س ∼ ث(١٠، ٠٫٤) فإن الانحراف المعياري ع(س) لأقرب ثلاثة أرقام معنوية يساوي",
+    "html": "إذا كان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi><mo>∼</mo><mi mathvariant=\"normal\">ث</mi><mo>(</mo><mn>١٠</mn><mo>،</mo><mn>٠٫٤</mn><mo>)</mo></math> فإن الانحراف المعياري <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ع</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>)</mo></math> لأقرب ثلاثة أرقام معنوية يساوي",
+    "options": [
+     "١٫٥٥",
+     "٢٫٤",
+     "٢",
+     "٥٫٧٦"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "إذا كان س ∼ ث(٢٠، ٠٫٢٥) فإن ع²(س) تساوي",
+    "html": "إذا كان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi><mo>∼</mo><mi mathvariant=\"normal\">ث</mi><mo>(</mo><mn>٢٠</mn><mo>،</mo><mn>٠٫٢٥</mn><mo>)</mo></math> فإن <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msup><mi mathvariant=\"normal\">ع</mi><mrow><mn>٢</mn></mrow></msup><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>)</mo></math> تساوي",
+    "options": [
+     "٣٫٧٥",
+     "٥",
+     "١٫٢٥",
+     "١٥"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "رُمي حجر نرد منتظم ٣٠ مرة، وكان س عدد مرات ظهور العدد ٦. قيمة ع²(س) هي",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ر</mi><mo>ُ</mo><mi mathvariant=\"normal\">مي</mi></math> حجر نرد منتظم <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mn>٣٠</mn></math> مرة، وكان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi></math> عدد مرات ظهور العدد <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mn>٦</mn><mo>.</mo></math> قيمة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msup><mi mathvariant=\"normal\">ع</mi><mrow><mn>٢</mn></mrow></msup><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>)</mo></math> هي",
+    "options": [
+     "٢٥/٦",
+     "٥",
+     "٥/٣٦",
+     "٢٥"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "رُميت قطعة نقد منتظمة ١٠٠ مرة، وكان س عدد الصور. الانحراف المعياري ع(س) يساوي",
+    "html": "رُميت قطعة نقد منتظمة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mn>١٠٠</mn></math> مرة، وكان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi></math> عدد الصور. الانحراف المعياري <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ع</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>)</mo></math> يساوي",
+    "options": [
+     "٥",
+     "٢٥",
+     "٥٠",
+     "١٠"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "نسبة القطع التالفة في مصنع ٢٪، وكان س عدد القطع التالفة في عينة من ٥٠٠ قطعة. قيمة ع²(س) هي",
+    "html": "نسبة القطع التالفة في مصنع <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mn>٢</mn><mo>٪</mo><mo>،</mo></math> وكان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi></math> عدد القطع التالفة في عينة من <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mn>٥٠٠</mn></math> قطعة. قيمة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msup><mi mathvariant=\"normal\">ع</mi><mrow><mn>٢</mn></mrow></msup><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>)</mo></math> هي",
+    "options": [
+     "٩٫٨",
+     "١٠",
+     "٠٫٩٨",
+     "٩٨"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 3,
+    "degree": 1,
+    "text": "إذا كان س ∼ ث(ن، ب) و ت(س) = ٦ و ع²(س) = ٤٫٢ فإن قيمة ب هي",
+    "html": "إذا كان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi><mo>∼</mo><mi mathvariant=\"normal\">ث</mi><mo>(</mo><mi mathvariant=\"normal\">ن</mi><mo>،</mo><mi mathvariant=\"normal\">ب</mi><mo>)</mo></math> و <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ت</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>)</mo><mo>=</mo><mn>٦</mn></math> و <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msup><mi mathvariant=\"normal\">ع</mi><mrow><mn>٢</mn></mrow></msup><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>)</mo><mo>=</mo><mn>٤٫٢</mn></math> فإن قيمة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ب</mi></math> هي",
+    "options": [
+     "٠٫٣",
+     "٠٫٧",
+     "٠٫٦",
+     "٠٫٤٢"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 3,
+    "degree": 1,
+    "text": "إذا كان س ∼ ث(ن، ب) و ت(س) = ٣ و ع²(س) = ٢ فإن قيمة ب هي",
+    "html": "إذا كان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi><mo>∼</mo><mi mathvariant=\"normal\">ث</mi><mo>(</mo><mi mathvariant=\"normal\">ن</mi><mo>،</mo><mi mathvariant=\"normal\">ب</mi><mo>)</mo></math> و <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ت</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>)</mo><mo>=</mo><mn>٣</mn></math> و <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msup><mi mathvariant=\"normal\">ع</mi><mrow><mn>٢</mn></mrow></msup><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>)</mo><mo>=</mo><mn>٢</mn></math> فإن قيمة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ب</mi></math> هي",
+    "options": [
+     "١/٣",
+     "٢/٣",
+     "١/٢",
+     "٣/٢"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 3,
+    "degree": 1,
+    "text": "إذا كان س ∼ ث(١٠، ٠٫٥) فإن مجموع س² ل(س) يساوي",
+    "html": "إذا كان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi><mo>∼</mo><mi mathvariant=\"normal\">ث</mi><mo>(</mo><mn>١٠</mn><mo>،</mo><mn>٠٫٥</mn><mo>)</mo></math> فإن مجموع <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٢</mn></mrow></msup><mi mathvariant=\"normal\">ل</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>)</mo></math> يساوي",
+    "options": [
+     "٢٧٫٥",
+     "٢٥",
+     "٢٫٥",
+     "٣٠"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 3,
+    "degree": 1,
+    "text": "لاعب يسجل الرمية الحرة باحتمال ٠٫٨، ونفّذ ١٥ رمية مستقلة. الانحراف المعياري لعدد الرميات المسجلة لأقرب ثلاثة أرقام معنوية هو",
+    "html": "لاعب يسجل الرمية الحرة باحتمال <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mn>٠٫٨</mn><mo>،</mo></math> ونفّذ <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mn>١٥</mn></math> رمية مستقلة. الانحراف المعياري لعدد الرميات المسجلة لأقرب ثلاثة أرقام معنوية هو",
+    "options": [
+     "١٫٥٥",
+     "٢٫٤",
+     "١٢",
+     "١٫٢"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 3,
+    "degree": 1,
+    "text": "إذا كان س ∼ ث(ن، ٠٫٢) و ع²(س) = ٤ فإن قيمة ن هي",
+    "html": "إذا كان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi><mo>∼</mo><mi mathvariant=\"normal\">ث</mi><mo>(</mo><mi mathvariant=\"normal\">ن</mi><mo>،</mo><mn>٠٫٢</mn><mo>)</mo></math> و <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msup><mi mathvariant=\"normal\">ع</mi><mrow><mn>٢</mn></mrow></msup><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>)</mo><mo>=</mo><mn>٤</mn></math> فإن قيمة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ن</mi></math> هي",
+    "options": [
+     "٢٥",
+     "٢٠",
+     "٥",
+     "١٦"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "g12b-u4-l3",
+  "track": "g12b",
+  "grade": "الثاني عشر أساسي",
+  "unit": "الوحدة الرابعة: توزيع ذي الحدين والتوزيعات الهندسية",
+  "lesson": "٤-٣ التوزيع الهندسي",
+  "extra_objective": "أستطيع أن أتعرف التوزيع الهندسي وأحسب احتمال أن يحدث أول نجاح في المحاولة ر.",
+  "criteria": "all",
+  "taxonomies": [
+   "604",
+   "605"
+  ],
+  "strategies": [
+   "4",
+   "8",
+   "1",
+   "9"
+  ],
+  "teaching_aids": [
+   "0",
+   "3",
+   "5",
+   "6"
+  ],
+  "concepts_html": "<p><b>التوزيع الهندسي</b></p><ul><li>س عدد المحاولات المستقلة حتى أول نجاح، واحتمال النجاح ب ثابت</li><li>ل(س = ر) = (١ − ب)<sup>ر − ١</sup> ب حيث ر = ١ ، ٢ ، ٣ ، …</li><li>ل(س &gt; ر) = (١ − ب)<sup>ر</sup> ، ل(س ≤ ر) = ١ − (١ − ب)<sup>ر</sup></li></ul><p><b>أخطاء شائعة:</b></p><ul><li>✗ ل(س = ٣) = (١ − ب)<sup>٣</sup> ب ← الصحيح: (١ − ب)<sup>٢</sup> ب لأن هناك فشلين قبل النجاح</li></ul>",
+  "warmup_html": "<p><b>التعلم القبلي:</b> احسب (<sup>٥</sup>⁄<sub>٦</sub>)<sup>٢</sup> × <sup>١</sup>⁄<sub>٦</sub> <i>(الإجابة: <sup>٢٥</sup>⁄<sub>٢١٦</sub>)</i></p><p><b>التمهيد:</b> «ترمي حجر نرد حتى يظهر ٦، ما احتمال أن تحتاج إلى ٣ رميات بالضبط؟»</p>",
+  "procedures_html": "<table border='1' cellpadding='6' style='border-collapse:collapse;width:100%'><tr><th>المرحلة والزمن</th><th>دور المعلم</th><th>دور الطالب</th><th>الاستراتيجية</th></tr><tr><td>تمهيد (٥ د)</td><td>يطرح سؤال التعلم القبلي والتمهيد</td><td>يجيب ويتوقع</td><td>العصف الذهني</td></tr><tr><td>استكشاف (٧ د)</td><td>يقارن الطلاب بين «عدد الصور في ١٠ رميات» و«عدد الرميات حتى أول صورة» ويحددون نوع كل توزيع</td><td>يلاحظ ويستنتج القاعدة</td><td>التعلم بالاكتشاف</td></tr><tr><td>نمذجة: مثال ١ (٦ د)</td><td>احتمال نجاح الاتصال ٠٫٩. أوجد احتمال أن ينجح أول مرة في المحاولة الثانية، واحتمال أن يحتاج إلى أكثر من محاولتين<br>ل(س = ٢) = ٠٫١ × ٠٫٩ = ٠٫٠٩<br>ل(س &gt; ٢) = ٠٫١<sup>٢</sup> = ٠٫٠١</td><td>يدوّن الخطوة وسببها</td><td>النمذجة</td></tr><tr><td>تطبيق (١١ د)</td><td><b>تمرين ١:</b> رميت قطعة نقد حتى ظهرت الصورة. أوجد ل(٢ ≤ س ≤ ٤) <i>(الإجابة: <sup>٧</sup>⁄<sub>١٦</sub>)</i><br><b>تمرين ٢:</b> س هندسي بـ ب = ٠٫٤. أوجد ل(س ≥ ٣) <i>(الإجابة: ٠٫٣٦)</i></td><td>يحل ثنائيًا ويصحح مع زميله</td><td>التعلم التعاوني والمتمايز</td></tr><tr><td>غلق (٥ د)</td><td>يلخص القواعد والأخطاء الشائعة</td><td>يجيب تذكرة الخروج</td><td>—</td></tr></table>",
+  "formative_html": "<p><b>نشاط فردي/ثنائي:</b> رمي حجر نرد حتى ظهر ٦. أوجد ل(س &gt; ٣) <i>(الإجابة: <sup>١٢٥</sup>⁄<sub>٢١٦</sub>)</i></p><p><b>نشاط علاجي للمتعثرين:</b> رمي حجر نرد حتى ظهر ٦. ل(س = ١) = <sup>١</sup>⁄<sub>٦</sub> / <sup>٥</sup>⁄<sub>٦</sub> / <sup>٥</sup>⁄<sub>٣٦</sub> / ١ <i>(تلميح: النجاح من أول رمية)</i></p><p><b>سؤال قدرات عليا للمتميزين:</b> أثبت أن <sup>ل(س = ر + ١)</sup>⁄<sub>ل(س = ر)</sub> = ١ − ب <i>(الإجابة: بقسمة (١ − ب)<sup>ر</sup>ب على (١ − ب)<sup>ر − ١</sup>ب)</i></p>",
+  "final_html": "<p><b>تذكرة خروج:</b> أيّ مما يأتي يتبع التوزيع الهندسي؟</p><p>⬭ عدد الرميات حتى أول صورة<br>⬭ عدد الصور في ١٠ رميات<br>⬭ مجموع حجري نرد<br>⬭ طول طالب</p><p><b>الواجب:</b> واجب إلكتروني على منصة نور، ومراجعة الدرس وبنك أسئلته على منصة «إمبراطورية الرياضيات».</p>",
+  "homework": [
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "رُمي حجر نرد منتظم مرارًا حتى ظهر العدد ٦ لأول مرة، وكان س عدد الرميات. قيمة ل(س = ١) هي",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ر</mi><mo>ُ</mo><mi mathvariant=\"normal\">مي</mi></math> حجر نرد منتظم مرارًا حتى ظهر العدد <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mn>٦</mn></math> لأول مرة، وكان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi></math> عدد الرميات. قيمة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ل</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>=</mo><mn>١</mn><mo>)</mo></math> هي",
+    "options": [
+     "١/٦",
+     "٥/٦",
+     "٥/٣٦",
+     "١"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "رُمي حجر نرد منتظم مرارًا حتى ظهر العدد ٦ لأول مرة، وكان س عدد الرميات. قيمة ل(س = ٢) هي",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ر</mi><mo>ُ</mo><mi mathvariant=\"normal\">مي</mi></math> حجر نرد منتظم مرارًا حتى ظهر العدد <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mn>٦</mn></math> لأول مرة، وكان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi></math> عدد الرميات. قيمة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ل</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>=</mo><mn>٢</mn><mo>)</mo></math> هي",
+    "options": [
+     "٥/٣٦",
+     "١/٣٦",
+     "١/٣",
+     "٢٥/٣٦"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "رُميت قطعة نقد منتظمة مرارًا حتى ظهرت الصورة لأول مرة، وكان س عدد الرميات. قيمة ل(س = ٤) هي",
+    "html": "رُميت قطعة نقد منتظمة مرارًا حتى ظهرت الصورة لأول مرة، وكان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi></math> عدد الرميات. قيمة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ل</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>=</mo><mn>٤</mn><mo>)</mo></math> هي",
+    "options": [
+     "١/١٦",
+     "١/٨",
+     "١/٤",
+     "١٥/١٦"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "المتغير س يتبع التوزيع الهندسي باحتمال نجاح ب = ٠٫٣ ، حيث س عدد المحاولات حتى حدوث أول نجاح. قيمة ل(س = ٣) هي",
+    "html": "المتغير <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi></math> يتبع التوزيع الهندسي باحتمال <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">نجاح</mi><mi mathvariant=\"normal\">ب</mi><mo>=</mo><mn>٠٫٣</mn><mo>،</mo></math> حيث <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi></math> عدد المحاولات حتى حدوث أول <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">نجاح</mi><mo>.</mo></math> قيمة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ل</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>=</mo><mn>٣</mn><mo>)</mo></math> هي",
+    "options": [
+     "٠٫١٤٧",
+     "٠٫٠٦٣",
+     "٠٫٣",
+     "٠٫٤٤١"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "إذا كان س يتبع التوزيع الهندسي باحتمال نجاح ب فإن ل(س = ر) يساوي",
+    "html": "إذا كان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi></math> يتبع التوزيع الهندسي باحتمال <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">نجاح</mi><mi mathvariant=\"normal\">ب</mi></math> فإن <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ل</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>=</mo><mi mathvariant=\"normal\">ر</mi><mo>)</mo></math> يساوي",
+    "options": [
+     "(١ − ب)^(ر − ١) ب",
+     "(١ − ب)^ر ب",
+     "ب^(ر − ١)(١ − ب)",
+     "(١ − ب)^(ر − ١)"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "أيّ المتغيرات الآتية يتبع التوزيع الهندسي؟",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">أي</mi><mo>ّ</mo></math> المتغيرات الآتية يتبع التوزيع الهندسي؟",
+    "options": [
+     "عدد الرميات حتى ظهور أول صورة",
+     "عدد الصور في ١٠ رميات",
+     "مجموع العددين عند رمي حجري نرد",
+     "عدد الطلاب الغائبين في يوم ما"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "احتمال أن ينجح جهاز في الاتصال ٠٫٩ في كل محاولة مستقلة. احتمال أن ينجح الاتصال لأول مرة في المحاولة الثانية هو",
+    "html": "احتمال أن ينجح جهاز في الاتصال <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mn>٠٫٩</mn></math> في كل محاولة مستقلة. احتمال أن ينجح الاتصال لأول مرة في المحاولة الثانية هو",
+    "options": [
+     "٠٫٠٩",
+     "٠٫٩",
+     "٠٫٨١",
+     "٠٫٠١"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "رُمي حجر نرد منتظم مرارًا حتى ظهر العدد ٦ لأول مرة، وكان س عدد الرميات. قيمة ل(س = ٣) هي",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ر</mi><mo>ُ</mo><mi mathvariant=\"normal\">مي</mi></math> حجر نرد منتظم مرارًا حتى ظهر العدد <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mn>٦</mn></math> لأول مرة، وكان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi></math> عدد الرميات. قيمة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ل</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>=</mo><mn>٣</mn><mo>)</mo></math> هي",
+    "options": [
+     "٢٥/٢١٦",
+     "١/٢١٦",
+     "٥/٢١٦",
+     "١/٢"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "رُمي حجر نرد منتظم مرارًا حتى ظهر العدد ٦ لأول مرة، وكان س عدد الرميات. قيمة ل(س > ٣) هي",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ر</mi><mo>ُ</mo><mi mathvariant=\"normal\">مي</mi></math> حجر نرد منتظم مرارًا حتى ظهر العدد <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mn>٦</mn></math> لأول مرة، وكان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi></math> عدد الرميات. قيمة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ل</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>&gt;</mo><mn>٣</mn><mo>)</mo></math> هي",
+    "options": [
+     "١٢٥/٢١٦",
+     "٢٥/٢١٦",
+     "٩١/٢١٦",
+     "١/٢"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "رُمي حجر نرد منتظم مرارًا حتى ظهر العدد ٦ لأول مرة، وكان س عدد الرميات. قيمة ل(س ≤ ٣) هي",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ر</mi><mo>ُ</mo><mi mathvariant=\"normal\">مي</mi></math> حجر نرد منتظم مرارًا حتى ظهر العدد <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mn>٦</mn></math> لأول مرة، وكان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi></math> عدد الرميات. قيمة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ل</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>≤</mo><mn>٣</mn><mo>)</mo></math> هي",
+    "options": [
+     "٩١/٢١٦",
+     "١٢٥/٢١٦",
+     "١/٢",
+     "٢٥/٢١٦"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "رُميت قطعة نقد منتظمة مرارًا حتى ظهرت الصورة لأول مرة، وكان س عدد الرميات. قيمة ل(س ≤ ٥) هي",
+    "html": "رُميت قطعة نقد منتظمة مرارًا حتى ظهرت الصورة لأول مرة، وكان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi></math> عدد الرميات. قيمة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ل</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>≤</mo><mn>٥</mn><mo>)</mo></math> هي",
+    "options": [
+     "٣١/٣٢",
+     "١/٣٢",
+     "٥/٣٢",
+     "١/٢"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "المتغير س يتبع التوزيع الهندسي باحتمال نجاح ب = ٠٫٣ ، حيث س عدد المحاولات حتى حدوث أول نجاح. قيمة ل(س > ٢) هي",
+    "html": "المتغير <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi></math> يتبع التوزيع الهندسي باحتمال <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">نجاح</mi><mi mathvariant=\"normal\">ب</mi><mo>=</mo><mn>٠٫٣</mn><mo>،</mo></math> حيث <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi></math> عدد المحاولات حتى حدوث أول <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">نجاح</mi><mo>.</mo></math> قيمة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ل</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>&gt;</mo><mn>٢</mn><mo>)</mo></math> هي",
+    "options": [
+     "٠٫٤٩",
+     "٠٫٥١",
+     "٠٫٢١",
+     "٠٫٧"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "المتغير س يتبع التوزيع الهندسي باحتمال نجاح ب = ٠٫٣ ، حيث س عدد المحاولات حتى حدوث أول نجاح. قيمة ل(س ≤ ٤) لأقرب ثلاثة أرقام معنوية هي",
+    "html": "المتغير <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi></math> يتبع التوزيع الهندسي باحتمال <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">نجاح</mi><mi mathvariant=\"normal\">ب</mi><mo>=</mo><mn>٠٫٣</mn><mo>،</mo></math> حيث <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi></math> عدد المحاولات حتى حدوث أول <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">نجاح</mi><mo>.</mo></math> قيمة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ل</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>≤</mo><mn>٤</mn><mo>)</mo></math> لأقرب ثلاثة أرقام معنوية هي",
+    "options": [
+     "٠٫٧٦٠",
+     "٠٫٢٤٠",
+     "٠٫١٠٣",
+     "٠٫٣٤٣"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 3,
+    "degree": 1,
+    "text": "رُميت قطعة نقد منتظمة مرارًا حتى ظهرت الصورة لأول مرة، وكان س عدد الرميات. قيمة ل(٢ ≤ س ≤ ٤) هي",
+    "html": "رُميت قطعة نقد منتظمة مرارًا حتى ظهرت الصورة لأول مرة، وكان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi></math> عدد الرميات. قيمة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ل</mi><mo>(</mo><mn>٢</mn><mo>≤</mo><mi mathvariant=\"normal\">س</mi><mo>≤</mo><mn>٤</mn><mo>)</mo></math> هي",
+    "options": [
+     "٧/١٦",
+     "٣/٨",
+     "١٥/١٦",
+     "١/٢"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 3,
+    "degree": 1,
+    "text": "إذا كان س يتبع التوزيع الهندسي باحتمال نجاح ب فإن (ل(س = ر + ١))/(ل(س = ر)) يساوي",
+    "html": "إذا كان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi></math> يتبع التوزيع الهندسي باحتمال <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">نجاح</mi><mi mathvariant=\"normal\">ب</mi></math> فإن <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mfrac><mrow><mi mathvariant=\"normal\">ل</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>=</mo><mi mathvariant=\"normal\">ر</mi><mo>+</mo><mn>١</mn><mo>)</mo></mrow><mrow><mi mathvariant=\"normal\">ل</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>=</mo><mi mathvariant=\"normal\">ر</mi><mo>)</mo></mrow></mfrac></math> يساوي",
+    "options": [
+     "١ − ب",
+     "ب",
+     "١/ب",
+     "ر"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "g12b-u4-l4",
+  "track": "g12b",
+  "grade": "الثاني عشر أساسي",
+  "unit": "الوحدة الرابعة: توزيع ذي الحدين والتوزيعات الهندسية",
+  "lesson": "٤-٤ المنوال والقيمة المتوقعة للتوزيع الهندسي",
+  "extra_objective": "أستطيع أن أحدد منوال التوزيع الهندسي وأحسب قيمته المتوقعة وأستخدمهما في حل مسائل.",
+  "criteria": "all",
+  "taxonomies": [
+   "604",
+   "605"
+  ],
+  "strategies": [
+   "4",
+   "8",
+   "1",
+   "9"
+  ],
+  "teaching_aids": [
+   "0",
+   "3",
+   "5",
+   "6"
+  ],
+  "concepts_html": "<p><b>المنوال والقيمة المتوقعة للتوزيع الهندسي</b></p><ul><li>ت(س) = <sup>١</sup>⁄<sub>ب</sub></li><li>من ت(س) نجد ب = <sup>١</sup>⁄<sub>ت(س)</sub> ثم نحسب أي احتمال</li><li>المنوال = ١ دائمًا، لأن ل(س = ١) = ب أكبر من أي احتمال آخر</li></ul><p><b>أخطاء شائعة:</b></p><ul><li>✗ ت(س) = ب ← الصحيح: <sup>١</sup>⁄<sub>ب</sub>، فإذا كان ب = ٠٫٢٥ نتوقع ٤ محاولات</li></ul>",
+  "warmup_html": "<p><b>التعلم القبلي:</b> إذا كان احتمال النجاح <sup>١</sup>⁄<sub>٦</sub>، كم رمية تتوقع حتى أول نجاح؟ <i>(الإجابة: ٦)</i></p><p><b>التمهيد:</b> «كم مرة نتوقع أن نرمي قطعة النقد حتى تظهر الصورة؟»</p>",
+  "procedures_html": "<table border='1' cellpadding='6' style='border-collapse:collapse;width:100%'><tr><th>المرحلة والزمن</th><th>دور المعلم</th><th>دور الطالب</th><th>الاستراتيجية</th></tr><tr><td>تمهيد (٥ د)</td><td>يطرح سؤال التعلم القبلي والتمهيد</td><td>يجيب ويتوقع</td><td>العصف الذهني</td></tr><tr><td>استكشاف (٧ د)</td><td>يكرر الطلاب تجربة رمي قطعة نقد حتى ظهور الصورة ١٠ مرات، ويحسبون المتوسط ويحددون القيمة الأكثر تكرارًا</td><td>يلاحظ ويستنتج القاعدة</td><td>التعلم بالاكتشاف</td></tr><tr><td>نمذجة: مثال ١ (٦ د)</td><td>إذا كان س هندسيًا و ت(س) = ٤ فأوجد ل(س &gt; ٤)<br>ب = <sup>١</sup>⁄<sub>٤</sub> = ٠٫٢٥<br>ل(س &gt; ٤) = ٠٫٧٥<sup>٤</sup> = ٠٫٣١٦</td><td>يدوّن الخطوة وسببها</td><td>النمذجة</td></tr><tr><td>تطبيق (١١ د)</td><td><b>تمرين ١:</b> لاعب يسجل باحتمال ٠٫٧. أوجد ت(س) لعدد المحاولات حتى أول تسجيل <i>(الإجابة: ١٫٤٣)</i><br><b>تمرين ٢:</b> إذا كان ت(س) = ٥ فأوجد ل(س = ٢) <i>(الإجابة: ٠٫١٦)</i></td><td>يحل ثنائيًا ويصحح مع زميله</td><td>التعلم التعاوني والمتمايز</td></tr><tr><td>غلق (٥ د)</td><td>يلخص القواعد والأخطاء الشائعة</td><td>يجيب تذكرة الخروج</td><td>—</td></tr></table>",
+  "formative_html": "<p><b>نشاط فردي/ثنائي:</b> رمي حجر نرد حتى ظهر ٦. ما احتمال أن يزيد عدد الرميات على قيمته المتوقعة؟ <i>(الإجابة: ٠٫٣٣٥)</i></p><p><b>نشاط علاجي للمتعثرين:</b> إذا كان ب = ٠٫٢ فإن ت(س) = ٥ / ٠٫٢ / ٤ / ٨ <i>(تلميح: <sup>١</sup>⁄<sub>ب</sub>)</i></p><p><b>سؤال قدرات عليا للمتميزين:</b> إذا كان ت(س) = ١٠ فأوجد ل(س &gt; ١٠) <i>(الإجابة: ٠٫٣٤٩)</i></p>",
+  "final_html": "<p><b>تذكرة خروج:</b> رميت قطعة نقد حتى ظهرت الصورة. القيمة المتوقعة لعدد الرميات:</p><p>⬭ ٢<br>⬭ ١<br>⬭ ٠٫٥<br>⬭ ٤</p><p><b>الواجب:</b> واجب إلكتروني على منصة نور، ومراجعة الدرس وبنك أسئلته على منصة «إمبراطورية الرياضيات».</p>",
+  "homework": [
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "رُمي حجر نرد منتظم مرارًا حتى ظهر العدد ٦. القيمة المتوقعة لعدد الرميات هي",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ر</mi><mo>ُ</mo><mi mathvariant=\"normal\">مي</mi></math> حجر نرد منتظم مرارًا حتى ظهر العدد <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mn>٦</mn><mo>.</mo></math> القيمة المتوقعة لعدد الرميات هي",
+    "options": [
+     "٦",
+     "١/٦",
+     "٣٫٥",
+     "٥"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "رُميت قطعة نقد منتظمة مرارًا حتى ظهرت الصورة. القيمة المتوقعة لعدد الرميات هي",
+    "html": "رُميت قطعة نقد منتظمة مرارًا حتى ظهرت الصورة. القيمة المتوقعة لعدد الرميات هي",
+    "options": [
+     "٢",
+     "١",
+     "٠٫٥",
+     "٤"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "المتغير س يتبع التوزيع الهندسي باحتمال نجاح ب = ٠٫٢٥ ، حيث س عدد المحاولات حتى أول نجاح. قيمة ت(س) هي",
+    "html": "المتغير <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi></math> يتبع التوزيع الهندسي باحتمال <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">نجاح</mi><mi mathvariant=\"normal\">ب</mi><mo>=</mo><mn>٠٫٢٥</mn><mo>،</mo></math> حيث <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi></math> عدد المحاولات حتى أول <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">نجاح</mi><mo>.</mo></math> قيمة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ت</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>)</mo></math> هي",
+    "options": [
+     "٤",
+     "٠٫٢٥",
+     "٣",
+     "٠٫٧٥"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "المتغير س يتبع التوزيع الهندسي باحتمال نجاح ب = ٠٫٢ ، حيث س عدد المحاولات حتى أول نجاح. قيمة ت(س) هي",
+    "html": "المتغير <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi></math> يتبع التوزيع الهندسي باحتمال <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">نجاح</mi><mi mathvariant=\"normal\">ب</mi><mo>=</mo><mn>٠٫٢</mn><mo>،</mo></math> حيث <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi></math> عدد المحاولات حتى أول <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">نجاح</mi><mo>.</mo></math> قيمة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ت</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>)</mo></math> هي",
+    "options": [
+     "٥",
+     "٠٫٢",
+     "٤",
+     "٨"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "المتغير س يتبع التوزيع الهندسي باحتمال نجاح ب = ٠٫٤ ، حيث س عدد المحاولات حتى أول نجاح. قيمة ت(س) هي",
+    "html": "المتغير <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi></math> يتبع التوزيع الهندسي باحتمال <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">نجاح</mi><mi mathvariant=\"normal\">ب</mi><mo>=</mo><mn>٠٫٤</mn><mo>،</mo></math> حيث <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi></math> عدد المحاولات حتى أول <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">نجاح</mi><mo>.</mo></math> قيمة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ت</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>)</mo></math> هي",
+    "options": [
+     "٢٫٥",
+     "٠٫٤",
+     "٢",
+     "٤"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "المتغير س يتبع التوزيع الهندسي باحتمال نجاح ب = ٠٫٠٥ ، حيث س عدد المحاولات حتى أول نجاح. قيمة ت(س) هي",
+    "html": "المتغير <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi></math> يتبع التوزيع الهندسي باحتمال <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">نجاح</mi><mi mathvariant=\"normal\">ب</mi><mo>=</mo><mn>٠٫٠٥</mn><mo>،</mo></math> حيث <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi></math> عدد المحاولات حتى أول <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">نجاح</mi><mo>.</mo></math> قيمة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ت</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>)</mo></math> هي",
+    "options": [
+     "٢٠",
+     "٥",
+     "٠٫٠٥",
+     "٩٥"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "المتغير س يتبع التوزيع الهندسي باحتمال نجاح ب = ٠٫٨ ، حيث س عدد المحاولات حتى أول نجاح. قيمة ت(س) هي",
+    "html": "المتغير <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi></math> يتبع التوزيع الهندسي باحتمال <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">نجاح</mi><mi mathvariant=\"normal\">ب</mi><mo>=</mo><mn>٠٫٨</mn><mo>،</mo></math> حيث <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi></math> عدد المحاولات حتى أول <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">نجاح</mi><mo>.</mo></math> قيمة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ت</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>)</mo></math> هي",
+    "options": [
+     "١٫٢٥",
+     "٠٫٨",
+     "١٫٨",
+     "٥"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "إذا كان س يتبع التوزيع الهندسي و ت(س) = ٥ فإن ل(س = ٢) تساوي",
+    "html": "إذا كان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi></math> يتبع التوزيع الهندسي و <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ت</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>)</mo><mo>=</mo><mn>٥</mn></math> فإن <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ل</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>=</mo><mn>٢</mn><mo>)</mo></math> تساوي",
+    "options": [
+     "٠٫١٦",
+     "٠٫٢",
+     "٠٫٠٤",
+     "٠٫٦٤"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "لاعب يسجل الرمية باحتمال ٠٫٧ في كل محاولة مستقلة. القيمة المتوقعة لعدد المحاولات حتى أول تسجيل (لأقرب ثلاثة أرقام معنوية) هي",
+    "html": "لاعب يسجل الرمية باحتمال <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mn>٠٫٧</mn></math> في كل محاولة مستقلة. القيمة المتوقعة لعدد المحاولات حتى أول تسجيل (لأقرب ثلاثة أرقام معنوية) هي",
+    "options": [
+     "١٫٤٣",
+     "٠٫٧٠٠",
+     "٣٫٣٣",
+     "٧٫٠٠"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "اللاعب أ يسجل باحتمال ٠٫٣ واللاعب ب يسجل باحتمال ٠٫٤ في كل محاولة. أيّ العبارات الآتية صحيحة؟",
+    "html": "اللاعب <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">أ</mi></math> يسجل باحتمال <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mn>٠٫٣</mn></math> واللاعب <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ب</mi></math> يسجل باحتمال <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mn>٠٫٤</mn></math> في كل محاولة. <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">أي</mi><mo>ّ</mo></math> العبارات الآتية صحيحة؟",
+    "options": [
+     "القيمة المتوقعة لمحاولات ب أقل",
+     "القيمة المتوقعة لمحاولات أ أقل",
+     "القيمتان المتوقعتان متساويتان",
+     "لا يمكن المقارنة"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "رُميت قطعة نقد منتظمة مرارًا حتى ظهرت الصورة، وكان س عدد الرميات. قيمة ل(س = ت(س)) هي",
+    "html": "رُميت قطعة نقد منتظمة مرارًا حتى ظهرت الصورة، وكان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi></math> عدد الرميات. قيمة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ل</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>=</mo><mi mathvariant=\"normal\">ت</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>)</mo><mo>)</mo></math> هي",
+    "options": [
+     "١/٤",
+     "١/٢",
+     "١/٨",
+     "٣/٤"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 3,
+    "degree": 1,
+    "text": "إذا كان س يتبع التوزيع الهندسي و ت(س) = ١٠ فإن ل(س > ١٠) لأقرب ثلاثة أرقام معنوية تساوي",
+    "html": "إذا كان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi></math> يتبع التوزيع الهندسي و <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ت</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>)</mo><mo>=</mo><mn>١٠</mn></math> فإن <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ل</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>&gt;</mo><mn>١٠</mn><mo>)</mo></math> لأقرب ثلاثة أرقام معنوية تساوي",
+    "options": [
+     "٠٫٣٤٩",
+     "٠٫٦٥١",
+     "٠٫١",
+     "٠٫٣٨٧"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 3,
+    "degree": 1,
+    "text": "إذا كان س يتبع التوزيع الهندسي و ت(س) = ٤ فإن ل(س > ٤) لأقرب ثلاثة أرقام معنوية تساوي",
+    "html": "إذا كان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi></math> يتبع التوزيع الهندسي و <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ت</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>)</mo><mo>=</mo><mn>٤</mn></math> فإن <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ل</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>&gt;</mo><mn>٤</mn><mo>)</mo></math> لأقرب ثلاثة أرقام معنوية تساوي",
+    "options": [
+     "٠٫٣١٦",
+     "٠٫٦٨٤",
+     "٠٫٢٥",
+     "٠٫٠٧٩١"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 3,
+    "degree": 1,
+    "text": "إذا كان س يتبع التوزيع الهندسي و ت(س) = ٢٫٥ فإن ل(س ≤ ٢) تساوي",
+    "html": "إذا كان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi></math> يتبع التوزيع الهندسي و <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ت</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>)</mo><mo>=</mo><mn>٢٫٥</mn></math> فإن <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ل</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>≤</mo><mn>٢</mn><mo>)</mo></math> تساوي",
+    "options": [
+     "٠٫٦٤",
+     "٠٫٤",
+     "٠٫٣٦",
+     "٠٫٢٤"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 3,
+    "degree": 1,
+    "text": "رُمي حجر نرد منتظم مرارًا حتى ظهر العدد ٦، وكان س عدد الرميات. احتمال أن يزيد س على قيمته المتوقعة (لأقرب ثلاثة أرقام معنوية) هو",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ر</mi><mo>ُ</mo><mi mathvariant=\"normal\">مي</mi></math> حجر نرد منتظم مرارًا حتى ظهر العدد <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mn>٦</mn><mo>،</mo></math> وكان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi></math> عدد الرميات. احتمال أن يزيد <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi></math> على قيمته المتوقعة (لأقرب ثلاثة أرقام معنوية) هو",
+    "options": [
+     "٠٫٣٣٥",
+     "٠٫١٦٧",
+     "٠٫٦٦٥",
+     "٠٫٤٠٢"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "g12b-u5-l1",
+  "track": "g12b",
+  "grade": "الثاني عشر أساسي",
+  "unit": "الوحدة الخامسة: التكامل",
+  "lesson": "٥-١ التكامل: العملية العكسية للتفاضل",
+  "extra_objective": "أستطيع أن أجد الدالة ص بمعلومية مشتقتها ءص/ءس بوصف التكامل عملية عكسية للتفاضل.",
+  "criteria": "all",
+  "taxonomies": [
+   "604",
+   "605"
+  ],
+  "strategies": [
+   "4",
+   "8",
+   "1",
+   "9"
+  ],
+  "teaching_aids": [
+   "0",
+   "3",
+   "5",
+   "6"
+  ],
+  "concepts_html": "<p><b>التكامل عكس التفاضل</b></p><ul><li>إذا كانت <sup>ءص</sup>⁄<sub>ءس</sub> = أ س<sup>ن</sup> فإن ص = <sup>أ</sup>⁄<sub>ن + ١</sub>س<sup>ن + ١</sup> + جـ حيث ن ≠ −١</li><li>نضيف ثابت التكامل جـ لأن مشتقة الثابت صفر، فللمشتقة الواحدة عدد لا نهائي من الدوال</li><li>نتحقق من الإجابة باشتقاقها</li></ul><p><b>أخطاء شائعة:</b></p><ul><li>✗ نسيان جـ ← إذا كانت <sup>ءص</sup>⁄<sub>ءس</sub> = ٢س فإن ص = س<sup>٢</sup> + جـ وليس س<sup>٢</sup> فقط</li></ul>",
+  "warmup_html": "<p><b>التعلم القبلي:</b> اشتق: س<sup>٣</sup> + ٥ ، س<sup>٣</sup> − ٢ <i>(الإجابة: ٣س<sup>٢</sup> في الحالتين)</i></p><p><b>التمهيد:</b> «دالة مشتقتها ٢س، ما هي؟ هل لها إجابة واحدة فقط؟»</p>",
+  "procedures_html": "<table border='1' cellpadding='6' style='border-collapse:collapse;width:100%'><tr><th>المرحلة والزمن</th><th>دور المعلم</th><th>دور الطالب</th><th>الاستراتيجية</th></tr><tr><td>تمهيد (٥ د)</td><td>يطرح سؤال التعلم القبلي والتمهيد</td><td>يجيب ويتوقع</td><td>العصف الذهني</td></tr><tr><td>استكشاف (٧ د)</td><td>يرسم الطلاب منحنيات ص = س<sup>٢</sup> + جـ لقيم مختلفة من جـ ويلاحظون أن لها الميل نفسه عند كل س</td><td>يلاحظ ويستنتج القاعدة</td><td>التعلم بالاكتشاف</td></tr><tr><td>نمذجة: مثال ١ (٦ د)</td><td>إذا كانت <sup>ءص</sup>⁄<sub>ءس</sub> = ٦س<sup>٢</sup> فأوجد ص<br>نزيد الأس ١ ونقسم على الأس الجديد<br>ص = <sup>٦</sup>⁄<sub>٣</sub>س<sup>٣</sup> + جـ = ٢س<sup>٣</sup> + جـ <i>(تحقق: مشتقة ٢س<sup>٣</sup> هي ٦س<sup>٢</sup>)</i></td><td>يدوّن الخطوة وسببها</td><td>النمذجة</td></tr><tr><td>تطبيق (١١ د)</td><td><b>تمرين ١:</b> إذا كانت <sup>ءص</sup>⁄<sub>ءس</sub> = ٨س<sup>٣</sup> فأوجد ص <i>(الإجابة: ص = ٢س<sup>٤</sup> + جـ)</i><br><b>تمرين ٢:</b> إذا كانت د′(س) = −٤س<sup>−٣</sup> فأوجد د(س) <i>(الإجابة: د(س) = ٢س<sup>−٢</sup> + جـ)</i></td><td>يحل ثنائيًا ويصحح مع زميله</td><td>التعلم التعاوني والمتمايز</td></tr><tr><td>غلق (٥ د)</td><td>يلخص القواعد والأخطاء الشائعة</td><td>يجيب تذكرة الخروج</td><td>—</td></tr></table>",
+  "formative_html": "<p><b>نشاط فردي/ثنائي:</b> اكتب دالة مشتقتها ١٠س<sup>٤</sup> <i>(الإجابة: ٢س<sup>٥</sup> + جـ (مثل ٢س<sup>٥</sup> + ٧))</i></p><p><b>نشاط علاجي للمتعثرين:</b> إذا كانت <sup>ءص</sup>⁄<sub>ءس</sub> = ٣س<sup>٢</sup> فإن ص = س<sup>٣</sup> + جـ / ٦س + جـ / ٣س<sup>٣</sup> + جـ / س<sup>٢</sup> + جـ <i>(تلميح: أي دالة مشتقتها ٣س<sup>٢</sup>؟)</i></p><p><b>سؤال قدرات عليا للمتميزين:</b> إذا كانت <sup>ءص</sup>⁄<sub>ءس</sub> = <sup>٦</sup>⁄<sub>س<sup>٣</sup></sub> فأوجد ص <i>(الإجابة: ص = −<sup>٣</sup>⁄<sub>س<sup>٢</sup></sub> + جـ)</i></p>",
+  "final_html": "<p><b>تذكرة خروج:</b> إذا كانت <sup>ءص</sup>⁄<sub>ءس</sub> = ٥ فإن ص =</p><p>⬭ ٥س + جـ<br>⬭ ٥ + جـ<br>⬭ ٥س<sup>٢</sup> + جـ<br>⬭ جـ</p><p><b>الواجب:</b> واجب إلكتروني على منصة نور، ومراجعة الدرس وبنك أسئلته على منصة «إمبراطورية الرياضيات».</p>",
+  "homework": [
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "إذا كانت ءص/ءس = −٣س⁻⁴ فإن ص تساوي",
+    "html": "إذا كانت <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mfrac><mrow><mi mathvariant=\"normal\">ءص</mi></mrow><mrow><mi mathvariant=\"normal\">ءس</mi></mrow></mfrac><mo>=</mo><mo>−</mo><mn>٣</mn><msup><mi mathvariant=\"normal\">س</mi><mrow><mo>−</mo><mn>٤</mn></mrow></msup></math> فإن <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ص</mi></math> تساوي",
+    "options": [
+     "س⁻³ + جـ",
+     "١٢س⁻⁵ + جـ",
+     "(٣/٤)س⁻³ + جـ",
+     "٩س⁻³ + جـ"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "إذا كانت ءص/ءس = −٤س فإن ص تساوي",
+    "html": "إذا كانت <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mfrac><mrow><mi mathvariant=\"normal\">ءص</mi></mrow><mrow><mi mathvariant=\"normal\">ءس</mi></mrow></mfrac><mo>=</mo><mo>−</mo><mn>٤</mn><mi mathvariant=\"normal\">س</mi></math> فإن <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ص</mi></math> تساوي",
+    "options": [
+     "−٢س² + جـ",
+     "−٨س² + جـ",
+     "٢س² + جـ",
+     "−٢س + جـ"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "إذا كانت ءص/ءس = −٥س^(٣/٢) فإن ص تساوي",
+    "html": "إذا كانت <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mfrac><mrow><mi mathvariant=\"normal\">ءص</mi></mrow><mrow><mi mathvariant=\"normal\">ءس</mi></mrow></mfrac><mo>=</mo><mo>−</mo><mn>٥</mn><msup><mi mathvariant=\"normal\">س</mi><mrow><mfrac><mrow><mn>٣</mn></mrow><mrow><mn>٢</mn></mrow></mfrac></mrow></msup></math> فإن <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ص</mi></math> تساوي",
+    "options": [
+     "−٢س^(٥/٢) + جـ",
+     "−٥س^(٥/٢) + جـ",
+     "−(١٥/٢)س^(١/٢) + جـ",
+     "−(٢٥/٢)س^(٥/٢) + جـ"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "إذا كانت ءص/ءس = −١٢/س⁵ فإن ص تساوي",
+    "html": "إذا كانت <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mfrac><mrow><mi mathvariant=\"normal\">ءص</mi></mrow><mrow><mi mathvariant=\"normal\">ءس</mi></mrow></mfrac><mo>=</mo><mo>−</mo><mfrac><mrow><mn>١٢</mn></mrow><mrow><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٥</mn></mrow></msup></mrow></mfrac></math> فإن <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ص</mi></math> تساوي",
+    "options": [
+     "٣/س⁴ + جـ",
+     "١٢/(٥س⁴) + جـ",
+     "٤٨/س⁴ + جـ",
+     "٢/س⁶ + جـ"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "إذا كانت د′(س) = ٣٠س⁵ فإن د(س) تساوي",
+    "html": "إذا كانت <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">د</mi><mo>′</mo><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>)</mo><mo>=</mo><mn>٣٠</mn><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٥</mn></mrow></msup></math> فإن <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">د</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>)</mo></math> تساوي",
+    "options": [
+     "٥س⁶ + جـ",
+     "١٨٠س⁶ + جـ",
+     "٦س⁶ + جـ",
+     "١٥٠س⁴ + جـ"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "إذا كانت د′(س) = −١/س² فإن د(س) تساوي",
+    "html": "إذا كانت <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">د</mi><mo>′</mo><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>)</mo><mo>=</mo><mo>−</mo><mfrac><mrow><mn>١</mn></mrow><mrow><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٢</mn></mrow></msup></mrow></mfrac></math> فإن <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">د</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>)</mo></math> تساوي",
+    "options": [
+     "١/س + جـ",
+     "−١/س + جـ",
+     "١/(٣س³) + جـ",
+     "٢/س³ + جـ"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "إذا كانت ءص/ءس = ٢ فإن ص تساوي",
+    "html": "إذا كانت <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mfrac><mrow><mi mathvariant=\"normal\">ءص</mi></mrow><mrow><mi mathvariant=\"normal\">ءس</mi></mrow></mfrac><mo>=</mo><mn>٢</mn></math> فإن <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ص</mi></math> تساوي",
+    "options": [
+     "ص = ٢س + جـ",
+     "ص = ٢س² + جـ",
+     "ص = س² + جـ",
+     "ص = س + جـ"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "إذا كانت ءص/ءس = ٦ فإن ص تساوي",
+    "html": "إذا كانت <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mfrac><mrow><mi mathvariant=\"normal\">ءص</mi></mrow><mrow><mi mathvariant=\"normal\">ءس</mi></mrow></mfrac><mo>=</mo><mn>٦</mn></math> فإن <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ص</mi></math> تساوي",
+    "options": [
+     "ص = ٦س + جـ",
+     "ص = ٦س² + جـ",
+     "ص = ٣س² + جـ",
+     "ص = ٣س + جـ"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "الدالة التي مشتقتها ١٢س² هي",
+    "html": "الدالة التي مشتقتها <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mn>١٢</mn><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٢</mn></mrow></msup></math> هي",
+    "options": [
+     "٤س³ + ٨",
+     "٤س⁴",
+     "٤س²",
+     "١٢س³"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "الدالة التي مشتقتها ٥س⁻² هي",
+    "html": "الدالة التي مشتقتها <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mn>٥</mn><msup><mi mathvariant=\"normal\">س</mi><mrow><mo>−</mo><mn>٢</mn></mrow></msup></math> هي",
+    "options": [
+     "−٧ − ٥س⁻¹",
+     "−٥س⁻²",
+     "−٥",
+     "٥س⁻¹"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "أي الدوال الآتية مشتقتها ٣٦س⁵ ؟",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">أي</mi></math> الدوال الآتية مشتقتها <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mn>٣٦</mn><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٥</mn></mrow></msup><mo>؟</mo></math>",
+    "options": [
+     "٦س⁶ − ٣",
+     "٦س⁷ − ٣",
+     "٣٦س⁶ − ٣",
+     "٣٦س⁵ − ٣"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "إذا كانت د′(س) = −٩س^(٢/٣) فإن د(س) تساوي",
+    "html": "إذا كانت <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">د</mi><mo>′</mo><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>)</mo><mo>=</mo><mo>−</mo><mn>٩</mn><msup><mi mathvariant=\"normal\">س</mi><mrow><mfrac><mrow><mn>٢</mn></mrow><mrow><mn>٣</mn></mrow></mfrac></mrow></msup></math> فإن <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">د</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>)</mo></math> تساوي",
+    "options": [
+     "−(٢٧/٥)س^(٥/٣) + جـ",
+     "−(٢٧/٨)س^(٥/٣) + جـ",
+     "−٦س^(−١/٣) + جـ",
+     "−١٥س^(٥/٣) + جـ"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "أي الدوال الآتية مشتقتها ٨س ؟",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">أي</mi></math> الدوال الآتية مشتقتها <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mn>٨</mn><mi mathvariant=\"normal\">س</mi><mo>؟</mo></math>",
+    "options": [
+     "٤س² + ٦",
+     "٨س² + ٦",
+     "٨س + ٦",
+     "٤س³ + ٦"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "أي الدوال الآتية مشتقتها −٣٠س⁴ ؟",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">أي</mi></math> الدوال الآتية مشتقتها <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>−</mo><mn>٣٠</mn><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٤</mn></mrow></msup><mo>؟</mo></math>",
+    "options": [
+     "−٦س⁵ + ٦",
+     "−٦س⁶ + ٦",
+     "−٣٠س⁵ + ٦",
+     "−٣٠س⁴ + ٦"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "أي الدوال الآتية مشتقتها ١٢س³ ؟",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">أي</mi></math> الدوال الآتية مشتقتها <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mn>١٢</mn><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٣</mn></mrow></msup><mo>؟</mo></math>",
+    "options": [
+     "٣س⁴ + ٨",
+     "٣س⁵ + ٨",
+     "١٢س⁴ + ٨",
+     "١٢س³ + ٨"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "g12b-u5-l2",
+  "track": "g12b",
+  "grade": "الثاني عشر أساسي",
+  "unit": "الوحدة الخامسة: التكامل",
+  "lesson": "٥-٢ التكامل غير المحدود",
+  "extra_objective": "أستطيع أن أستخدم رمز التكامل غير المحدود ∫ وأكامل دوال القوة والثوابت.",
+  "criteria": "all",
+  "taxonomies": [
+   "604",
+   "605"
+  ],
+  "strategies": [
+   "4",
+   "8",
+   "1",
+   "9"
+  ],
+  "teaching_aids": [
+   "0",
+   "3",
+   "5",
+   "6"
+  ],
+  "concepts_html": "<p><b>التكامل غير المحدود</b></p><ul><li>∫ د(س) ءس = ق(س) + جـ حيث ق′(س) = د(س)</li><li>∫ س<sup>ن</sup> ءس = <sup>س<sup>ن + ١</sup></sup>⁄<sub>ن + ١</sub> + جـ حيث ن ≠ −١</li><li>∫ أ ءس = أ س + جـ حيث أ ثابت</li></ul><p><b>أخطاء شائعة:</b></p><ul><li>✗ ∫ س<sup>٣</sup> ءس = ٣س<sup>٢</sup> ← هذا اشتقاق، والصحيح <sup>١</sup>⁄<sub>٤</sub>س<sup>٤</sup> + جـ</li></ul>",
+  "warmup_html": "<p><b>التعلم القبلي:</b> اشتق <sup>١</sup>⁄<sub>٤</sub>س<sup>٤</sup> <i>(الإجابة: س<sup>٣</sup>)</i></p><p><b>التمهيد:</b> «كيف نكتب بالرموز: أوجد الدالة التي مشتقتها س<sup>٣</sup>؟»</p>",
+  "procedures_html": "<table border='1' cellpadding='6' style='border-collapse:collapse;width:100%'><tr><th>المرحلة والزمن</th><th>دور المعلم</th><th>دور الطالب</th><th>الاستراتيجية</th></tr><tr><td>تمهيد (٥ د)</td><td>يطرح سؤال التعلم القبلي والتمهيد</td><td>يجيب ويتوقع</td><td>العصف الذهني</td></tr><tr><td>استكشاف (٧ د)</td><td>يكمل الطلاب جدولًا من عمودين (الدالة ومشتقتها) ثم يقرؤونه بالعكس لاستنتاج قاعدة تكامل س<sup>ن</sup></td><td>يلاحظ ويستنتج القاعدة</td><td>التعلم بالاكتشاف</td></tr><tr><td>نمذجة: مثال ١ (٦ د)</td><td>أوجد ∫ ١٠س<sup>٧</sup> ءس<br>= <sup>١٠</sup>⁄<sub>٨</sub>س<sup>٨</sup> + جـ <i>(نزيد الأس ونقسم عليه)</i><br>= <sup>٥</sup>⁄<sub>٤</sub>س<sup>٨</sup> + جـ <i>(بالتبسيط)</i></td><td>يدوّن الخطوة وسببها</td><td>النمذجة</td></tr><tr><td>تطبيق (١١ د)</td><td><b>تمرين ١:</b> أوجد ∫ <sup>١٢</sup>⁄<sub>س<sup>٤</sup></sub> ءس <i>(الإجابة: −<sup>٤</sup>⁄<sub>س<sup>٣</sup></sub> + جـ)</i><br><b>تمرين ٢:</b> أوجد ∫ (٤س<sup>٣</sup> − ٥س<sup>٢</sup> + ٢س + ٣) ءس <i>(الإجابة: س<sup>٤</sup> − <sup>٥</sup>⁄<sub>٣</sub>س<sup>٣</sup> + س<sup>٢</sup> + ٣س + جـ)</i></td><td>يحل ثنائيًا ويصحح مع زميله</td><td>التعلم التعاوني والمتمايز</td></tr><tr><td>غلق (٥ د)</td><td>يلخص القواعد والأخطاء الشائعة</td><td>يجيب تذكرة الخروج</td><td>—</td></tr></table>",
+  "formative_html": "<p><b>نشاط فردي/ثنائي:</b> أوجد ∫ −٤ ءس <i>(الإجابة: −٤س + جـ)</i></p><p><b>نشاط علاجي للمتعثرين:</b> ∫ ٤س<sup>٣</sup> ءس = س<sup>٤</sup> + جـ / ١٢س<sup>٢</sup> + جـ / ١٦س<sup>٤</sup> + جـ / ٤س<sup>٤</sup> + جـ <i>(تلميح: نزيد الأس ١ ونقسم عليه)</i></p><p><b>سؤال قدرات عليا للمتميزين:</b> إذا كانت د(س) = ٣س<sup>٤</sup> + ٣س فأوجد ∫ د′(س) ءس <i>(الإجابة: ٣س<sup>٤</sup> + ٣س + جـ)</i></p>",
+  "final_html": "<p><b>تذكرة خروج:</b> ∫ ١١س<sup>٢</sup> ءس =</p><p>⬭ <sup>١١</sup>⁄<sub>٣</sub>س<sup>٣</sup> + جـ<br>⬭ ١١س<sup>٣</sup> + جـ<br>⬭ ٢٢س + جـ<br>⬭ <sup>١١</sup>⁄<sub>٤</sub>س<sup>٣</sup> + جـ</p><p><b>الواجب:</b> واجب إلكتروني على منصة نور، ومراجعة الدرس وبنك أسئلته على منصة «إمبراطورية الرياضيات».</p>",
+  "homework": [
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "∫ ١١س² ءس يساوي",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>∫</mo><mn>١١</mn><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٢</mn></mrow></msup><mi mathvariant=\"normal\">ءس</mi></math> يساوي",
+    "options": [
+     "(١١/٣)س³ + جـ",
+     "١١س³ + جـ",
+     "٢٢س + جـ",
+     "(١١/٤)س³ + جـ"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "∫ ١٠ ءس يساوي",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>∫</mo><mn>١٠</mn><mi mathvariant=\"normal\">ءس</mi></math> يساوي",
+    "options": [
+     "١٠س + جـ",
+     "س + جـ",
+     "٥س² + جـ",
+     "١٠ + جـ"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "tf",
+    "level": 1,
+    "degree": 1,
+    "text": "التكامل غير المحدود يُكتب دائمًا دون ثابت التكامل.",
+    "html": "التكامل غير المحدود يُكتب دائمًا دون ثابت التكامل.",
+    "answer": false
+   },
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "∫ −١٠/س³ ءس يساوي",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>∫</mo><mo>−</mo><mfrac><mrow><mn>١٠</mn></mrow><mrow><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٣</mn></mrow></msup></mrow></mfrac><mi mathvariant=\"normal\">ءس</mi></math> يساوي",
+    "options": [
+     "٥/س² + جـ",
+     "١٠/س² + جـ",
+     "٢٠/س² + جـ",
+     "٥/(٢س⁴) + جـ"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "∫ −٤ ءس يساوي",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>∫</mo><mo>−</mo><mn>٤</mn><mi mathvariant=\"normal\">ءس</mi></math> يساوي",
+    "options": [
+     "−٤س + جـ",
+     "−٢س² + جـ",
+     "−٤ + جـ",
+     "س + جـ"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "∫ ١٠س⁷ ءس يساوي",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>∫</mo><mn>١٠</mn><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٧</mn></mrow></msup><mi mathvariant=\"normal\">ءس</mi></math> يساوي",
+    "options": [
+     "(٥/٤)س⁸ + جـ",
+     "٨٠س⁸ + جـ",
+     "(١٠/٧)س⁸ + جـ",
+     "١٠س⁸ + جـ"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "∫ ٤س³ ءس يساوي",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>∫</mo><mn>٤</mn><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٣</mn></mrow></msup><mi mathvariant=\"normal\">ءس</mi></math> يساوي",
+    "options": [
+     "س⁴ + جـ",
+     "١٦س⁴ + جـ",
+     "(٤/٣)س⁴ + جـ",
+     "١٢س² + جـ"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "∫ ١٢/س⁴ ءس يساوي",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>∫</mo><mfrac><mrow><mn>١٢</mn></mrow><mrow><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٤</mn></mrow></msup></mrow></mfrac><mi mathvariant=\"normal\">ءس</mi></math> يساوي",
+    "options": [
+     "−٤/س³ + جـ",
+     "−٤٨/س⁵ + جـ",
+     "١٢/س³ + جـ",
+     "−٣/س³ + جـ"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "إذا كانت د(س) = ٤س² − ٤س فإن ∫ د′(س) ءس يساوي",
+    "html": "إذا كانت <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">د</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>)</mo><mo>=</mo><mn>٤</mn><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٢</mn></mrow></msup><mo>−</mo><mn>٤</mn><mi mathvariant=\"normal\">س</mi></math> فإن <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>∫</mo><mi mathvariant=\"normal\">د</mi><mo>′</mo><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>)</mo><mi mathvariant=\"normal\">ءس</mi></math> يساوي",
+    "options": [
+     "٤س² − ٤س + جـ",
+     "(٤/٣)س³ − ٢س² + جـ",
+     "٨ + جـ",
+     "٨س − ٤ + جـ"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "tf",
+    "level": 2,
+    "degree": 1,
+    "text": "∫ −٢س⁷ ءس = −١/٤س⁸ + جـ",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>∫</mo><mo>−</mo><mn>٢</mn><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٧</mn></mrow></msup><mi mathvariant=\"normal\">ءس</mi><mo>=</mo><mo>−</mo><mfrac><mrow><mn>١</mn></mrow><mrow><mn>٤</mn></mrow></mfrac><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٨</mn></mrow></msup><mo>+</mo><mi mathvariant=\"normal\">جـ</mi></math>",
+    "answer": true
+   },
+   {
+    "type": "tf",
+    "level": 2,
+    "degree": 1,
+    "text": "∫ ٩/س⁴ ءس = −٩/(٤س³) + جـ",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>∫</mo><mfrac><mrow><mn>٩</mn></mrow><mrow><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٤</mn></mrow></msup></mrow></mfrac><mi mathvariant=\"normal\">ءس</mi><mo>=</mo><mo>−</mo><mfrac><mrow><mn>٩</mn></mrow><mrow><mn>٤</mn><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٣</mn></mrow></msup></mrow></mfrac><mo>+</mo><mi mathvariant=\"normal\">جـ</mi></math>",
+    "answer": false
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "إذا كانت د(س) = ٣س⁴ + ٣س فإن ∫ د′(س) ءس يساوي",
+    "html": "إذا كانت <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">د</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>)</mo><mo>=</mo><mn>٣</mn><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٤</mn></mrow></msup><mo>+</mo><mn>٣</mn><mi mathvariant=\"normal\">س</mi></math> فإن <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>∫</mo><mi mathvariant=\"normal\">د</mi><mo>′</mo><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>)</mo><mi mathvariant=\"normal\">ءس</mi></math> يساوي",
+    "options": [
+     "٣س⁴ + ٣س + جـ",
+     "(٣/٥)س⁵ + (٣/٢)س² + جـ",
+     "١٢س³ + ٣ + جـ",
+     "٣٦س² + جـ"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "∫ (٤س³ − ٥س² + ٢س + ٣) ءس يساوي",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>∫</mo><mo>(</mo><mn>٤</mn><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٣</mn></mrow></msup><mo>−</mo><mn>٥</mn><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٢</mn></mrow></msup><mo>+</mo><mn>٢</mn><mi mathvariant=\"normal\">س</mi><mo>+</mo><mn>٣</mn><mo>)</mo><mi mathvariant=\"normal\">ءس</mi></math> يساوي",
+    "options": [
+     "س⁴ − (٥/٣)س³ + س² + ٣س + جـ",
+     "(٤/٥)س⁴ − (٥/٤)س³ + (٢/٣)س² + (٣/٢)س + جـ",
+     "١٦س⁴ − ١٥س³ + ٤س² + ٣س + جـ",
+     "س³ − (٥/٣)س² + س + ٣ + جـ"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "∫ (−٨س³ + ٤س² − ٦س − ١) ءس يساوي",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>∫</mo><mo>(</mo><mo>−</mo><mn>٨</mn><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٣</mn></mrow></msup><mo>+</mo><mn>٤</mn><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٢</mn></mrow></msup><mo>−</mo><mn>٦</mn><mi mathvariant=\"normal\">س</mi><mo>−</mo><mn>١</mn><mo>)</mo><mi mathvariant=\"normal\">ءس</mi></math> يساوي",
+    "options": [
+     "−٢س⁴ + (٤/٣)س³ − ٣س² − س + جـ",
+     "٢س⁴ − (٤/٣)س³ + ٣س² + س + جـ",
+     "−٣٢س⁴ + ١٢س³ − ١٢س² − س + جـ",
+     "−٨س⁴ + ٤س³ − ٦س² − س + جـ"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "∫ (−٨س³ − ٤س − ٣) ءس يساوي",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>∫</mo><mo>(</mo><mo>−</mo><mn>٨</mn><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٣</mn></mrow></msup><mo>−</mo><mn>٤</mn><mi mathvariant=\"normal\">س</mi><mo>−</mo><mn>٣</mn><mo>)</mo><mi mathvariant=\"normal\">ءس</mi></math> يساوي",
+    "options": [
+     "−٢س⁴ − ٢س² − ٣س + جـ",
+     "−(٨/٥)س⁴ − (٤/٣)س² − (٣/٢)س + جـ",
+     "−٣٢س⁴ − ٨س² − ٣س + جـ",
+     "−٢٤س² − ٤ + جـ"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "g12b-u5-l2a",
+  "track": "g12b",
+  "grade": "الثاني عشر أساسي",
+  "unit": "الوحدة الخامسة: التكامل",
+  "lesson": "٥-٢ أ تكامل دوال القوة",
+  "extra_objective": "أستطيع أن أكامل دوال القوة ذات الأسس السالبة والكسرية بعد كتابتها على الصورة س^ن.",
+  "criteria": "all",
+  "taxonomies": [
+   "604",
+   "605"
+  ],
+  "strategies": [
+   "4",
+   "8",
+   "1",
+   "9"
+  ],
+  "teaching_aids": [
+   "0",
+   "3",
+   "5",
+   "6"
+  ],
+  "concepts_html": "<p><b>تحويل إلى الصورة س<sup>ن</sup></b></p><ul><li>√<span style=\"text-decoration:overline\">س</span> = س<sup><sup>١</sup>⁄<sub>٢</sub></sup> ، √<span style=\"text-decoration:overline\">س<sup>٣</sup></span> = س<sup><sup>٣</sup>⁄<sub>٢</sub></sup> ، ∛<span style=\"text-decoration:overline\">س<sup>٢</sup></span> = س<sup><sup>٢</sup>⁄<sub>٣</sub></sup></li><li><sup>١</sup>⁄<sub>س<sup>ن</sup></sub> = س<sup>−ن</sup> ، <sup>١</sup>⁄<sub>√<span style=\"text-decoration:overline\">س</span></sub> = س<sup>−<sup>١</sup>⁄<sub>٢</sub></sup></li><li>نحوّل أولًا ثم نطبق ∫ س<sup>ن</sup> ءس = <sup>س<sup>ن + ١</sup></sup>⁄<sub>ن + ١</sub> + جـ</li></ul><p><b>أخطاء شائعة:</b></p><ul><li>✗ ∫ <sup>١</sup>⁄<sub>س<sup>٢</sup></sub> ءس = <sup>١</sup>⁄<sub>٣س<sup>٣</sup></sub> + جـ ← نكتبها س<sup>−٢</sup> أولًا، والصحيح −<sup>١</sup>⁄<sub>س</sub> + جـ</li></ul>",
+  "warmup_html": "<p><b>التعلم القبلي:</b> اكتب على الصورة س<sup>ن</sup>: √<span style=\"text-decoration:overline\">س<sup>٣</sup></span> ، <sup>١</sup>⁄<sub>س<sup>٢</sup></sub> <i>(الإجابة: س<sup><sup>٣</sup>⁄<sub>٢</sub></sup> ، س<sup>−٢</sup>)</i></p><p><b>التمهيد:</b> «كيف نكامل √<span style=\"text-decoration:overline\">س</span> والقاعدة مكتوبة لـ س<sup>ن</sup>؟»</p>",
+  "procedures_html": "<table border='1' cellpadding='6' style='border-collapse:collapse;width:100%'><tr><th>المرحلة والزمن</th><th>دور المعلم</th><th>دور الطالب</th><th>الاستراتيجية</th></tr><tr><td>تمهيد (٥ د)</td><td>يطرح سؤال التعلم القبلي والتمهيد</td><td>يجيب ويتوقع</td><td>العصف الذهني</td></tr><tr><td>استكشاف (٧ د)</td><td>يطابق الطلاب بطاقات فيها جذور وكسور مع صورتها الأسية س<sup>ن</sup></td><td>يلاحظ ويستنتج القاعدة</td><td>التعلم بالاكتشاف</td></tr><tr><td>نمذجة: مثال ١ (٦ د)</td><td>أوجد ∫ <sup>١</sup>⁄<sub>√<span style=\"text-decoration:overline\">س</span></sub> ءس<br>= ∫ س<sup>−<sup>١</sup>⁄<sub>٢</sub></sup> ءس <i>(نكتبها على الصورة س<sup>ن</sup>)</i><br>= <sup>س<sup><sup>١</sup>⁄<sub>٢</sub></sup></sup>⁄<sub><sup>١</sup>⁄<sub>٢</sub></sub> + جـ = ٢√<span style=\"text-decoration:overline\">س</span> + جـ</td><td>يدوّن الخطوة وسببها</td><td>النمذجة</td></tr><tr><td>تطبيق (١١ د)</td><td><b>تمرين ١:</b> أوجد ∫ س√<span style=\"text-decoration:overline\">س</span> ءس <i>(الإجابة: <sup>٢</sup>⁄<sub>٥</sub>س<sup><sup>٥</sup>⁄<sub>٢</sub></sup> + جـ)</i><br><b>تمرين ٢:</b> أوجد ∫ <sup>س<sup>٦</sup></sup>⁄<sub>س<sup>٢</sup></sub> ءس <i>(الإجابة: <sup>١</sup>⁄<sub>٥</sub>س<sup>٥</sup> + جـ)</i></td><td>يحل ثنائيًا ويصحح مع زميله</td><td>التعلم التعاوني والمتمايز</td></tr><tr><td>غلق (٥ د)</td><td>يلخص القواعد والأخطاء الشائعة</td><td>يجيب تذكرة الخروج</td><td>—</td></tr></table>",
+  "formative_html": "<p><b>نشاط فردي/ثنائي:</b> أوجد ∫ <sup>٢</sup>⁄<sub>س<sup>٢</sup></sub> ءس <i>(الإجابة: −<sup>٢</sup>⁄<sub>س</sub> + جـ)</i></p><p><b>نشاط علاجي للمتعثرين:</b> √<span style=\"text-decoration:overline\">س<sup>٣</sup></span> على الصورة س<sup>ن</sup> هي س<sup><sup>٣</sup>⁄<sub>٢</sub></sup> / س<sup><sup>٢</sup>⁄<sub>٣</sub></sup> / س<sup>٣</sup> / س<sup>−<sup>٣</sup>⁄<sub>٢</sub></sup> <i>(تلميح: الأس يُقسم على دليل الجذر)</i></p><p><b>سؤال قدرات عليا للمتميزين:</b> أوجد ∫ −٢∛<span style=\"text-decoration:overline\">س<sup>٢</sup></span> ءس <i>(الإجابة: −<sup>٦</sup>⁄<sub>٥</sub>س<sup><sup>٥</sup>⁄<sub>٣</sub></sup> + جـ)</i></p>",
+  "final_html": "<p><b>تذكرة خروج:</b> ∫ √<span style=\"text-decoration:overline\">س</span> ءس =</p><p>⬭ <sup>٢</sup>⁄<sub>٣</sub>س√<span style=\"text-decoration:overline\">س</span> + جـ<br>⬭ <sup>٢</sup>⁄<sub>٥</sub>س√<span style=\"text-decoration:overline\">س</span> + جـ<br>⬭ ٢س√<span style=\"text-decoration:overline\">س</span> + جـ<br>⬭ <sup>١</sup>⁄<sub>٢√<span style=\"text-decoration:overline\">س</span></sub> + جـ</p><p><b>الواجب:</b> واجب إلكتروني على منصة نور، ومراجعة الدرس وبنك أسئلته على منصة «إمبراطورية الرياضيات».</p>",
+  "homework": [
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "تُكتب √س³ على الصورة",
+    "html": "تُكتب <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msqrt><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٣</mn></mrow></msup></msqrt></math> على الصورة",
+    "options": [
+     "س^(٣/٢)",
+     "س^(٢/٣)",
+     "س^(٥/٢)",
+     "س^(−٣/٢)"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "تُكتب ∛س² على الصورة",
+    "html": "تُكتب <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mroot><mrow><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٢</mn></mrow></msup></mrow><mn>٣</mn></mroot></math> على الصورة",
+    "options": [
+     "س^(٢/٣)",
+     "س^(−٢/٣)",
+     "س^(٥/٣)",
+     "س^(٣/٢)"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "عند كتابة ١/(√س) على الصورة س^ن تكون ن مساوية",
+    "html": "عند كتابة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mfrac><mrow><mn>١</mn></mrow><mrow><msqrt><mi mathvariant=\"normal\">س</mi></msqrt></mrow></mfrac></math> على الصورة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msup><mi mathvariant=\"normal\">س</mi><mrow><mi mathvariant=\"normal\">ن</mi></mrow></msup></math> تكون <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ن</mi></math> مساوية",
+    "options": [
+     "−١/٢",
+     "١/٢",
+     "−٣/٢",
+     "−٢"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "عند كتابة (√س)/س² على الصورة س^ن تكون ن مساوية",
+    "html": "عند كتابة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mfrac><mrow><msqrt><mi mathvariant=\"normal\">س</mi></msqrt></mrow><mrow><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٢</mn></mrow></msup></mrow></mfrac></math> على الصورة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msup><mi mathvariant=\"normal\">س</mi><mrow><mi mathvariant=\"normal\">ن</mi></mrow></msup></math> تكون <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ن</mi></math> مساوية",
+    "options": [
+     "−٣/٢",
+     "٣/٢",
+     "−٥/٢",
+     "−١/٢"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "عند كتابة س²/(√س) على الصورة س^ن تكون ن مساوية",
+    "html": "عند كتابة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mfrac><mrow><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٢</mn></mrow></msup></mrow><mrow><msqrt><mi mathvariant=\"normal\">س</mi></msqrt></mrow></mfrac></math> على الصورة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msup><mi mathvariant=\"normal\">س</mi><mrow><mi mathvariant=\"normal\">ن</mi></mrow></msup></math> تكون <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ن</mi></math> مساوية",
+    "options": [
+     "٣/٢",
+     "١/٢",
+     "−٣/٢",
+     "٥/٢"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "∫ س⁶/س² ءس يساوي",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>∫</mo><mfrac><mrow><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٦</mn></mrow></msup></mrow><mrow><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٢</mn></mrow></msup></mrow></mfrac><mi mathvariant=\"normal\">ءس</mi></math> يساوي",
+    "options": [
+     "(١/٥)س⁵ + جـ",
+     "س⁵ + جـ",
+     "(١/٦)س⁵ + جـ",
+     "(١/٤)س⁵ + جـ"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "∫ ٢/س² ءس يساوي",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>∫</mo><mfrac><mrow><mn>٢</mn></mrow><mrow><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٢</mn></mrow></msup></mrow></mfrac><mi mathvariant=\"normal\">ءس</mi></math> يساوي",
+    "options": [
+     "−٢/س + جـ",
+     "−٢/(٣س³) + جـ",
+     "−١/س + جـ",
+     "−٤/س³ + جـ"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "∫ ١/(√س) ءس يساوي",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>∫</mo><mfrac><mrow><mn>١</mn></mrow><mrow><msqrt><mi mathvariant=\"normal\">س</mi></msqrt></mrow></mfrac><mi mathvariant=\"normal\">ءس</mi></math> يساوي",
+    "options": [
+     "٢س^(١/٢) + جـ",
+     "−٢س^(١/٢) + جـ",
+     "٢س^(−١/٢) + جـ",
+     "س^(١/٢) + جـ"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "∫ س √س ءس يساوي",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>∫</mo><mi mathvariant=\"normal\">س</mi><msqrt><mi mathvariant=\"normal\">س</mi></msqrt><mi mathvariant=\"normal\">ءس</mi></math> يساوي",
+    "options": [
+     "(٢/٥)س^(٥/٢) + جـ",
+     "(٣/٢)س^(١/٢) + جـ",
+     "−(٢/٥)س^(٥/٢) + جـ",
+     "(٢/٥)س^(٣/٢) + جـ"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "∫ ١/س⁴ ءس يساوي",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>∫</mo><mfrac><mrow><mn>١</mn></mrow><mrow><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٤</mn></mrow></msup></mrow></mfrac><mi mathvariant=\"normal\">ءس</mi></math> يساوي",
+    "options": [
+     "−(١/٣)س⁻³ + جـ",
+     "(١/٣)س⁻³ + جـ",
+     "−٤س⁻⁵ + جـ",
+     "−(١/٣)س⁻⁴ + جـ"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 3,
+    "degree": 1,
+    "text": "∫ −٢∛س² ءس يساوي",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>∫</mo><mo>−</mo><mn>٢</mn><mroot><mrow><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٢</mn></mrow></msup></mrow><mn>٣</mn></mroot><mi mathvariant=\"normal\">ءس</mi></math> يساوي",
+    "options": [
+     "−(٦/٥)س^(٥/٣) + جـ",
+     "−(٣/٤)س^(٥/٣) + جـ",
+     "−(١٠/٣)س^(٥/٣) + جـ",
+     "−(٤/٣)س^(−١/٣) + جـ"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 3,
+    "degree": 1,
+    "text": "∫ √س ءس يساوي",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>∫</mo><msqrt><mi mathvariant=\"normal\">س</mi></msqrt><mi mathvariant=\"normal\">ءس</mi></math> يساوي",
+    "options": [
+     "(٢/٣)س√س + جـ",
+     "(٢/٥)س√س + جـ",
+     "٢س√س + جـ",
+     "١/(٢√س) + جـ"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 3,
+    "degree": 1,
+    "text": "∫ ٣س³ × √س ءس يساوي",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>∫</mo><mn>٣</mn><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٣</mn></mrow></msup><mo>×</mo><msqrt><mi mathvariant=\"normal\">س</mi></msqrt><mi mathvariant=\"normal\">ءس</mi></math> يساوي",
+    "options": [
+     "(٢/٣)س⁴√س + جـ",
+     "٣س⁴√س + جـ",
+     "(٦/٧)س⁴√س + جـ",
+     "(٦/١١)س⁴√س + جـ"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 3,
+    "degree": 1,
+    "text": "∫ −٢٠س²/(√س) ءس يساوي",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>∫</mo><mo>−</mo><mn>٢٠</mn><mfrac><mrow><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٢</mn></mrow></msup></mrow><mrow><msqrt><mi mathvariant=\"normal\">س</mi></msqrt></mrow></mfrac><mi mathvariant=\"normal\">ءس</mi></math> يساوي",
+    "options": [
+     "−٨س^(٥/٢) + جـ",
+     "٨س^(٥/٢) + جـ",
+     "−٥٠س^(٥/٢) + جـ",
+     "−٨س^(٣/٢) + جـ"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 3,
+    "degree": 1,
+    "text": "∫ −١٥√س³ ءس يساوي",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>∫</mo><mo>−</mo><mn>١٥</mn><msqrt><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٣</mn></mrow></msup></msqrt><mi mathvariant=\"normal\">ءس</mi></math> يساوي",
+    "options": [
+     "−٦س^(٥/٢) + جـ",
+     "−(٤٥/٢)س^(١/٢) + جـ",
+     "−١٠س^(٥/٢) + جـ",
+     "−٦س^(٣/٢) + جـ"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "g12b-u5-l2b",
+  "track": "g12b",
+  "grade": "الثاني عشر أساسي",
+  "unit": "الوحدة الخامسة: التكامل",
+  "lesson": "٥-٢ ب تكامل دوال القوة المضروبة في ثابت وجمع وطرح دوال القوة",
+  "extra_objective": "أستطيع أن أكامل مضاعفات دوال القوة ومجموعها والفرق بينها.",
+  "criteria": "all",
+  "taxonomies": [
+   "604",
+   "605"
+  ],
+  "strategies": [
+   "4",
+   "8",
+   "1",
+   "9"
+  ],
+  "teaching_aids": [
+   "0",
+   "3",
+   "5",
+   "6"
+  ],
+  "concepts_html": "<p><b>خصائص التكامل</b></p><ul><li>∫ أ د(س) ءس = أ∫ د(س) ءس</li><li>∫ (د(س) ± ع(س)) ءس = ∫ د(س) ءس ± ∫ ع(س) ءس</li><li>نفك الأقواس ونقسم الكسور قبل التكامل، ونضيف جـ مرة واحدة فقط</li></ul><p><b>أخطاء شائعة:</b></p><ul><li>✗ ∫ س<sup>٢</sup>(٢س − ٦) ءس = (∫ س<sup>٢</sup> ءس)(∫ (٢س − ٦) ءس) ← التكامل لا يتوزع على الضرب، نفك القوس أولًا</li></ul>",
+  "warmup_html": "<p><b>التعلم القبلي:</b> فك: س<sup>٢</sup>(٢س − ٦) <i>(الإجابة: ٢س<sup>٣</sup> − ٦س<sup>٢</sup>)</i></p><p><b>التمهيد:</b> «هل تكامل حاصل ضرب دالتين يساوي حاصل ضرب تكامليهما؟»</p>",
+  "procedures_html": "<table border='1' cellpadding='6' style='border-collapse:collapse;width:100%'><tr><th>المرحلة والزمن</th><th>دور المعلم</th><th>دور الطالب</th><th>الاستراتيجية</th></tr><tr><td>تمهيد (٥ د)</td><td>يطرح سؤال التعلم القبلي والتمهيد</td><td>يجيب ويتوقع</td><td>العصف الذهني</td></tr><tr><td>استكشاف (٧ د)</td><td>يقارن الطلاب ∫ س × س ءس بـ (∫ س ءس)(∫ س ءس) ويكتشفون أنهما مختلفان</td><td>يلاحظ ويستنتج القاعدة</td><td>التعلم بالاكتشاف</td></tr><tr><td>نمذجة: مثال ١ (٦ د)</td><td>أوجد ∫ (−٤س − ٥)(−٤س + ١) ءس<br>= ∫ (١٦س<sup>٢</sup> + ١٦س − ٥) ءس <i>(نفك القوسين)</i><br>= <sup>١٦</sup>⁄<sub>٣</sub>س<sup>٣</sup> + ٨س<sup>٢</sup> − ٥س + جـ <i>(نكامل كل حد)</i></td><td>يدوّن الخطوة وسببها</td><td>النمذجة</td></tr><tr><td>تطبيق (١١ د)</td><td><b>تمرين ١:</b> أوجد ∫ (١٨س<sup>٥</sup> − ٢س + ٣) ءس <i>(الإجابة: ٣س<sup>٦</sup> − س<sup>٢</sup> + ٣س + جـ)</i><br><b>تمرين ٢:</b> أوجد ∫ <sup>١</sup>⁄<sub>س</sub>(١٠س<sup>٢</sup> + س) ءس <i>(الإجابة: ٥س<sup>٢</sup> + س + جـ)</i></td><td>يحل ثنائيًا ويصحح مع زميله</td><td>التعلم التعاوني والمتمايز</td></tr><tr><td>غلق (٥ د)</td><td>يلخص القواعد والأخطاء الشائعة</td><td>يجيب تذكرة الخروج</td><td>—</td></tr></table>",
+  "formative_html": "<p><b>نشاط فردي/ثنائي:</b> أوجد ∫ (٦س<sup>٢</sup> − ٨س<sup>−٣</sup>) ءس <i>(الإجابة: ٢س<sup>٣</sup> + ٤س<sup>−٢</sup> + جـ)</i></p><p><b>نشاط علاجي للمتعثرين:</b> ∫ (٣س<sup>٢</sup> − ٤س) ءس = س<sup>٣</sup> − ٢س<sup>٢</sup> + جـ / ٣س<sup>٣</sup> − ٤س<sup>٢</sup> + جـ / ٦س − ٤ + جـ / س<sup>٣</sup> − ٤س<sup>٢</sup> + جـ <i>(تلميح: كامل كل حد وحده)</i></p><p><b>سؤال قدرات عليا للمتميزين:</b> أوجد ∫ س(٢س − ٦ − <sup>١</sup>⁄<sub>س</sub>) ءس <i>(الإجابة: <sup>٢</sup>⁄<sub>٣</sub>س<sup>٣</sup> − ٣س<sup>٢</sup> − س + جـ)</i></p>",
+  "final_html": "<p><b>تذكرة خروج:</b> ∫ (٤س<sup>٣</sup> − ٢س + ١) ءس =</p><p>⬭ س<sup>٤</sup> − س<sup>٢</sup> + س + جـ<br>⬭ ١٢س<sup>٢</sup> − ٢ + جـ<br>⬭ س<sup>٤</sup> − ٢س<sup>٢</sup> + س + جـ<br>⬭ س<sup>٤</sup> − س<sup>٢</sup> + جـ</p><p><b>الواجب:</b> واجب إلكتروني على منصة نور، ومراجعة الدرس وبنك أسئلته على منصة «إمبراطورية الرياضيات».</p>",
+  "homework": [
+   {
+    "type": "tf",
+    "level": 1,
+    "degree": 1,
+    "text": "∫ (٣س² − ٤س) ءس = س³ − ٤ + جـ.",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>∫</mo><mo>(</mo><mn>٣</mn><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٢</mn></mrow></msup><mo>−</mo><mn>٤</mn><mi mathvariant=\"normal\">س</mi><mo>)</mo><mi mathvariant=\"normal\">ءس</mi><mo>=</mo><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٣</mn></mrow></msup><mo>−</mo><mn>٤</mn><mo>+</mo><mi mathvariant=\"normal\">جـ</mi><mo>.</mo></math>",
+    "answer": false
+   },
+   {
+    "type": "tf",
+    "level": 1,
+    "degree": 1,
+    "text": "∫ ٦س² ءس = ٢س³ + جـ.",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>∫</mo><mn>٦</mn><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٢</mn></mrow></msup><mi mathvariant=\"normal\">ءس</mi><mo>=</mo><mn>٢</mn><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٣</mn></mrow></msup><mo>+</mo><mi mathvariant=\"normal\">جـ</mi><mo>.</mo></math>",
+    "answer": true
+   },
+   {
+    "type": "tf",
+    "level": 1,
+    "degree": 1,
+    "text": "عند تكامل مجموع عدة حدود نضيف ثابت التكامل جـ مرة واحدة فقط.",
+    "html": "عند تكامل مجموع عدة حدود نضيف ثابت التكامل <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">جـ</mi></math> مرة واحدة فقط.",
+    "answer": true
+   },
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "∫ (٣س² − ٤س) ءس يساوي",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>∫</mo><mo>(</mo><mn>٣</mn><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٢</mn></mrow></msup><mo>−</mo><mn>٤</mn><mi mathvariant=\"normal\">س</mi><mo>)</mo><mi mathvariant=\"normal\">ءس</mi></math> يساوي",
+    "options": [
+     "س³ − ٢س² + جـ",
+     "٣س³ − ٤س² + جـ",
+     "٦س − ٤ + جـ",
+     "س³ − ٤س² + جـ"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "∫ (٤س³ − ٢س + ١) ءس يساوي",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>∫</mo><mo>(</mo><mn>٤</mn><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٣</mn></mrow></msup><mo>−</mo><mn>٢</mn><mi mathvariant=\"normal\">س</mi><mo>+</mo><mn>١</mn><mo>)</mo><mi mathvariant=\"normal\">ءس</mi></math> يساوي",
+    "options": [
+     "س⁴ − س² + س + جـ",
+     "١٢س² − ٢ + جـ",
+     "س⁴ − ٢س² + س + جـ",
+     "س⁴ − س² + جـ"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "∫ (س³ − ٨س + ١) ءس يساوي",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>∫</mo><mo>(</mo><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٣</mn></mrow></msup><mo>−</mo><mn>٨</mn><mi mathvariant=\"normal\">س</mi><mo>+</mo><mn>١</mn><mo>)</mo><mi mathvariant=\"normal\">ءس</mi></math> يساوي",
+    "options": [
+     "(١/٤)س⁴ − ٤س² + س + جـ",
+     "(١/٣)س⁴ − ٨س² + س + جـ",
+     "٣س² − ٨ + جـ",
+     "س⁴ − ٨س² + س + جـ"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "∫ (−٢س⁵ + ٧ − ٣/س² + ١٠/س³) ءس يساوي",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>∫</mo><mo>(</mo><mo>−</mo><mn>٢</mn><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٥</mn></mrow></msup><mo>+</mo><mn>٧</mn><mo>−</mo><mfrac><mrow><mn>٣</mn></mrow><mrow><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٢</mn></mrow></msup></mrow></mfrac><mo>+</mo><mfrac><mrow><mn>١٠</mn></mrow><mrow><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٣</mn></mrow></msup></mrow></mfrac><mo>)</mo><mi mathvariant=\"normal\">ءس</mi></math> يساوي",
+    "options": [
+     "−(١/٣)س⁶ + ٧س + ٣/س − ٥/س² + جـ",
+     "−(٢/٥)س⁶ + ٧س + ٣/(٢س) − ١٠/(٣س²) + جـ",
+     "−(١/٣)س⁶ + ٧س + ١/س³ − ٥/(٢س⁴) + جـ",
+     "−٢س⁶ + ٧س − ٣/س + ١٠/س² + جـ"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "∫ (١٨س⁵ − ٢س + ٣) ءس يساوي",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>∫</mo><mo>(</mo><mn>١٨</mn><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٥</mn></mrow></msup><mo>−</mo><mn>٢</mn><mi mathvariant=\"normal\">س</mi><mo>+</mo><mn>٣</mn><mo>)</mo><mi mathvariant=\"normal\">ءس</mi></math> يساوي",
+    "options": [
+     "٣س⁶ − س² + ٣س + جـ",
+     "١٨س⁶ − ٢س² + ٣س + جـ",
+     "٩٠س⁴ − ٢ + جـ",
+     "(١٨/٧)س⁶ − (٢/٣)س² + (٣/٢)س + جـ"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "∫ س²(٢س − ٦) ءس يساوي",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>∫</mo><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٢</mn></mrow></msup><mo>(</mo><mn>٢</mn><mi mathvariant=\"normal\">س</mi><mo>−</mo><mn>٦</mn><mo>)</mo><mi mathvariant=\"normal\">ءس</mi></math> يساوي",
+    "options": [
+     "(١/٢)س⁴ − ٢س³ + جـ",
+     "(١/٢)س⁴ − ٦س³ + جـ",
+     "٢س⁴ − ٢س³ + جـ",
+     "٦س² − ١٢س + جـ"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "إذا كانت د(س) = ١/س(١٠س² + س) فإن ∫ د(س) ءس يساوي",
+    "html": "إذا كانت <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">د</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>)</mo><mo>=</mo><mfrac><mrow><mn>١</mn></mrow><mrow><mi mathvariant=\"normal\">س</mi></mrow></mfrac><mo>(</mo><mn>١٠</mn><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٢</mn></mrow></msup><mo>+</mo><mi mathvariant=\"normal\">س</mi><mo>)</mo></math> فإن <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>∫</mo><mi mathvariant=\"normal\">د</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>)</mo><mi mathvariant=\"normal\">ءس</mi></math> يساوي",
+    "options": [
+     "٥س² + س + جـ",
+     "١٠س + جـ",
+     "٥س² + جـ",
+     "١٠س² + س + جـ"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 3,
+    "degree": 1,
+    "text": "∫ (−١٠س⁴ + ٩س^(١/٢)) ءس يساوي",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>∫</mo><mo>(</mo><mo>−</mo><mn>١٠</mn><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٤</mn></mrow></msup><mo>+</mo><mn>٩</mn><msup><mi mathvariant=\"normal\">س</mi><mrow><mfrac><mrow><mn>١</mn></mrow><mrow><mn>٢</mn></mrow></mfrac></mrow></msup><mo>)</mo><mi mathvariant=\"normal\">ءس</mi></math> يساوي",
+    "options": [
+     "−٢س⁵ + ٦س^(٣/٢) + جـ",
+     "−٥٠س⁵ + (٢٧/٢)س^(٣/٢) + جـ",
+     "−٢س⁴ + ٦س^(١/٢) + جـ",
+     "٢س⁵ − ٦س^(٣/٢) + جـ"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 3,
+    "degree": 1,
+    "text": "∫ (٦س² − ٨س⁻³) ءس يساوي",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>∫</mo><mo>(</mo><mn>٦</mn><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٢</mn></mrow></msup><mo>−</mo><mn>٨</mn><msup><mi mathvariant=\"normal\">س</mi><mrow><mo>−</mo><mn>٣</mn></mrow></msup><mo>)</mo><mi mathvariant=\"normal\">ءس</mi></math> يساوي",
+    "options": [
+     "٢س³ + ٤س⁻² + جـ",
+     "١٨س³ + ١٦س⁻² + جـ",
+     "−٢س³ − ٤س⁻² + جـ",
+     "١٢س + ٢٤س⁻⁴ + جـ"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 3,
+    "degree": 1,
+    "text": "إذا كانت ق(س) = ٩س² + ٢س − ٥ و ل(س) = −س² + ٥ وكانت ح(س) = ق(س) − ل(س) فإن ∫ ح(س) ءس يساوي",
+    "html": "إذا كانت <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ق</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>)</mo><mo>=</mo><mn>٩</mn><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٢</mn></mrow></msup><mo>+</mo><mn>٢</mn><mi mathvariant=\"normal\">س</mi><mo>−</mo><mn>٥</mn></math> و <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ل</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>)</mo><mo>=</mo><mo>−</mo><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٢</mn></mrow></msup><mo>+</mo><mn>٥</mn></math> وكانت <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ح</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>)</mo><mo>=</mo><mi mathvariant=\"normal\">ق</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>)</mo><mo>−</mo><mi mathvariant=\"normal\">ل</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>)</mo></math> فإن <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>∫</mo><mi mathvariant=\"normal\">ح</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>)</mo><mi mathvariant=\"normal\">ءس</mi></math> يساوي",
+    "options": [
+     "(١٠/٣)س³ + س² − ١٠س + جـ",
+     "٣٠س³ + ٤س² − ١٠س + جـ",
+     "(٥/٢)س³ + (٢/٣)س² − ٥س + جـ",
+     "−(١٠/٣)س³ − س² + ١٠س + جـ"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 3,
+    "degree": 1,
+    "text": "∫ (−٤س − ٥)(−٤س + ١) ءس يساوي",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>∫</mo><mo>(</mo><mo>−</mo><mn>٤</mn><mi mathvariant=\"normal\">س</mi><mo>−</mo><mn>٥</mn><mo>)</mo><mo>(</mo><mo>−</mo><mn>٤</mn><mi mathvariant=\"normal\">س</mi><mo>+</mo><mn>١</mn><mo>)</mo><mi mathvariant=\"normal\">ءس</mi></math> يساوي",
+    "options": [
+     "(١٦/٣)س³ + ٨س² − ٥س + جـ",
+     "٨س² − ٥س + جـ",
+     "٤س³ + (١٦/٣)س² − (٥/٢)س + جـ",
+     "١٦س³ + ١٦س² − ٥س + جـ"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 3,
+    "degree": 1,
+    "text": "∫ س(٢س − ٦ − ١/س) ءس يساوي",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>∫</mo><mi mathvariant=\"normal\">س</mi><mo>(</mo><mn>٢</mn><mi mathvariant=\"normal\">س</mi><mo>−</mo><mn>٦</mn><mo>−</mo><mfrac><mrow><mn>١</mn></mrow><mrow><mi mathvariant=\"normal\">س</mi></mrow></mfrac><mo>)</mo><mi mathvariant=\"normal\">ءس</mi></math> يساوي",
+    "options": [
+     "(٢/٣)س³ − ٣س² − س + جـ",
+     "س³ − ٦س² − س + جـ",
+     "٢س³ − ٦س² − س + جـ",
+     "−٤س² + ٦س + جـ"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "g12b-u5-l3",
+  "track": "g12b",
+  "grade": "الثاني عشر أساسي",
+  "unit": "الوحدة الخامسة: التكامل",
+  "lesson": "٥-٣ حساب ثابت التكامل",
+  "extra_objective": "أستطيع أن أجد ثابت التكامل ومعادلة المنحنى بمعلومية دالة ميله ونقطة يمر بها.",
+  "criteria": "all",
+  "taxonomies": [
+   "604",
+   "605"
+  ],
+  "strategies": [
+   "4",
+   "8",
+   "1",
+   "9"
+  ],
+  "teaching_aids": [
+   "0",
+   "3",
+   "5",
+   "6"
+  ],
+  "concepts_html": "<p><b>إيجاد ثابت التكامل</b></p><ul><li>نكامل دالة الميل لنحصل على ص = … + جـ</li><li>نعوّض بإحداثيي النقطة المعطاة لنجد جـ ثم نكتب معادلة المنحنى</li></ul><p><b>أخطاء شائعة:</b></p><ul><li>✗ التعويض في دالة الميل قبل التكامل ← كامل أولًا ثم عوّض</li></ul>",
+  "warmup_html": "<p><b>التعلم القبلي:</b> أوجد ∫ (٢س + ٥) ءس <i>(الإجابة: س<sup>٢</sup> + ٥س + جـ)</i></p><p><b>التمهيد:</b> «من كل المنحنيات ص = س<sup>٢</sup> + ٥س + جـ، أي منحنى يمر بالنقطة (٠ ، ٣)؟»</p>",
+  "procedures_html": "<table border='1' cellpadding='6' style='border-collapse:collapse;width:100%'><tr><th>المرحلة والزمن</th><th>دور المعلم</th><th>دور الطالب</th><th>الاستراتيجية</th></tr><tr><td>تمهيد (٥ د)</td><td>يطرح سؤال التعلم القبلي والتمهيد</td><td>يجيب ويتوقع</td><td>العصف الذهني</td></tr><tr><td>استكشاف (٧ د)</td><td>يحدد الطلاب على رسم مجموعة المنحنيات المنحنى الوحيد المار بنقطة معطاة</td><td>يلاحظ ويستنتج القاعدة</td><td>التعلم بالاكتشاف</td></tr><tr><td>نمذجة: مثال ١ (٦ د)</td><td>إذا كانت <sup>ءص</sup>⁄<sub>ءس</sub> = ٦س − ٤ والمنحنى يمر بالنقطة (١ ، ٥) فأوجد معادلته<br>ص = ٣س<sup>٢</sup> − ٤س + جـ<br>٥ = ٣ − ٤ + جـ ⟸ جـ = ٦<br>ص = ٣س<sup>٢</sup> − ٤س + ٦</td><td>يدوّن الخطوة وسببها</td><td>النمذجة</td></tr><tr><td>تطبيق (١١ د)</td><td><b>تمرين ١:</b> د′(س) = ٤س<sup>٣</sup> + ٢س والمنحنى يمر بـ (٢ ، ١٤). أوجد د(س) <i>(الإجابة: د(س) = س<sup>٤</sup> + س<sup>٢</sup> − ٦)</i><br><b>تمرين ٢:</b> <sup>ءص</sup>⁄<sub>ءس</sub> = س − ٣ والمنحنى يمر بـ (٢ ، ١). أوجد المعادلة <i>(الإجابة: ص = <sup>١</sup>⁄<sub>٢</sub>س<sup>٢</sup> − ٣س + ٥)</i></td><td>يحل ثنائيًا ويصحح مع زميله</td><td>التعلم التعاوني والمتمايز</td></tr><tr><td>غلق (٥ د)</td><td>يلخص القواعد والأخطاء الشائعة</td><td>يجيب تذكرة الخروج</td><td>—</td></tr></table>",
+  "formative_html": "<p><b>نشاط فردي/ثنائي:</b> <sup>ءص</sup>⁄<sub>ءس</sub> = ١٢س<sup>٢</sup> + ٢ والمنحنى يمر بـ (−١ ، −٤). أوجد المعادلة <i>(الإجابة: ص = ٤س<sup>٣</sup> + ٢س + ٢)</i></p><p><b>نشاط علاجي للمتعثرين:</b> إذا كانت <sup>ءص</sup>⁄<sub>ءس</sub> = ٣س<sup>٢</sup> والمنحنى يمر بـ (٢ ، ١٠) فإن ص = س<sup>٣</sup> + ٢ / س<sup>٣</sup> + ١٠ / س<sup>٣</sup> − ٢ / س<sup>٣</sup> + ٤ <i>(تلميح: ١٠ = ٨ + جـ)</i></p><p><b>سؤال قدرات عليا للمتميزين:</b> د′(س) = ٢س − ٤ والقيمة الصغرى للدالة ١. أوجد د(س) <i>(الإجابة: د(س) = س<sup>٢</sup> − ٤س + ٥)</i></p>",
+  "final_html": "<p><b>تذكرة خروج:</b> إذا كانت <sup>ءص</sup>⁄<sub>ءس</sub> = ٤س − ٥ والمنحنى يمر بـ (٠ ، ٢) فإن ص =</p><p>⬭ ٢س<sup>٢</sup> − ٥س + ٢<br>⬭ ٤س<sup>٢</sup> − ٥س + ٢<br>⬭ ٢س<sup>٢</sup> − ٥س<br>⬭ ٢س<sup>٢</sup> + ٥س + ٢</p><p><b>الواجب:</b> واجب إلكتروني على منصة نور، ومراجعة الدرس وبنك أسئلته على منصة «إمبراطورية الرياضيات».</p>",
+  "homework": [
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "منحنى ص = د(س) يمر بالنقطة (٠، ٢) ودالة ميله د′(س) = ٤س − ٥. معادلة المنحنى هي",
+    "html": "منحنى <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ص</mi><mo>=</mo><mi mathvariant=\"normal\">د</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>)</mo></math> يمر بالنقطة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>(</mo><mn>٠</mn><mo>،</mo><mn>٢</mn><mo>)</mo></math> ودالة ميله <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">د</mi><mo>′</mo><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>)</mo><mo>=</mo><mn>٤</mn><mi mathvariant=\"normal\">س</mi><mo>−</mo><mn>٥</mn><mo>.</mo></math> معادلة المنحنى هي",
+    "options": [
+     "ص = ٢س² − ٥س + ٢",
+     "ص = ٤س² − ٥س + ٢",
+     "ص = ٢س² − ٥س",
+     "ص = ٢س² + ٥س + ٢"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "tf",
+    "level": 2,
+    "degree": 1,
+    "text": "إذا كانت د′(س) = ٢٠س³ + ٨س + ٥ و د(−١) = ١١ فإن ثابت التكامل جـ = ١١",
+    "html": "إذا كانت <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">د</mi><mo>′</mo><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>)</mo><mo>=</mo><mn>٢٠</mn><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٣</mn></mrow></msup><mo>+</mo><mn>٨</mn><mi mathvariant=\"normal\">س</mi><mo>+</mo><mn>٥</mn></math> و <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">د</mi><mo>(</mo><mo>−</mo><mn>١</mn><mo>)</mo><mo>=</mo><mn>١١</mn></math> فإن ثابت التكامل <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">جـ</mi><mo>=</mo><mn>١١</mn></math>",
+    "answer": false
+   },
+   {
+    "type": "tf",
+    "level": 2,
+    "degree": 1,
+    "text": "إذا كانت د′(س) = ٦س² و د(٠) = ١ فإن د(س) = ٢س³ − ١.",
+    "html": "إذا كانت <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">د</mi><mo>′</mo><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>)</mo><mo>=</mo><mn>٦</mn><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٢</mn></mrow></msup></math> و <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">د</mi><mo>(</mo><mn>٠</mn><mo>)</mo><mo>=</mo><mn>١</mn></math> فإن <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">د</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>)</mo><mo>=</mo><mn>٢</mn><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٣</mn></mrow></msup><mo>−</mo><mn>١</mn><mo>.</mo></math>",
+    "answer": false
+   },
+   {
+    "type": "tf",
+    "level": 2,
+    "degree": 1,
+    "text": "إذا كانت د′(س) = ١٢س³ − ٦س² + ٦س + ١ و د(١) = −٥ فإن ثابت التكامل جـ = −١٠",
+    "html": "إذا كانت <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">د</mi><mo>′</mo><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>)</mo><mo>=</mo><mn>١٢</mn><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٣</mn></mrow></msup><mo>−</mo><mn>٦</mn><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٢</mn></mrow></msup><mo>+</mo><mn>٦</mn><mi mathvariant=\"normal\">س</mi><mo>+</mo><mn>١</mn></math> و <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">د</mi><mo>(</mo><mn>١</mn><mo>)</mo><mo>=</mo><mo>−</mo><mn>٥</mn></math> فإن ثابت التكامل <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">جـ</mi><mo>=</mo><mo>−</mo><mn>١٠</mn></math>",
+    "answer": true
+   },
+   {
+    "type": "tf",
+    "level": 2,
+    "degree": 1,
+    "text": "إذا كانت د′(س) = ٢س و د(١) = ٤ فإن جـ = ٤.",
+    "html": "إذا كانت <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">د</mi><mo>′</mo><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>)</mo><mo>=</mo><mn>٢</mn><mi mathvariant=\"normal\">س</mi></math> و <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">د</mi><mo>(</mo><mn>١</mn><mo>)</mo><mo>=</mo><mn>٤</mn></math> فإن <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">جـ</mi><mo>=</mo><mn>٤</mn><mo>.</mo></math>",
+    "answer": false
+   },
+   {
+    "type": "tf",
+    "level": 2,
+    "degree": 1,
+    "text": "إذا كانت د′(س) = ٨س³ + ٦س² + ٨ و د(٢) = ٧٦ فإن ثابت التكامل جـ = ١٢",
+    "html": "إذا كانت <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">د</mi><mo>′</mo><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>)</mo><mo>=</mo><mn>٨</mn><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٣</mn></mrow></msup><mo>+</mo><mn>٦</mn><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٢</mn></mrow></msup><mo>+</mo><mn>٨</mn></math> و <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">د</mi><mo>(</mo><mn>٢</mn><mo>)</mo><mo>=</mo><mn>٧٦</mn></math> فإن ثابت التكامل <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">جـ</mi><mo>=</mo><mn>١٢</mn></math>",
+    "answer": true
+   },
+   {
+    "type": "tf",
+    "level": 2,
+    "degree": 1,
+    "text": "إذا كانت د′(س) = ٢س و د(٠) = ٥ فإن د(س) = س² + ٥.",
+    "html": "إذا كانت <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">د</mi><mo>′</mo><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>)</mo><mo>=</mo><mn>٢</mn><mi mathvariant=\"normal\">س</mi></math> و <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">د</mi><mo>(</mo><mn>٠</mn><mo>)</mo><mo>=</mo><mn>٥</mn></math> فإن <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">د</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>)</mo><mo>=</mo><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٢</mn></mrow></msup><mo>+</mo><mn>٥</mn><mo>.</mo></math>",
+    "answer": true
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "منحنى ص = د(س) يمر بالنقطة (٢، ١) ودالة ميله د′(س) = س − ٣. معادلة المنحنى هي",
+    "html": "منحنى <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ص</mi><mo>=</mo><mi mathvariant=\"normal\">د</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>)</mo></math> يمر بالنقطة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>(</mo><mn>٢</mn><mo>،</mo><mn>١</mn><mo>)</mo></math> ودالة ميله <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">د</mi><mo>′</mo><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>)</mo><mo>=</mo><mi mathvariant=\"normal\">س</mi><mo>−</mo><mn>٣</mn><mo>.</mo></math> معادلة المنحنى هي",
+    "options": [
+     "ص = (١/٢)س² − ٣س + ٥",
+     "ص = (١/٢)س² − ٣س + ١",
+     "ص = س² − ٣س + ٣",
+     "ص = (١/٢)س² − ٣س − ٣"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 3,
+    "degree": 1,
+    "text": "إذا كانت د′(س) = ٦س + ٣ ويمر منحناها بالنقطة (−٢ ، ١٣) فإن د(س) تساوي",
+    "html": "إذا كانت <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">د</mi><mo>′</mo><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>)</mo><mo>=</mo><mn>٦</mn><mi mathvariant=\"normal\">س</mi><mo>+</mo><mn>٣</mn></math> ويمر منحناها بالنقطة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>(</mo><mo>−</mo><mn>٢</mn><mo>،</mo><mn>١٣</mn><mo>)</mo></math> فإن <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">د</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>)</mo></math> تساوي",
+    "options": [
+     "٣س² + ٣س + ٧",
+     "٣س² + ٣س − ٧",
+     "٣س² + ٣س + ١٩",
+     "٣س² + ٣س + ١٣"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 3,
+    "degree": 1,
+    "text": "إذا كانت د′(س) = −١٥س² + ١ و د(−٢) = ٢٦ فإن د(س) تساوي",
+    "html": "إذا كانت <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">د</mi><mo>′</mo><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>)</mo><mo>=</mo><mo>−</mo><mn>١٥</mn><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٢</mn></mrow></msup><mo>+</mo><mn>١</mn></math> و <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">د</mi><mo>(</mo><mo>−</mo><mn>٢</mn><mo>)</mo><mo>=</mo><mn>٢٦</mn></math> فإن <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">د</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>)</mo></math> تساوي",
+    "options": [
+     "−٥س³ + س − ١٢",
+     "−٥س³ + س + ١٢",
+     "−٥س³ + س + ٦٤",
+     "−٥س³ + س + ٢٦"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 3,
+    "degree": 1,
+    "text": "إذا كانت د′(س) = ٤س³ + ٢س ويمر منحناها بالنقطة (٢ ، ١٤) فإن د(س) تساوي",
+    "html": "إذا كانت <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">د</mi><mo>′</mo><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>)</mo><mo>=</mo><mn>٤</mn><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٣</mn></mrow></msup><mo>+</mo><mn>٢</mn><mi mathvariant=\"normal\">س</mi></math> ويمر منحناها بالنقطة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>(</mo><mn>٢</mn><mo>،</mo><mn>١٤</mn><mo>)</mo></math> فإن <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">د</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>)</mo></math> تساوي",
+    "options": [
+     "س⁴ + س² − ٦",
+     "س⁴ + س² + ١٤",
+     "س⁴ + س² + ٦",
+     "س⁴ + س² + ٣٤"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 3,
+    "degree": 1,
+    "text": "إذا كانت د′(س) = −٨س³ + ١٥س² − ٤س + ١ و د(٢) = ٦ فإن د(س) تساوي",
+    "html": "إذا كانت <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">د</mi><mo>′</mo><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>)</mo><mo>=</mo><mo>−</mo><mn>٨</mn><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٣</mn></mrow></msup><mo>+</mo><mn>١٥</mn><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٢</mn></mrow></msup><mo>−</mo><mn>٤</mn><mi mathvariant=\"normal\">س</mi><mo>+</mo><mn>١</mn></math> و <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">د</mi><mo>(</mo><mn>٢</mn><mo>)</mo><mo>=</mo><mn>٦</mn></math> فإن <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">د</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>)</mo></math> تساوي",
+    "options": [
+     "−٢س⁴ + ٥س³ − ٢س² + س + ٤",
+     "−٢س⁴ + ٥س³ − ٢س² + س + ٨",
+     "−٢س⁴ + ٥س³ − ٢س² + س − ٤",
+     "−٢س⁴ + ٥س³ − ٢س² + س + ٦"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 3,
+    "degree": 1,
+    "text": "إذا كانت د′(س) = ١٦س³ − ٣س² + ٦س + ٣ ويمر منحناها بالنقطة (−٢ ، ٨٥) فإن د(س) تساوي",
+    "html": "إذا كانت <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">د</mi><mo>′</mo><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>)</mo><mo>=</mo><mn>١٦</mn><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٣</mn></mrow></msup><mo>−</mo><mn>٣</mn><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٢</mn></mrow></msup><mo>+</mo><mn>٦</mn><mi mathvariant=\"normal\">س</mi><mo>+</mo><mn>٣</mn></math> ويمر منحناها بالنقطة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>(</mo><mo>−</mo><mn>٢</mn><mo>،</mo><mn>٨٥</mn><mo>)</mo></math> فإن <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">د</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>)</mo></math> تساوي",
+    "options": [
+     "٤س⁴ − س³ + ٣س² + ٣س + ٧",
+     "٤س⁴ − س³ + ٣س² + ٣س + ٨٥",
+     "٤س⁴ − س³ + ٣س² + ٣س − ٧",
+     "٤س⁴ − س³ + ٣س² + ٣س + ١٦٣"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 3,
+    "degree": 1,
+    "text": "إذا كانت د′(س) = ٤س³ − ١٥س² + ٤س − ١ و د(−٢) = ٥٧ فإن د(س) تساوي",
+    "html": "إذا كانت <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">د</mi><mo>′</mo><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>)</mo><mo>=</mo><mn>٤</mn><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٣</mn></mrow></msup><mo>−</mo><mn>١٥</mn><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٢</mn></mrow></msup><mo>+</mo><mn>٤</mn><mi mathvariant=\"normal\">س</mi><mo>−</mo><mn>١</mn></math> و <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">د</mi><mo>(</mo><mo>−</mo><mn>٢</mn><mo>)</mo><mo>=</mo><mn>٥٧</mn></math> فإن <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">د</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>)</mo></math> تساوي",
+    "options": [
+     "س⁴ − ٥س³ + ٢س² − س − ٩",
+     "س⁴ − ٥س³ + ٢س² − س + ٥٧",
+     "س⁴ − ٥س³ + ٢س² − س + ٩",
+     "س⁴ − ٥س³ + ٢س² − س + ١٢٣"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 3,
+    "degree": 1,
+    "text": "إذا كانت د′(س) = −٤س³ + ١٥س² + ٦س + ٥ و د(١) = ٨ فإن د(س) تساوي",
+    "html": "إذا كانت <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">د</mi><mo>′</mo><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>)</mo><mo>=</mo><mo>−</mo><mn>٤</mn><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٣</mn></mrow></msup><mo>+</mo><mn>١٥</mn><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٢</mn></mrow></msup><mo>+</mo><mn>٦</mn><mi mathvariant=\"normal\">س</mi><mo>+</mo><mn>٥</mn></math> و <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">د</mi><mo>(</mo><mn>١</mn><mo>)</mo><mo>=</mo><mn>٨</mn></math> فإن <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">د</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>)</mo></math> تساوي",
+    "options": [
+     "−س⁴ + ٥س³ + ٣س² + ٥س − ٤",
+     "−س⁴ + ٥س³ + ٣س² + ٥س + ٨",
+     "−س⁴ + ٥س³ + ٣س² + ٥س + ٤",
+     "−س⁴ + ٥س³ + ٣س² + ٥س + ٢٠"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "g12b-u5-l4",
+  "track": "g12b",
+  "grade": "الثاني عشر أساسي",
+  "unit": "الوحدة الخامسة: التكامل",
+  "lesson": "٥-٤ التكامل المحدود",
+  "extra_objective": "أستطيع أن أحسب قيمة التكامل المحدود لدوال القوة.",
+  "criteria": "all",
+  "taxonomies": [
+   "604",
+   "605"
+  ],
+  "strategies": [
+   "4",
+   "8",
+   "1",
+   "9"
+  ],
+  "teaching_aids": [
+   "0",
+   "3",
+   "5",
+   "6"
+  ],
+  "concepts_html": "<p><b>التكامل المحدود</b></p><ul><li>∫<sub>أ</sub><sup>ب</sup> د(س) ءس = [ق(س)]<sub>أ</sub><sup>ب</sup> = ق(ب) − ق(أ) حيث ق′ = د</li><li>لا نضيف جـ في التكامل المحدود لأنه يُحذف عند الطرح</li><li>∫<sub>أ</sub><sup>أ</sup> د(س) ءس = ٠</li></ul><p><b>أخطاء شائعة:</b></p><ul><li>✗ ق(أ) − ق(ب) ← الصحيح: قيمة الحد الأعلى ناقص قيمة الحد الأدنى ق(ب) − ق(أ)</li></ul>",
+  "warmup_html": "<p><b>التعلم القبلي:</b> إذا كانت ق(س) = س<sup>٣</sup> فاحسب ق(٢) − ق(١) <i>(الإجابة: ٧)</i></p><p><b>التمهيد:</b> «إذا كان ∫ ٣س<sup>٢</sup> ءس = س<sup>٣</sup> + جـ، فما قيمة ∫<sub>١</sub><sup>٢</sup> ٣س<sup>٢</sup> ءس؟»</p>",
+  "procedures_html": "<table border='1' cellpadding='6' style='border-collapse:collapse;width:100%'><tr><th>المرحلة والزمن</th><th>دور المعلم</th><th>دور الطالب</th><th>الاستراتيجية</th></tr><tr><td>تمهيد (٥ د)</td><td>يطرح سؤال التعلم القبلي والتمهيد</td><td>يجيب ويتوقع</td><td>العصف الذهني</td></tr><tr><td>استكشاف (٧ د)</td><td>يحسب الطلاب [ق(س) + جـ]<sub>١</sub><sup>٢</sup> بقيم مختلفة لـ جـ ويلاحظون أن الناتج لا يتغير</td><td>يلاحظ ويستنتج القاعدة</td><td>التعلم بالاكتشاف</td></tr><tr><td>نمذجة: مثال ١ (٦ د)</td><td>احسب ∫<sub>٠</sub><sup>٢</sup> (١٥س<sup>٢</sup> + ٢) ءس<br>= [٥س<sup>٣</sup> + ٢س]<sub>٠</sub><sup>٢</sup><br>= (٤٠ + ٤) − ٠ = ٤٤</td><td>يدوّن الخطوة وسببها</td><td>النمذجة</td></tr><tr><td>تطبيق (١١ د)</td><td><b>تمرين ١:</b> احسب ∫<sub>٢</sub><sup>٥</sup> (٢س − ٣) ءس <i>(الإجابة: ١٢)</i><br><b>تمرين ٢:</b> احسب ∫<sub>−١</sub><sup>٢</sup> (٩س<sup>٢</sup> − ٨س − ١) ءس <i>(الإجابة: ١٢)</i></td><td>يحل ثنائيًا ويصحح مع زميله</td><td>التعلم التعاوني والمتمايز</td></tr><tr><td>غلق (٥ د)</td><td>يلخص القواعد والأخطاء الشائعة</td><td>يجيب تذكرة الخروج</td><td>—</td></tr></table>",
+  "formative_html": "<p><b>نشاط فردي/ثنائي:</b> احسب ∫<sub>١</sub><sup>٣</sup> (−٤س<sup>٣</sup> + ١٠س) ءس <i>(الإجابة: −٤٠)</i></p><p><b>نشاط علاجي للمتعثرين:</b> ∫<sub>٠</sub><sup>٣</sup> (١٥س<sup>٢</sup> + ٦) ءس = ١٥٣ / ١٣٥ / ٤٢٣ / −١٥٣ <i>(تلميح: [٥س<sup>٣</sup> + ٦س]<sub>٠</sub><sup>٣</sup>)</i></p><p><b>سؤال قدرات عليا للمتميزين:</b> إذا كان ∫<sub>٠</sub><sup>ك</sup> ٣س<sup>٢</sup> ءس = ٨ فأوجد ك <i>(الإجابة: ك = ٢)</i></p>",
+  "final_html": "<p><b>تذكرة خروج:</b> ∫<sub>−٢</sub><sup>٠</sup> (١٢س<sup>٢</sup> − ٢س − ٣) ءس =</p><p>⬭ ٣٠<br>⬭ −٣٠<br>⬭ ٩٨<br>⬭ ٠</p><p><b>الواجب:</b> واجب إلكتروني على منصة نور، ومراجعة الدرس وبنك أسئلته على منصة «إمبراطورية الرياضيات».</p>",
+  "homework": [
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "∫−٢⁰ (٤س³ + ٩س² − ٢س) ءس يساوي",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msup><msub><mo>∫</mo><mrow><mo>−</mo><mn>٢</mn></mrow></msub><mrow><mn>٠</mn></mrow></msup><mo>(</mo><mn>٤</mn><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٣</mn></mrow></msup><mo>+</mo><mn>٩</mn><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٢</mn></mrow></msup><mo>−</mo><mn>٢</mn><mi mathvariant=\"normal\">س</mi><mo>)</mo><mi mathvariant=\"normal\">ءس</mi></math> يساوي",
+    "options": [
+     "١٢",
+     "−١٢",
+     "٠",
+     "١٦"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "∫−١⁰ (٢٠س³ + ٦س + ٧) ءس يساوي",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msup><msub><mo>∫</mo><mrow><mo>−</mo><mn>١</mn></mrow></msub><mrow><mn>٠</mn></mrow></msup><mo>(</mo><mn>٢٠</mn><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٣</mn></mrow></msup><mo>+</mo><mn>٦</mn><mi mathvariant=\"normal\">س</mi><mo>+</mo><mn>٧</mn><mo>)</mo><mi mathvariant=\"normal\">ءس</mi></math> يساوي",
+    "options": [
+     "−١",
+     "−١٩",
+     "١",
+     "٠"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "∫٢³ (−٤س³ + ٦س − ٥) ءس يساوي",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msup><msub><mo>∫</mo><mrow><mn>٢</mn></mrow></msub><mrow><mn>٣</mn></mrow></msup><mo>(</mo><mo>−</mo><mn>٤</mn><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٣</mn></mrow></msup><mo>+</mo><mn>٦</mn><mi mathvariant=\"normal\">س</mi><mo>−</mo><mn>٥</mn><mo>)</mo><mi mathvariant=\"normal\">ءس</mi></math> يساوي",
+    "options": [
+     "−٥٥",
+     "−٦٩",
+     "−٨٣",
+     "٥٥"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "∫١² (−٢٠س³ + ٦س² − ٤س + ٧) ءس يساوي",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msup><msub><mo>∫</mo><mrow><mn>١</mn></mrow></msub><mrow><mn>٢</mn></mrow></msup><mo>(</mo><mo>−</mo><mn>٢٠</mn><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٣</mn></mrow></msup><mo>+</mo><mn>٦</mn><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٢</mn></mrow></msup><mo>−</mo><mn>٤</mn><mi mathvariant=\"normal\">س</mi><mo>+</mo><mn>٧</mn><mo>)</mo><mi mathvariant=\"normal\">ءس</mi></math> يساوي",
+    "options": [
+     "−٦٠",
+     "−٥٦",
+     "−٥٨",
+     "٦٠"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "∫−٢⁰ (١٢س² − ٢س − ٣) ءس يساوي",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msup><msub><mo>∫</mo><mrow><mo>−</mo><mn>٢</mn></mrow></msub><mrow><mn>٠</mn></mrow></msup><mo>(</mo><mn>١٢</mn><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٢</mn></mrow></msup><mo>−</mo><mn>٢</mn><mi mathvariant=\"normal\">س</mi><mo>−</mo><mn>٣</mn><mo>)</mo><mi mathvariant=\"normal\">ءس</mi></math> يساوي",
+    "options": [
+     "٣٠",
+     "٠",
+     "٩٨",
+     "−٣٠"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "∫٠³ (١٥س² + ٦) ءس يساوي",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msup><msub><mo>∫</mo><mrow><mn>٠</mn></mrow></msub><mrow><mn>٣</mn></mrow></msup><mo>(</mo><mn>١٥</mn><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٢</mn></mrow></msup><mo>+</mo><mn>٦</mn><mo>)</mo><mi mathvariant=\"normal\">ءس</mi></math> يساوي",
+    "options": [
+     "١٥٣",
+     "١٣٥",
+     "٤٢٣",
+     "−١٥٣"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "∫٠² (١٥س² + ٢) ءس يساوي",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msup><msub><mo>∫</mo><mrow><mn>٠</mn></mrow></msub><mrow><mn>٢</mn></mrow></msup><mo>(</mo><mn>١٥</mn><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٢</mn></mrow></msup><mo>+</mo><mn>٢</mn><mo>)</mo><mi mathvariant=\"normal\">ءس</mi></math> يساوي",
+    "options": [
+     "٤٤",
+     "١٢٤",
+     "−٤٤",
+     "٦٠"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "∫−١² (٩س² − ٨س − ١) ءس يساوي",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msup><msub><mo>∫</mo><mrow><mo>−</mo><mn>١</mn></mrow></msub><mrow><mn>٢</mn></mrow></msup><mo>(</mo><mn>٩</mn><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٢</mn></mrow></msup><mo>−</mo><mn>٨</mn><mi mathvariant=\"normal\">س</mi><mo>−</mo><mn>١</mn><mo>)</mo><mi mathvariant=\"normal\">ءس</mi></math> يساوي",
+    "options": [
+     "١٢",
+     "٠",
+     "−١٢",
+     "٦"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "∫−٢⁰ (−١٦س³ + ١٢س²) ءس يساوي",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msup><msub><mo>∫</mo><mrow><mo>−</mo><mn>٢</mn></mrow></msub><mrow><mn>٠</mn></mrow></msup><mo>(</mo><mo>−</mo><mn>١٦</mn><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٣</mn></mrow></msup><mo>+</mo><mn>١٢</mn><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٢</mn></mrow></msup><mo>)</mo><mi mathvariant=\"normal\">ءس</mi></math> يساوي",
+    "options": [
+     "٩٦",
+     "−٩٦",
+     "٠",
+     "٣٥٢"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "∫٢⁵ (٢س − ٣) ءس يساوي",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msup><msub><mo>∫</mo><mrow><mn>٢</mn></mrow></msub><mrow><mn>٥</mn></mrow></msup><mo>(</mo><mn>٢</mn><mi mathvariant=\"normal\">س</mi><mo>−</mo><mn>٣</mn><mo>)</mo><mi mathvariant=\"normal\">ءس</mi></math> يساوي",
+    "options": [
+     "١٢",
+     "١٠",
+     "٨",
+     "−١٢"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "∫−١⁰ (٤س³ − ٣س² − ١) ءس يساوي",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msup><msub><mo>∫</mo><mrow><mo>−</mo><mn>١</mn></mrow></msub><mrow><mn>٠</mn></mrow></msup><mo>(</mo><mn>٤</mn><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٣</mn></mrow></msup><mo>−</mo><mn>٣</mn><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٢</mn></mrow></msup><mo>−</mo><mn>١</mn><mo>)</mo><mi mathvariant=\"normal\">ءس</mi></math> يساوي",
+    "options": [
+     "−٣",
+     "−٨",
+     "٣",
+     "٠"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "∫−١⁰ (−١٢س³ − ١٢س² + ٨س + ١) ءس يساوي",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msup><msub><mo>∫</mo><mrow><mo>−</mo><mn>١</mn></mrow></msub><mrow><mn>٠</mn></mrow></msup><mo>(</mo><mo>−</mo><mn>١٢</mn><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٣</mn></mrow></msup><mo>−</mo><mn>١٢</mn><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٢</mn></mrow></msup><mo>+</mo><mn>٨</mn><mi mathvariant=\"normal\">س</mi><mo>+</mo><mn>١</mn><mo>)</mo><mi mathvariant=\"normal\">ءس</mi></math> يساوي",
+    "options": [
+     "−٤",
+     "٤",
+     "−٧",
+     "٠"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "∫−٢⁰ (٤س³ + ١٠س − ٧) ءس يساوي",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msup><msub><mo>∫</mo><mrow><mo>−</mo><mn>٢</mn></mrow></msub><mrow><mn>٠</mn></mrow></msup><mo>(</mo><mn>٤</mn><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٣</mn></mrow></msup><mo>+</mo><mn>١٠</mn><mi mathvariant=\"normal\">س</mi><mo>−</mo><mn>٧</mn><mo>)</mo><mi mathvariant=\"normal\">ءس</mi></math> يساوي",
+    "options": [
+     "−٥٠",
+     "٥٠",
+     "٠",
+     "−١١٨"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "∫١³ (−٤س³ + ١٠س) ءس يساوي",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msup><msub><mo>∫</mo><mrow><mn>١</mn></mrow></msub><mrow><mn>٣</mn></mrow></msup><mo>(</mo><mo>−</mo><mn>٤</mn><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٣</mn></mrow></msup><mo>+</mo><mn>١٠</mn><mi mathvariant=\"normal\">س</mi><mo>)</mo><mi mathvariant=\"normal\">ءس</mi></math> يساوي",
+    "options": [
+     "−٤٠",
+     "٤٠",
+     "−٣٢",
+     "−٣٦"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "∫١⁴ (٤س³ − ٦س) ءس يساوي",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><msup><msub><mo>∫</mo><mrow><mn>١</mn></mrow></msub><mrow><mn>٤</mn></mrow></msup><mo>(</mo><mn>٤</mn><msup><mi mathvariant=\"normal\">س</mi><mrow><mn>٣</mn></mrow></msup><mo>−</mo><mn>٦</mn><mi mathvariant=\"normal\">س</mi><mo>)</mo><mi mathvariant=\"normal\">ءس</mi></math> يساوي",
+    "options": [
+     "٢١٠",
+     "٢٠٦",
+     "٢٠٨",
+     "−٢١٠"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "g12b-u6-l1",
+  "track": "g12b",
+  "grade": "الثاني عشر أساسي",
+  "unit": "الوحدة السادسة: التوزيع الطبيعي",
+  "lesson": "٦-١ المتغيرات العشوائية المتصلة والمنحنى الطبيعي",
+  "extra_objective": "أستطيع أن أميز المتغير العشوائي المتصل من المتقطع وأصف خصائص المنحنى الطبيعي.",
+  "criteria": "all",
+  "taxonomies": [
+   "604",
+   "605"
+  ],
+  "strategies": [
+   "4",
+   "8",
+   "1",
+   "9"
+  ],
+  "teaching_aids": [
+   "0",
+   "3",
+   "5",
+   "6"
+  ],
+  "concepts_html": "<p><b>المتغير المتصل والمنحنى الطبيعي</b></p><ul><li>المتغير المتصل يأخذ أي قيمة في فترة (طول، كتلة، زمن)، والاحتمال = المساحة تحت منحنى الكثافة، ول(س = أ) = ٠</li><li>المساحة الكلية تحت منحنى الكثافة = ١</li><li>المنحنى الطبيعي جرسي متماثل حول الوسط و، والوسط = الوسيط = المنوال، ولا يقطع محور السينات</li><li>تقريبًا: ٦٨٫٢٦٪ من القيم تقع على بعد انحراف معياري واحد من الوسط، و٩٥٫٤٤٪ على بعد انحرافين، و٩٩٫٧٤٪ على بعد ثلاثة</li></ul><p><b>أخطاء شائعة:</b></p><ul><li>✗ ل(س = ٣) لمتغير متصل قيمة موجبة ← الاحتمال عند نقطة واحدة = ٠</li></ul>",
+  "warmup_html": "<p><b>التعلم القبلي:</b> صنّف: عدد الإخوة ، طول الطالب ، زمن الوصول <i>(الإجابة: متقطع ، متصل ، متصل)</i></p><p><b>التمهيد:</b> يعرض المعلم مدرجًا تكراريًا لأطوال طلاب الفصل ويسأل: ماذا يحدث لشكله إذا صغّرنا طول الفئات؟</p>",
+  "procedures_html": "<table border='1' cellpadding='6' style='border-collapse:collapse;width:100%'><tr><th>المرحلة والزمن</th><th>دور المعلم</th><th>دور الطالب</th><th>الاستراتيجية</th></tr><tr><td>تمهيد (٥ د)</td><td>يطرح سؤال التعلم القبلي والتمهيد</td><td>يجيب ويتوقع</td><td>العصف الذهني</td></tr><tr><td>استكشاف (٧ د)</td><td>يرسم الطلاب منحنيات طبيعية بأوساط وانحرافات مختلفة على برنامج رسم ويصفون أثر كل منهما</td><td>يلاحظ ويستنتج القاعدة</td><td>التعلم بالاكتشاف</td></tr><tr><td>نمذجة: مثال ١ (٦ د)</td><td>ماذا يحدث للمنحنى الطبيعي إذا زاد الانحراف المعياري مع ثبات الوسط؟<br>يصبح أكثر انتشارًا وأقل ارتفاعًا <i>(لأن المساحة الكلية تبقى ١)</i></td><td>يدوّن الخطوة وسببها</td><td>النمذجة</td></tr><tr><td>تطبيق (١١ د)</td><td><b>تمرين ١:</b> ما المساحة تحت المنحنى الطبيعي على يمين الوسط؟ <i>(الإجابة: ٠٫٥)</i><br><b>تمرين ٢:</b> س طبيعي وسطه ٥٠ وانحرافه المعياري ٤. أوجد ل(٤٦ &lt; س &lt; ٥٤) تقريبًا <i>(الإجابة: ٠٫٦٨٢٦)</i></td><td>يحل ثنائيًا ويصحح مع زميله</td><td>التعلم التعاوني والمتمايز</td></tr><tr><td>غلق (٥ د)</td><td>يلخص القواعد والأخطاء الشائعة</td><td>يجيب تذكرة الخروج</td><td>—</td></tr></table>",
+  "formative_html": "<p><b>نشاط فردي/ثنائي:</b> اذكر ثلاث خصائص للمنحنى الطبيعي <i>(الإجابة: جرسي، متماثل حول و، الوسط = الوسيط = المنوال)</i></p><p><b>نشاط علاجي للمتعثرين:</b> أي مما يأتي متغير متصل؟ زمن انتظار حافلة / عدد أفراد الأسرة / عدد الأهداف / عدد الغائبين <i>(تلميح: يُقاس ولا يُعد)</i></p><p><b>سؤال قدرات عليا للمتميزين:</b> منحنيان طبيعيان لهما الوسط نفسه، أحدهما أعلى قمة. أيهما انحرافه المعياري أكبر؟ برّر <i>(الإجابة: الأقل ارتفاعًا، لأن المساحة ثابتة = ١)</i></p>",
+  "final_html": "<p><b>تذكرة خروج:</b> المساحة الكلية تحت منحنى الكثافة:</p><p>⬭ ١<br>⬭ ٠٫٥<br>⬭ ٠<br>⬭ ١٠٠</p><p><b>الواجب:</b> واجب إلكتروني على منصة نور، ومراجعة الدرس وبنك أسئلته على منصة «إمبراطورية الرياضيات».</p>",
+  "homework": [
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "أي المتغيرات الآتية متغير عشوائي متصل؟",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">أي</mi></math> المتغيرات الآتية متغير عشوائي متصل؟",
+    "options": [
+     "طول طالب بالسنتيمتر",
+     "عدد مرات ظهور الصورة عند رمي قطعة نقود",
+     "عدد الأخطاء في صفحة",
+     "عدد الطلاب في الصف"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "أي المتغيرات الآتية متغير عشوائي منفصل؟",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">أي</mi></math> المتغيرات الآتية متغير عشوائي منفصل؟",
+    "options": [
+     "عدد السيارات في موقف",
+     "درجة حرارة الجو",
+     "كتلة كيس أرز",
+     "زمن انتظار حافلة"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "المساحة الكلية تحت منحنى دالة كثافة الاحتمال تساوي",
+    "html": "المساحة الكلية تحت منحنى دالة كثافة الاحتمال تساوي",
+    "options": [
+     "١",
+     "٠٫٥",
+     "١٠٠",
+     "٠"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "في المنحنى الطبيعي تكون العلاقة بين الوسط والمنوال والوسيط",
+    "html": "في المنحنى الطبيعي تكون العلاقة بين الوسط والمنوال والوسيط",
+    "options": [
+     "الوسط = المنوال = الوسيط",
+     "الوسيط أصغر من الوسط",
+     "المنوال أكبر من الوسيط",
+     "الوسط أكبر من المنوال"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "يقع خط تناظر المنحنى الطبيعي عند",
+    "html": "يقع <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">خط</mi></math> تناظر المنحنى الطبيعي عند",
+    "options": [
+     "الوسط",
+     "أصغر قيمة للمتغير",
+     "أكبر قيمة للمتغير",
+     "الانحراف المعياري"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "إذا كان س متغيرًا طبيعيًا وسطه و فإن ل(س > و) يساوي",
+    "html": "إذا كان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi></math> متغيرًا طبيعيًا وسطه و فإن <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ل</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>&gt;</mo></math> و) يساوي",
+    "options": [
+     "٠٫٥",
+     "١",
+     "٠٫٦٨٢٦",
+     "٠٫٢٥"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "التزايد في قيمة الانحراف المعياري لمتغير طبيعي يجعل المنحنى",
+    "html": "التزايد في قيمة الانحراف المعياري لمتغير طبيعي يجعل المنحنى",
+    "options": [
+     "أقل ارتفاعًا وأكثر عرضًا",
+     "أكثر ارتفاعًا وأقل عرضًا",
+     "ينزاح إلى اليمين",
+     "ينزاح إلى اليسار"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "التزايد في قيمة الوسط لمتغير طبيعي مع ثبات الانحراف المعياري يجعل المنحنى",
+    "html": "التزايد في قيمة الوسط لمتغير طبيعي مع ثبات الانحراف المعياري يجعل المنحنى",
+    "options": [
+     "ينزاح إلى اليمين",
+     "يصبح أكثر عرضًا",
+     "ينزاح إلى اليسار",
+     "يصبح أكثر ارتفاعًا"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "توزيع امتداده الأطول إلى اليمين ويقع وسطه يمين القمة يسمى",
+    "html": "توزيع امتداده الأطول إلى اليمين ويقع وسطه يمين القمة يسمى",
+    "options": [
+     "التواء موجبًا",
+     "التواء سالبًا",
+     "توزيعًا معتدلًا",
+     "توزيعًا طبيعيًا"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "إذا كان لمنحنيين طبيعيين خط التناظر نفسه فإن للمتغيرين",
+    "html": "إذا كان لمنحنيين طبيعيين <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">خط</mi></math> التناظر نفسه فإن للمتغيرين",
+    "options": [
+     "الوسط نفسه",
+     "الانحراف المعياري نفسه",
+     "التباين نفسه",
+     "الارتفاع نفسه"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "النسبة التقريبية لقيم متغير طبيعي التي تبعد عن الوسط بأقل من انحراف معياري واحد هي",
+    "html": "النسبة التقريبية لقيم متغير طبيعي التي تبعد عن الوسط بأقل من انحراف معياري واحد هي",
+    "options": [
+     "٦٨٫٢٦٪",
+     "٩٥٫٤٤٪",
+     "٩٩٫٧٤٪",
+     "٥٠٪"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "إذا كان س متغيرًا طبيعيًا وسطه ٥٠ وانحرافه المعياري ٤ فإن ل(٤٦ < س < ٥٤) يساوي تقريبًا",
+    "html": "إذا كان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi></math> متغيرًا طبيعيًا وسطه <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mn>٥٠</mn></math> وانحرافه المعياري <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mn>٤</mn></math> فإن <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ل</mi><mo>(</mo><mn>٤٦</mn><mo>&lt;</mo><mi mathvariant=\"normal\">س</mi><mo>&lt;</mo><mn>٥٤</mn><mo>)</mo></math> يساوي تقريبًا",
+    "options": [
+     "٠٫٦٨٢٦",
+     "٠٫٩٩٧٤",
+     "٠٫٥",
+     "٠٫٩٥٤٤"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 3,
+    "degree": 1,
+    "text": "إذا كان س متغيرًا طبيعيًا وسطه ٦٠ وانحرافه المعياري ٥ فإن ل(س < ٦٥) يساوي تقريبًا",
+    "html": "إذا كان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi></math> متغيرًا طبيعيًا وسطه <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mn>٦٠</mn></math> وانحرافه المعياري <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mn>٥</mn></math> فإن <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ل</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>&lt;</mo><mn>٦٥</mn><mo>)</mo></math> يساوي تقريبًا",
+    "options": [
+     "٠٫٨٤١٣",
+     "٠٫٦٨٢٦",
+     "٠٫١٥٨٧",
+     "٠٫٥"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 3,
+    "degree": 1,
+    "text": "إذا كان س متغيرًا طبيعيًا وسطه ٣٠ وانحرافه المعياري ٣ فإن ل(س > ٣٦) يساوي تقريبًا",
+    "html": "إذا كان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi></math> متغيرًا طبيعيًا وسطه <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mn>٣٠</mn></math> وانحرافه المعياري <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mn>٣</mn></math> فإن <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ل</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>&gt;</mo><mn>٣٦</mn><mo>)</mo></math> يساوي تقريبًا",
+    "options": [
+     "٠٫٠٢٢٨",
+     "٠٫١٥٨٧",
+     "٠٫٠٤٥٦",
+     "٠٫٩٧٧٢"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 3,
+    "degree": 1,
+    "text": "إذا كان س متغيرًا طبيعيًا وسطه ١٢ وانحرافه المعياري ١٫٥ فإن ل(س < ٩) يساوي تقريبًا",
+    "html": "إذا كان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi></math> متغيرًا طبيعيًا وسطه <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mn>١٢</mn></math> وانحرافه المعياري <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mn>١٫٥</mn></math> فإن <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ل</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>&lt;</mo><mn>٩</mn><mo>)</mo></math> يساوي تقريبًا",
+    "options": [
+     "٠٫٠٢٢٨",
+     "٠٫١٥٨٧",
+     "٠٫٤٧٧٢",
+     "٠٫٠٤٥٦"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "g12b-u6-l2",
+  "track": "g12b",
+  "grade": "الثاني عشر أساسي",
+  "unit": "الوحدة السادسة: التوزيع الطبيعي",
+  "lesson": "٦-٢ التوزيع الطبيعي المعياري",
+  "extra_objective": "أستطيع أن أتعرف المتغير الطبيعي المعياري ز وأستخدم جدول التوزيع الطبيعي المعياري لإيجاد الاحتمالات.",
+  "criteria": "all",
+  "taxonomies": [
+   "604",
+   "605"
+  ],
+  "strategies": [
+   "4",
+   "8",
+   "1",
+   "9"
+  ],
+  "teaching_aids": [
+   "0",
+   "3",
+   "5",
+   "6"
+  ],
+  "concepts_html": "<p><b>التوزيع الطبيعي المعياري</b></p><ul><li>ز ∼ ط(٠ ، ١): وسطه ٠ وانحرافه المعياري ١، ومنحناه متماثل حول ز = ٠</li><li>الجدول يعطي د(ز) = ل(ز ≤ ز<sub>٠</sub>) لقيم ز الموجبة</li><li>ل(ز ≥ أ) = ١ − د(أ) ، ل(ز ≤ −أ) = ١ − د(أ)</li></ul><p><b>أخطاء شائعة:</b></p><ul><li>✗ ل(ز ≥ ١٫٢) = د(١٫٢) ← الصحيح: ١ − د(١٫٢) = ٠٫١١٥١ لأن الجدول يعطي المساحة على اليسار</li></ul>",
+  "warmup_html": "<p><b>التعلم القبلي:</b> ما المساحة تحت المنحنى الطبيعي على يمين الوسط؟ <i>(الإجابة: ٠٫٥)</i></p><p><b>التمهيد:</b> «كيف نستخدم جدولًا واحدًا لكل التوزيعات الطبيعية مهما اختلف وسطها وانحرافها؟»</p>",
+  "procedures_html": "<table border='1' cellpadding='6' style='border-collapse:collapse;width:100%'><tr><th>المرحلة والزمن</th><th>دور المعلم</th><th>دور الطالب</th><th>الاستراتيجية</th></tr><tr><td>تمهيد (٥ د)</td><td>يطرح سؤال التعلم القبلي والتمهيد</td><td>يجيب ويتوقع</td><td>العصف الذهني</td></tr><tr><td>استكشاف (٧ د)</td><td>يقرأ الطلاب قيمًا من جدول د(ز) ويرسمون المساحة المقابلة لكل قيمة</td><td>يلاحظ ويستنتج القاعدة</td><td>التعلم بالاكتشاف</td></tr><tr><td>نمذجة: مثال ١ (٦ د)</td><td>أوجد ل(ز ≤ −١٫٢)<br>= ١ − د(١٫٢) <i>(بالتماثل)</i><br>= ١ − ٠٫٨٨٤٩ = ٠٫١١٥١</td><td>يدوّن الخطوة وسببها</td><td>النمذجة</td></tr><tr><td>تطبيق (١١ د)</td><td><b>تمرين ١:</b> أوجد: أ) ل(ز ≤ ١٫٢٥) ب) ل(ز ≥ ٠٫٥) <i>(الإجابة: أ) ٠٫٨٩٤٤ ب) ٠٫٣٠٨٥)</i><br><b>تمرين ٢:</b> أوجد ل(−١ ≤ ز ≤ ١) <i>(الإجابة: ٠٫٦٨٢٦)</i></td><td>يحل ثنائيًا ويصحح مع زميله</td><td>التعلم التعاوني والمتمايز</td></tr><tr><td>غلق (٥ د)</td><td>يلخص القواعد والأخطاء الشائعة</td><td>يجيب تذكرة الخروج</td><td>—</td></tr></table>",
+  "formative_html": "<p><b>نشاط فردي/ثنائي:</b> أوجد ل(ز ≥ ١٫٥) <i>(الإجابة: ٠٫٠٦٦٨)</i></p><p><b>نشاط علاجي للمتعثرين:</b> وسط ز وانحرافه المعياري: ٠ و ١ / ١ و ٠ / ٠ و ٠ / ١ و ١ <i>(تلميح: ط(٠ ، ١))</i></p><p><b>سؤال قدرات عليا للمتميزين:</b> أوجد ل(٠٫٥ ≤ ز ≤ ١٫٥) <i>(الإجابة: ٠٫٢٤١٧)</i></p>",
+  "final_html": "<p><b>تذكرة خروج:</b> ل(ز ≤ ٢) =</p><p>⬭ ٠٫٩٧٧٢<br>⬭ ٠٫٠٢٢٨<br>⬭ ٠٫٤٧٧٢<br>⬭ ٠٫٥</p><p><b>الواجب:</b> واجب إلكتروني على منصة نور، ومراجعة الدرس وبنك أسئلته على منصة «إمبراطورية الرياضيات».</p>",
+  "homework": [
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "وسط المتغير الطبيعي المعياري ز وانحرافه المعياري هما على الترتيب",
+    "html": "وسط المتغير الطبيعي المعياري <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ز</mi></math> وانحرافه المعياري هما على الترتيب",
+    "options": [
+     "٠ و ١",
+     "١ و ٠",
+     "٠ و ٠",
+     "١ و ١"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "ل(ز < ٠) يساوي",
+    "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ل</mi><mo>(</mo><mi mathvariant=\"normal\">ز</mi><mo>&lt;</mo><mn>٠</mn><mo>)</mo></math> يساوي",
+    "options": [
+     "٠٫٥",
+     "٠",
+     "١",
+     "٠٫٣٤١٣"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "باستخدام جدول التوزيع الطبيعي المعياري ، قيمة د(٠٫٢٧) تساوي",
+    "html": "باستخدام جدول التوزيع الطبيعي المعياري <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>،</mo></math> قيمة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">د</mi><mo>(</mo><mn>٠٫٢٧</mn><mo>)</mo></math> تساوي",
+    "options": [
+     "٠٫٦٠٦٤",
+     "٠٫٣٩٣٦",
+     "٠٫٦٤٤٣",
+     "٠٫٣٠٣٢"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "باستخدام جدول التوزيع الطبيعي المعياري ، قيمة د(١٫٢٥) تساوي",
+    "html": "باستخدام جدول التوزيع الطبيعي المعياري <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>،</mo></math> قيمة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">د</mi><mo>(</mo><mn>١٫٢٥</mn><mo>)</mo></math> تساوي",
+    "options": [
+     "٠٫٨٩٤٤",
+     "٠٫١٠٥٦",
+     "٠٫٩١١٥",
+     "٠٫٤٤٧٢"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "باستخدام جدول التوزيع الطبيعي المعياري ، قيمة د(٠٫٥) تساوي",
+    "html": "باستخدام جدول التوزيع الطبيعي المعياري <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>،</mo></math> قيمة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">د</mi><mo>(</mo><mn>٠٫٥</mn><mo>)</mo></math> تساوي",
+    "options": [
+     "٠٫٦٩١٥",
+     "٠٫٣٠٨٥",
+     "٠٫٧٢٥٧",
+     "٠٫٣٤٥٨"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "إذا كان ل(ز < أ) = ٠٫٧٢٥٧ فإن قيمة أ تساوي",
+    "html": "إذا كان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ل</mi><mo>(</mo><mi mathvariant=\"normal\">ز</mi><mo>&lt;</mo><mi mathvariant=\"normal\">أ</mi><mo>)</mo><mo>=</mo><mn>٠٫٧٢٥٧</mn></math> فإن قيمة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">أ</mi></math> تساوي",
+    "options": [
+     "٠٫٦",
+     "−٠٫٦",
+     "٠٫٧",
+     "٠٫٣"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "باستخدام جدول التوزيع الطبيعي المعياري ، قيمة د(٢٫١٣) تساوي",
+    "html": "باستخدام جدول التوزيع الطبيعي المعياري <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>،</mo></math> قيمة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">د</mi><mo>(</mo><mn>٢٫١٣</mn><mo>)</mo></math> تساوي",
+    "options": [
+     "٠٫٩٨٣٤",
+     "٠٫٩٨٧١",
+     "٠٫٤٩١٧",
+     "٠٫٠١٦٦"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "باستخدام جدول التوزيع الطبيعي المعياري ، قيمة د(١٫٦٤) تساوي",
+    "html": "باستخدام جدول التوزيع الطبيعي المعياري <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mo>،</mo></math> قيمة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">د</mi><mo>(</mo><mn>١٫٦٤</mn><mo>)</mo></math> تساوي",
+    "options": [
+     "٠٫٩٤٩٥",
+     "٠٫٤٧٤٨",
+     "٠٫٠٥٠٥",
+     "٠٫٩٥٩١"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "إذا كان ز ∼ ط(٠ ، ١) فإن ل(ز > ١٫٢) يساوي",
+    "html": "إذا كان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ز</mi><mo>∼</mo><mi mathvariant=\"normal\">ط</mi><mo>(</mo><mn>٠</mn><mo>،</mo><mn>١</mn><mo>)</mo></math> فإن <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ل</mi><mo>(</mo><mi mathvariant=\"normal\">ز</mi><mo>&gt;</mo><mn>١٫٢</mn><mo>)</mo></math> يساوي",
+    "options": [
+     "٠٫١١٥١",
+     "٠٫٨٨٤٩",
+     "٠٫٣٨٤٩",
+     "٠٫٠٥٧٥"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "إذا كان ز ∼ ط(٠ ، ١) فإن ل(ز > ٠٫٨٥) يساوي",
+    "html": "إذا كان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ز</mi><mo>∼</mo><mi mathvariant=\"normal\">ط</mi><mo>(</mo><mn>٠</mn><mo>،</mo><mn>١</mn><mo>)</mo></math> فإن <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ل</mi><mo>(</mo><mi mathvariant=\"normal\">ز</mi><mo>&gt;</mo><mn>٠٫٨٥</mn><mo>)</mo></math> يساوي",
+    "options": [
+     "٠٫١٩٧٧",
+     "٠٫٠٩٨٨",
+     "٠٫٨٠٢٣",
+     "٠٫٣٠٢٣"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 3,
+    "degree": 1,
+    "text": "إذا كان ل(ز < أ) = ٠٫٠٦٦٨ فإن قيمة أ تساوي",
+    "html": "إذا كان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ل</mi><mo>(</mo><mi mathvariant=\"normal\">ز</mi><mo>&lt;</mo><mi mathvariant=\"normal\">أ</mi><mo>)</mo><mo>=</mo><mn>٠٫٠٦٦٨</mn></math> فإن قيمة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">أ</mi></math> تساوي",
+    "options": [
+     "−١٫٥",
+     "١٫٥",
+     "−١٫٤",
+     "−٠٫٧٥"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 3,
+    "degree": 1,
+    "text": "إذا كان ز ∼ ط(٠ ، ١) فإن ل(ز < −٠٫٦٢) يساوي",
+    "html": "إذا كان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ز</mi><mo>∼</mo><mi mathvariant=\"normal\">ط</mi><mo>(</mo><mn>٠</mn><mo>،</mo><mn>١</mn><mo>)</mo></math> فإن <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ل</mi><mo>(</mo><mi mathvariant=\"normal\">ز</mi><mo>&lt;</mo><mo>−</mo><mn>٠٫٦٢</mn><mo>)</mo></math> يساوي",
+    "options": [
+     "٠٫٢٦٧٦",
+     "٠٫٧٣٢٤",
+     "٠٫٢٣٢٤",
+     "٠٫١٣٣٨"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 3,
+    "degree": 1,
+    "text": "إذا كان ز ∼ ط(٠ ، ١) فإن ل(ز < −٢٫٥) يساوي",
+    "html": "إذا كان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ز</mi><mo>∼</mo><mi mathvariant=\"normal\">ط</mi><mo>(</mo><mn>٠</mn><mo>،</mo><mn>١</mn><mo>)</mo></math> فإن <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ل</mi><mo>(</mo><mi mathvariant=\"normal\">ز</mi><mo>&lt;</mo><mo>−</mo><mn>٢٫٥</mn><mo>)</mo></math> يساوي",
+    "options": [
+     "٠٫٠٠٦٢",
+     "٠٫٩٩٣٨",
+     "٠٫٤٩٣٨",
+     "٠٫٠٠٣١"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 3,
+    "degree": 1,
+    "text": "إذا كان ز ∼ ط(٠ ، ١) فإن ل(٠٫٥ < ز < ١٫٥) يساوي",
+    "html": "إذا كان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ز</mi><mo>∼</mo><mi mathvariant=\"normal\">ط</mi><mo>(</mo><mn>٠</mn><mo>،</mo><mn>١</mn><mo>)</mo></math> فإن <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ل</mi><mo>(</mo><mn>٠٫٥</mn><mo>&lt;</mo><mi mathvariant=\"normal\">ز</mi><mo>&lt;</mo><mn>١٫٥</mn><mo>)</mo></math> يساوي",
+    "options": [
+     "٠٫٢٤١٧",
+     "٠٫٩٣٣٢",
+     "٠٫٦٢٤٧",
+     "٠٫٧٥٨٣"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 3,
+    "degree": 1,
+    "text": "إذا كان ز ∼ ط(٠ ، ١) فإن ل(−١٫٢ < ز < ٠٫٨) يساوي",
+    "html": "إذا كان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ز</mi><mo>∼</mo><mi mathvariant=\"normal\">ط</mi><mo>(</mo><mn>٠</mn><mo>،</mo><mn>١</mn><mo>)</mo></math> فإن <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ل</mi><mo>(</mo><mo>−</mo><mn>١٫٢</mn><mo>&lt;</mo><mi mathvariant=\"normal\">ز</mi><mo>&lt;</mo><mn>٠٫٨</mn><mo>)</mo></math> يساوي",
+    "options": [
+     "٠٫٦٧٣",
+     "٠٫٣٢٧",
+     "٠٫٣٣٦٥",
+     "٠٫٧٨٨١"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "g12b-u6-l3",
+  "track": "g12b",
+  "grade": "الثاني عشر أساسي",
+  "unit": "الوحدة السادسة: التوزيع الطبيعي",
+  "lesson": "٦-٣ تحويل التوزيع الطبيعي إلى الصيغة المعيارية لإيجاد الاحتمالات",
+  "extra_objective": "أستطيع أن أحسب احتمالات متغير طبيعي س ∼ ط(و ، ع²) بتحويله إلى ز.",
+  "criteria": "all",
+  "taxonomies": [
+   "604",
+   "605"
+  ],
+  "strategies": [
+   "4",
+   "8",
+   "1",
+   "9"
+  ],
+  "teaching_aids": [
+   "0",
+   "3",
+   "5",
+   "6"
+  ],
+  "concepts_html": "<p><b>خطوات إيجاد الاحتمال</b></p><ul><li>نحوّل كل قيمة لـ س إلى ز = <sup>س − و</sup>⁄<sub>ع</sub></li><li>نستخدم الجدول والتماثل: ل(أ ≤ س ≤ ب) = د(ز<sub>٢</sub>) − د(ز<sub>١</sub>)</li><li>نرسم المنحنى ونظلل المنطقة المطلوبة قبل الحساب</li></ul><p><b>أخطاء شائعة:</b></p><ul><li>✗ ل(س ≥ ٥٨) = د(٠٫٨) ← الصحيح: ١ − د(٠٫٨) = ٠٫٢١١٩</li></ul>",
+  "warmup_html": "<p><b>التعلم القبلي:</b> إذا كان س ∼ ط(٥٠ ، ١٠٠) فحوّل س = ٦٠ إلى ز <i>(الإجابة: ز = ١)</i></p><p><b>التمهيد:</b> «درجات اختبار ∼ ط(٧٠ ، ١٠٠). ما نسبة الطلاب الذين درجاتهم أقل من ٨٢؟»</p>",
+  "procedures_html": "<table border='1' cellpadding='6' style='border-collapse:collapse;width:100%'><tr><th>المرحلة والزمن</th><th>دور المعلم</th><th>دور الطالب</th><th>الاستراتيجية</th></tr><tr><td>تمهيد (٥ د)</td><td>يطرح سؤال التعلم القبلي والتمهيد</td><td>يجيب ويتوقع</td><td>العصف الذهني</td></tr><tr><td>استكشاف (٧ د)</td><td>يرسم الطلاب منحنى س ومنحنى ز متقابلين ويطابقون المناطق المظللة</td><td>يلاحظ ويستنتج القاعدة</td><td>التعلم بالاكتشاف</td></tr><tr><td>نمذجة: مثال ١ (٦ د)</td><td>س ∼ ط(٥٠ ، ١٦). أوجد ل(٤٢ ≤ س ≤ ٥٤)<br>ز<sub>١</sub> = −٢ ، ز<sub>٢</sub> = ١<br>د(١) − (١ − د(٢)) = ٠٫٨٤١٣ − ٠٫٠٢٢٨ = ٠٫٨١٨٥</td><td>يدوّن الخطوة وسببها</td><td>النمذجة</td></tr><tr><td>تطبيق (١١ د)</td><td><b>تمرين ١:</b> س ∼ ط(٧٠ ، ١٠٠). أوجد ل(س ≤ ٨٢) <i>(الإجابة: ٠٫٨٨٤٩)</i><br><b>تمرين ٢:</b> س ∼ ط(١٠٠ ، ٤٠٠). أوجد ل(س ≥ ١٢٥) <i>(الإجابة: ٠٫١٠٥٦)</i></td><td>يحل ثنائيًا ويصحح مع زميله</td><td>التعلم التعاوني والمتمايز</td></tr><tr><td>غلق (٥ د)</td><td>يلخص القواعد والأخطاء الشائعة</td><td>يجيب تذكرة الخروج</td><td>—</td></tr></table>",
+  "formative_html": "<p><b>نشاط فردي/ثنائي:</b> زمن يومي ∼ ط(٢ ، ٠٫٢٥) بالساعات. ما نسبة من يقضون بين ١٫٥ و ٣٫٥ ساعة؟ <i>(الإجابة: ٨٤٪ تقريبًا)</i></p><p><b>نشاط علاجي للمتعثرين:</b> س ∼ ط(٥٠ ، ١٠٠). ل(س ≤ ٦٠) = ٠٫٨٤١٣ / ٠٫١٥٨٧ / ٠٫٣٤١٣ / ٠٫٥ <i>(تلميح: ز = ١)</i></p><p><b>سؤال قدرات عليا للمتميزين:</b> ص ∼ ط(٢ع ، ١٦ع<sup>٢</sup>). أوجد ل(٢ع ≤ ص ≤ ٣ع) <i>(الإجابة: ٠٫٠٩٨٧)</i></p>",
+  "final_html": "<p><b>تذكرة خروج:</b> س ∼ ط(٤٠ ، ١٦). ل(س ≤ ٤٦) =</p><p>⬭ ٠٫٩٣٣٢<br>⬭ ٠٫٠٦٦٨<br>⬭ ٠٫٤٣٣٢<br>⬭ ٠٫٧٧٣٤</p><p><b>الواجب:</b> واجب إلكتروني على منصة نور، ومراجعة الدرس وبنك أسئلته على منصة «إمبراطورية الرياضيات».</p>",
+  "homework": [
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "إذا كان س ∼ ط(٦٠ ، ١٠٠) و ل(س < أ) = ٠٫٥ فإن أ يساوي",
+    "html": "إذا كان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi><mo>∼</mo><mi mathvariant=\"normal\">ط</mi><mo>(</mo><mn>٦٠</mn><mo>،</mo><mn>١٠٠</mn><mo>)</mo></math> و <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ل</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>&lt;</mo><mi mathvariant=\"normal\">أ</mi><mo>)</mo><mo>=</mo><mn>٠٫٥</mn></math> فإن <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">أ</mi></math> يساوي",
+    "options": [
+     "٦٠",
+     "١٠٠",
+     "٥٠",
+     "١٠"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "إذا كان س ∼ ط(٥٠ ، ٦٤) فإن القيمة المعيارية المقابلة لـ س = ٦٢ هي",
+    "html": "إذا كان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi><mo>∼</mo><mi mathvariant=\"normal\">ط</mi><mo>(</mo><mn>٥٠</mn><mo>،</mo><mn>٦٤</mn><mo>)</mo></math> فإن القيمة المعيارية المقابلة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">لـ</mi><mi mathvariant=\"normal\">س</mi><mo>=</mo><mn>٦٢</mn></math> هي",
+    "options": [
+     "١٫٥",
+     "٠٫١٩",
+     "٢",
+     "−١٫٥"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "إذا كان س ∼ ط(٥٠ ، ٣٦) فإن القيمة المعيارية المقابلة لـ س = ٤١ هي",
+    "html": "إذا كان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi><mo>∼</mo><mi mathvariant=\"normal\">ط</mi><mo>(</mo><mn>٥٠</mn><mo>،</mo><mn>٣٦</mn><mo>)</mo></math> فإن القيمة المعيارية المقابلة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">لـ</mi><mi mathvariant=\"normal\">س</mi><mo>=</mo><mn>٤١</mn></math> هي",
+    "options": [
+     "−١٫٥",
+     "−٠٫٢٥",
+     "−١",
+     "١٫٥"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "لتحويل المتغير س ∼ ط(و ، ع²) إلى المتغير المعياري نستخدم",
+    "html": "لتحويل المتغير <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi><mo>∼</mo><mi mathvariant=\"normal\">ط</mi><mo>(</mo><mi mathvariant=\"normal\">و</mi><mo>،</mo><msup><mi mathvariant=\"normal\">ع</mi><mrow><mn>٢</mn></mrow></msup><mo>)</mo></math> إلى المتغير المعياري نستخدم",
+    "options": [
+     "ز = (س − و)/ع",
+     "ز = (س − و)/ع²",
+     "ز = (و − ع)/س",
+     "ز = س − و"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "إذا كان س ∼ ط(٤٠ ، ٩) فإن الانحراف المعياري للمتغير س يساوي",
+    "html": "إذا كان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi><mo>∼</mo><mi mathvariant=\"normal\">ط</mi><mo>(</mo><mn>٤٠</mn><mo>،</mo><mn>٩</mn><mo>)</mo></math> فإن الانحراف المعياري للمتغير <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi></math> يساوي",
+    "options": [
+     "٣",
+     "٨١",
+     "٤٠",
+     "٩"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "إذا كان س ∼ ط(٧٠ ، ٦٫٢٥) فإن القيمة المعيارية المقابلة لـ س = ٧٣٫٥ هي",
+    "html": "إذا كان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi><mo>∼</mo><mi mathvariant=\"normal\">ط</mi><mo>(</mo><mn>٧٠</mn><mo>،</mo><mn>٦٫٢٥</mn><mo>)</mo></math> فإن القيمة المعيارية المقابلة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">لـ</mi><mi mathvariant=\"normal\">س</mi><mo>=</mo><mn>٧٣٫٥</mn></math> هي",
+    "options": [
+     "١٫٤",
+     "٠٫٥٦",
+     "١٫٩",
+     "−١٫٤"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "إذا كان س ∼ ط(٢٠٠ ، ٢٥٦) فإن القيمة المعيارية المقابلة لـ س = ١٨٠ هي",
+    "html": "إذا كان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi><mo>∼</mo><mi mathvariant=\"normal\">ط</mi><mo>(</mo><mn>٢٠٠</mn><mo>،</mo><mn>٢٥٦</mn><mo>)</mo></math> فإن القيمة المعيارية المقابلة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">لـ</mi><mi mathvariant=\"normal\">س</mi><mo>=</mo><mn>١٨٠</mn></math> هي",
+    "options": [
+     "−١٫٢٥",
+     "−٠٫٧٥",
+     "١٫٢٥",
+     "−٠٫٠٨"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "إذا كان س ∼ ط(٥٠ ، ١٦) فإن ل(س < ٥٦) يساوي",
+    "html": "إذا كان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi><mo>∼</mo><mi mathvariant=\"normal\">ط</mi><mo>(</mo><mn>٥٠</mn><mo>،</mo><mn>١٦</mn><mo>)</mo></math> فإن <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ل</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>&lt;</mo><mn>٥٦</mn><mo>)</mo></math> يساوي",
+    "options": [
+     "٠٫٩٣٣٢",
+     "٠٫٣١١١",
+     "٠٫٤٦٦٦",
+     "٠٫٠٦٦٨"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "إذا كان س ∼ ط(٥٠ ، ١٦) فإن ل(س > ٥٦) يساوي",
+    "html": "إذا كان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi><mo>∼</mo><mi mathvariant=\"normal\">ط</mi><mo>(</mo><mn>٥٠</mn><mo>،</mo><mn>١٦</mn><mo>)</mo></math> فإن <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ل</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>&gt;</mo><mn>٥٦</mn><mo>)</mo></math> يساوي",
+    "options": [
+     "٠٫٠٦٦٨",
+     "٠٫٩٣٣٢",
+     "٠٫٠٣٣٤",
+     "٠٫١٦٦٨"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "إذا كان س ∼ ط(٥٠ ، ١٦) فإن ل(س < ٤٣) يساوي",
+    "html": "إذا كان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi><mo>∼</mo><mi mathvariant=\"normal\">ط</mi><mo>(</mo><mn>٥٠</mn><mo>،</mo><mn>١٦</mn><mo>)</mo></math> فإن <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ل</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>&lt;</mo><mn>٤٣</mn><mo>)</mo></math> يساوي",
+    "options": [
+     "٠٫٠٤٠١",
+     "٠٫٠٢",
+     "٠٫١٤٠١",
+     "٠٫٩٥٩٩"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 3,
+    "degree": 1,
+    "text": "إذا كان س ∼ ط(٢٠ ، ٩) فإن ل(س < ١٦٫١) يساوي",
+    "html": "إذا كان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi><mo>∼</mo><mi mathvariant=\"normal\">ط</mi><mo>(</mo><mn>٢٠</mn><mo>،</mo><mn>٩</mn><mo>)</mo></math> فإن <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ل</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>&lt;</mo><mn>١٦٫١</mn><mo>)</mo></math> يساوي",
+    "options": [
+     "٠٫٠٩٦٨",
+     "٠٫٩٠٣٢",
+     "٠٫٠٤٨٤",
+     "٠٫١٩٦٨"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 3,
+    "degree": 1,
+    "text": "إذا كان س ∼ ط(١٠٠ ، ١٠٠) فإن ل(س > ٩٢) يساوي",
+    "html": "إذا كان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi><mo>∼</mo><mi mathvariant=\"normal\">ط</mi><mo>(</mo><mn>١٠٠</mn><mo>،</mo><mn>١٠٠</mn><mo>)</mo></math> فإن <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ل</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>&gt;</mo><mn>٩٢</mn><mo>)</mo></math> يساوي",
+    "options": [
+     "٠٫٧٨٨١",
+     "٠٫٢٦٢٧",
+     "٠٫٣٩٤١",
+     "٠٫٢١١٩"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 3,
+    "degree": 1,
+    "text": "إذا كان س ∼ ط(٨ ، ٠٫١٦) فإن ل(س > ٧٫٢) يساوي",
+    "html": "إذا كان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi><mo>∼</mo><mi mathvariant=\"normal\">ط</mi><mo>(</mo><mn>٨</mn><mo>،</mo><mn>٠٫١٦</mn><mo>)</mo></math> فإن <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ل</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>&gt;</mo><mn>٧٫٢</mn><mo>)</mo></math> يساوي",
+    "options": [
+     "٠٫٩٧٧٢",
+     "٠٫٠٢٢٨",
+     "٠٫٣٢٥٧",
+     "٠٫٤٨٨٦"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 3,
+    "degree": 1,
+    "text": "إذا كان س ∼ ط(٧٠ ، ١٠٠) فإن ل(٦٠ < س < ٧٥) يساوي",
+    "html": "إذا كان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi><mo>∼</mo><mi mathvariant=\"normal\">ط</mi><mo>(</mo><mn>٧٠</mn><mo>،</mo><mn>١٠٠</mn><mo>)</mo></math> فإن <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ل</mi><mo>(</mo><mn>٦٠</mn><mo>&lt;</mo><mi mathvariant=\"normal\">س</mi><mo>&lt;</mo><mn>٧٥</mn><mo>)</mo></math> يساوي",
+    "options": [
+     "٠٫٥٣٢٨",
+     "٠٫٦٩١٥",
+     "٠٫٨٤١٣",
+     "٠٫٤٦٧٢"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 3,
+    "degree": 1,
+    "text": "إذا كان س ∼ ط(١٣ ، ٤) فإن ل(١١ < س < ١٤٫٥) يساوي",
+    "html": "إذا كان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi><mo>∼</mo><mi mathvariant=\"normal\">ط</mi><mo>(</mo><mn>١٣</mn><mo>،</mo><mn>٤</mn><mo>)</mo></math> فإن <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ل</mi><mo>(</mo><mn>١١</mn><mo>&lt;</mo><mi mathvariant=\"normal\">س</mi><mo>&lt;</mo><mn>١٤٫٥</mn><mo>)</mo></math> يساوي",
+    "options": [
+     "٠٫٦١٤٧",
+     "٠٫٧٧٣٤",
+     "٠٫٨٤١٣",
+     "٠٫٣٨٥٣"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
+  "id": "g12b-u6-l4",
+  "track": "g12b",
+  "grade": "الثاني عشر أساسي",
+  "unit": "الوحدة السادسة: التوزيع الطبيعي",
+  "lesson": "٦-٤ تحويل التوزيع الطبيعي إلى الصيغة المعيارية لإيجاد و، ع، س",
+  "extra_objective": "أستطيع أن أجد قيمة مجهولة (س أو و أو ع) بمعلومية احتمال باستخدام الجدول بالعكس.",
+  "criteria": "all",
+  "taxonomies": [
+   "604",
+   "605"
+  ],
+  "strategies": [
+   "4",
+   "8",
+   "1",
+   "9"
+  ],
+  "teaching_aids": [
+   "0",
+   "3",
+   "5",
+   "6"
+  ],
+  "concepts_html": "<p><b>استخدام الجدول بالعكس</b></p><ul><li>من الاحتمال نقرأ قيمة ز من الجدول، ونحدد إشارتها من موقع المنطقة (يمين الوسط أو يساره)</li><li>نعوّض في ز = <sup>س − و</sup>⁄<sub>ع</sub> أو س = و + ز ع ونحل لإيجاد المجهول</li><li>مجهولان (و و ع): نكوّن معادلتين ونحلهما معًا</li></ul><p><b>أخطاء شائعة:</b></p><ul><li>✗ إهمال إشارة ز ← إذا كان الاحتمال على يسار الوسط وأقل من ٠٫٥ فإن ز سالبة</li></ul>",
+  "warmup_html": "<p><b>التعلم القبلي:</b> من الجدول: ما قيمة ز التي تحقق د(ز) = ٠٫٩٧٧٢؟ <i>(الإجابة: ز = ٢)</i></p><p><b>التمهيد:</b> «ما الدرجة التي يتفوق عليها ٩٠٪ من الطلاب إذا كانت الدرجات ∼ ط(٧٠ ، ١٠٠)؟»</p>",
+  "procedures_html": "<table border='1' cellpadding='6' style='border-collapse:collapse;width:100%'><tr><th>المرحلة والزمن</th><th>دور المعلم</th><th>دور الطالب</th><th>الاستراتيجية</th></tr><tr><td>تمهيد (٥ د)</td><td>يطرح سؤال التعلم القبلي والتمهيد</td><td>يجيب ويتوقع</td><td>العصف الذهني</td></tr><tr><td>استكشاف (٧ د)</td><td>يتبادل الطلاب الأدوار: أحدهم يعطي احتمالًا والآخر يجد ز من الجدول</td><td>يلاحظ ويستنتج القاعدة</td><td>التعلم بالاكتشاف</td></tr><tr><td>نمذجة: مثال ١ (٦ د)</td><td>س ∼ ط(و ، ٩) و ل(س ≤ ٤٠) = ٠٫٠٢٢٨. أوجد و<br>ز = −٢ <i>(المنطقة على اليسار وأقل من ٠٫٥)</i><br><sup>٤٠ − و</sup>⁄<sub>٣</sub> = −٢ ⟸ و = ٤٦</td><td>يدوّن الخطوة وسببها</td><td>النمذجة</td></tr><tr><td>تطبيق (١١ د)</td><td><b>تمرين ١:</b> س ∼ ط(٨٠ ، ٦٤) و ل(س ≤ ك) = ٠٫٠٢٢٨. أوجد ك <i>(الإجابة: ك = ٦٤)</i><br><b>تمرين ٢:</b> س ∼ ط(٣٠ ، ع<sup>٢</sup>) و ل(س ≤ ٢٤) = ٠٫١٥٨٧. أوجد ع <i>(الإجابة: ع = ٦)</i></td><td>يحل ثنائيًا ويصحح مع زميله</td><td>التعلم التعاوني والمتمايز</td></tr><tr><td>غلق (٥ د)</td><td>يلخص القواعد والأخطاء الشائعة</td><td>يجيب تذكرة الخروج</td><td>—</td></tr></table>",
+  "formative_html": "<p><b>نشاط فردي/ثنائي:</b> إذا كان ل(ز ≥ ك) = ٠٫٠٤٠١ فأوجد ك <i>(الإجابة: ك = ١٫٧٥)</i></p><p><b>نشاط علاجي للمتعثرين:</b> إذا كان ل(س ≤ ك) = ٠٫٥ فإن ك = و / ٠ / ع / ٠٫٥ <i>(تلميح: التماثل)</i></p><p><b>سؤال قدرات عليا للمتميزين:</b> س ∼ ط(و ، ع<sup>٢</sup>) و ل(س ≤ ٣٥) = ٠٫١٥٨٧ و ل(س ≥ ٦٥) = ٠٫٠٢٢٨. أوجد و و ع <i>(الإجابة: و = ٤٥ ، ع = ١٠)</i></p>",
+  "final_html": "<p><b>تذكرة خروج:</b> إذا كان ل(ز ≤ ك) = ٠٫١١٥١ فإن ك =</p><p>⬭ −١٫٢<br>⬭ ١٫٢<br>⬭ −٠٫٦<br>⬭ ٠٫١١٥١</p><p><b>الواجب:</b> واجب إلكتروني على منصة نور، ومراجعة الدرس وبنك أسئلته على منصة «إمبراطورية الرياضيات».</p>",
+  "homework": [
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "إذا كانت ل(ز < أ) = ٠٫٩٧٧٢ فإن أ يساوي",
+    "html": "إذا كانت <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ل</mi><mo>(</mo><mi mathvariant=\"normal\">ز</mi><mo>&lt;</mo><mi mathvariant=\"normal\">أ</mi><mo>)</mo><mo>=</mo><mn>٠٫٩٧٧٢</mn></math> فإن <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">أ</mi></math> يساوي",
+    "options": [
+     "٢",
+     "−٢",
+     "١",
+     "٠٫٥"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 1,
+    "degree": 1,
+    "text": "القيمة س المقابلة لقيمة معيارية ز تحسب من العلاقة",
+    "html": "القيمة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi></math> المقابلة لقيمة معيارية <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ز</mi></math> تحسب من العلاقة",
+    "options": [
+     "س = و + زع",
+     "س = ز + وع",
+     "س = و/ع",
+     "س = ع − زو"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "tf",
+    "level": 1,
+    "degree": 1,
+    "text": "إذا كان س ∼ ط(٣٠ ، ١٦) و ل(س < أ) = ٠٫٥ فإن أ = ٣٠",
+    "html": "إذا كان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi><mo>∼</mo><mi mathvariant=\"normal\">ط</mi><mo>(</mo><mn>٣٠</mn><mo>،</mo><mn>١٦</mn><mo>)</mo></math> و <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ل</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>&lt;</mo><mi mathvariant=\"normal\">أ</mi><mo>)</mo><mo>=</mo><mn>٠٫٥</mn></math> فإن <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">أ</mi><mo>=</mo><mn>٣٠</mn></math>",
+    "answer": true
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "إذا كان س ∼ ط(٥٠ ، ١٦) و ل(س < أ) = ٠٫٩٣٣٢ فإن قيمة أ تساوي",
+    "html": "إذا كان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi><mo>∼</mo><mi mathvariant=\"normal\">ط</mi><mo>(</mo><mn>٥٠</mn><mo>،</mo><mn>١٦</mn><mo>)</mo></math> و <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ل</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>&lt;</mo><mi mathvariant=\"normal\">أ</mi><mo>)</mo><mo>=</mo><mn>٠٫٩٣٣٢</mn></math> فإن قيمة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">أ</mi></math> تساوي",
+    "options": [
+     "٥٦",
+     "٥١٫٥",
+     "٤٤",
+     "٧٤"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "إذا كان س ∼ ط(١٠٠ ، ١٠٠) و ل(س < أ) = ٠٫٨٤١٣ فإن قيمة أ تساوي",
+    "html": "إذا كان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi><mo>∼</mo><mi mathvariant=\"normal\">ط</mi><mo>(</mo><mn>١٠٠</mn><mo>،</mo><mn>١٠٠</mn><mo>)</mo></math> و <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ل</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>&lt;</mo><mi mathvariant=\"normal\">أ</mi><mo>)</mo><mo>=</mo><mn>٠٫٨٤١٣</mn></math> فإن قيمة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">أ</mi></math> تساوي",
+    "options": [
+     "١١٠",
+     "٩٠",
+     "٢٠٠",
+     "١٠١"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "إذا كان س ∼ ط(٤٠ ، ٣٦) و ل(س > أ) = ٠٫٣٠٨٥ فإن قيمة أ تساوي",
+    "html": "إذا كان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi><mo>∼</mo><mi mathvariant=\"normal\">ط</mi><mo>(</mo><mn>٤٠</mn><mo>،</mo><mn>٣٦</mn><mo>)</mo></math> و <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ل</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>&gt;</mo><mi mathvariant=\"normal\">أ</mi><mo>)</mo><mo>=</mo><mn>٠٫٣٠٨٥</mn></math> فإن قيمة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">أ</mi></math> تساوي",
+    "options": [
+     "٤٣",
+     "٣٧",
+     "٥٨",
+     "٤٠٫٥"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "إذا كان س ∼ ط(٢٠٠ ، ٤٠٠) و ل(س < أ) = ٠٫٨٩٤٤ فإن قيمة أ تساوي",
+    "html": "إذا كان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi><mo>∼</mo><mi mathvariant=\"normal\">ط</mi><mo>(</mo><mn>٢٠٠</mn><mo>،</mo><mn>٤٠٠</mn><mo>)</mo></math> و <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ل</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>&lt;</mo><mi mathvariant=\"normal\">أ</mi><mo>)</mo><mo>=</mo><mn>٠٫٨٩٤٤</mn></math> فإن قيمة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">أ</mi></math> تساوي",
+    "options": [
+     "٢٢٥",
+     "١٧٥",
+     "٧٠٠",
+     "٢٠١٫٢٥"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "إذا كان س متغيرًا طبيعيًا انحرافه المعياري ٥ و ل(س < ٦٠) = ٠٫٨٤١٣ فإن الوسط و يساوي",
+    "html": "إذا كان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi></math> متغيرًا طبيعيًا انحرافه المعياري <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mn>٥</mn></math> و <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ل</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>&lt;</mo><mn>٦٠</mn><mo>)</mo><mo>=</mo><mn>٠٫٨٤١٣</mn></math> فإن الوسط و يساوي",
+    "options": [
+     "٥٥",
+     "٦٠",
+     "٦٥",
+     "٥٩"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 2,
+    "degree": 1,
+    "text": "إذا كان س متغيرًا طبيعيًا انحرافه المعياري ٤ و ل(س < ٣٠) = ٠٫٩٣٣٢ فإن الوسط و يساوي",
+    "html": "إذا كان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi></math> متغيرًا طبيعيًا انحرافه المعياري <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mn>٤</mn></math> و <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ل</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>&lt;</mo><mn>٣٠</mn><mo>)</mo><mo>=</mo><mn>٠٫٩٣٣٢</mn></math> فإن الوسط و يساوي",
+    "options": [
+     "٢٤",
+     "٣٦",
+     "٢٨٫٥",
+     "٣٠"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 3,
+    "degree": 1,
+    "text": "إذا كان س ∼ ط(٦٠ ، ٢٥) و ل(س > أ) = ٠٫٠٢٢٨ فإن قيمة أ تساوي",
+    "html": "إذا كان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi><mo>∼</mo><mi mathvariant=\"normal\">ط</mi><mo>(</mo><mn>٦٠</mn><mo>،</mo><mn>٢٥</mn><mo>)</mo></math> و <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ل</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>&gt;</mo><mi mathvariant=\"normal\">أ</mi><mo>)</mo><mo>=</mo><mn>٠٫٠٢٢٨</mn></math> فإن قيمة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">أ</mi></math> تساوي",
+    "options": [
+     "٧٠",
+     "٥٠",
+     "١١٠",
+     "٦٢"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 3,
+    "degree": 1,
+    "text": "إذا كان س ∼ ط(٧٠ ، ٢٥) و ل(س < أ) = ٠٫٢١١٩ فإن قيمة أ تساوي",
+    "html": "إذا كان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi><mo>∼</mo><mi mathvariant=\"normal\">ط</mi><mo>(</mo><mn>٧٠</mn><mo>،</mo><mn>٢٥</mn><mo>)</mo></math> و <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ل</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>&lt;</mo><mi mathvariant=\"normal\">أ</mi><mo>)</mo><mo>=</mo><mn>٠٫٢١١٩</mn></math> فإن قيمة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">أ</mi></math> تساوي",
+    "options": [
+     "٦٦",
+     "٧٤",
+     "٥٠",
+     "٦٩٫٢"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 3,
+    "degree": 1,
+    "text": "إذا كان س ∼ ط(٣٠ ، ٦٫٢٥) و ل(س < أ) = ٠٫٠٥٤٨ فإن قيمة أ تساوي",
+    "html": "إذا كان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi><mo>∼</mo><mi mathvariant=\"normal\">ط</mi><mo>(</mo><mn>٣٠</mn><mo>،</mo><mn>٦٫٢٥</mn><mo>)</mo></math> و <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ل</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>&lt;</mo><mi mathvariant=\"normal\">أ</mi><mo>)</mo><mo>=</mo><mn>٠٫٠٥٤٨</mn></math> فإن قيمة <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">أ</mi></math> تساوي",
+    "options": [
+     "٢٦",
+     "٣٤",
+     "٢٠",
+     "٢٨٫٤"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 3,
+    "degree": 1,
+    "text": "إذا كان س متغيرًا طبيعيًا انحرافه المعياري ١٠ و ل(س > ٨٥) = ٠٫٠٢٢٨ فإن الوسط و يساوي",
+    "html": "إذا كان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi></math> متغيرًا طبيعيًا انحرافه المعياري <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mn>١٠</mn></math> و <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ل</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>&gt;</mo><mn>٨٥</mn><mo>)</mo><mo>=</mo><mn>٠٫٠٢٢٨</mn></math> فإن الوسط و يساوي",
+    "options": [
+     "٦٥",
+     "١٠٥",
+     "٨٣",
+     "٨٥"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 3,
+    "degree": 1,
+    "text": "إذا كان س متغيرًا طبيعيًا انحرافه المعياري ٣ و ل(س < ٢٠) = ٠٫٣٠٨٥ فإن الوسط و يساوي",
+    "html": "إذا كان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi></math> متغيرًا طبيعيًا انحرافه المعياري <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mn>٣</mn></math> و <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ل</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>&lt;</mo><mn>٢٠</mn><mo>)</mo><mo>=</mo><mn>٠٫٣٠٨٥</mn></math> فإن الوسط و يساوي",
+    "options": [
+     "٢١٫٥",
+     "١٨٫٥",
+     "٢٠٫٥",
+     "٢٠"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "mcq",
+    "level": 3,
+    "degree": 1,
+    "text": "إذا كان س متغيرًا طبيعيًا انحرافه المعياري ٨ و ل(س < ١١٠) = ٠٫٨٩٤٤ فإن الوسط و يساوي",
+    "html": "إذا كان <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">س</mi></math> متغيرًا طبيعيًا انحرافه المعياري <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mn>٨</mn></math> و <math xmlns=\"http://www.w3.org/1998/Math/MathML\" dir=\"rtl\"><mi mathvariant=\"normal\">ل</mi><mo>(</mo><mi mathvariant=\"normal\">س</mi><mo>&lt;</mo><mn>١١٠</mn><mo>)</mo><mo>=</mo><mn>٠٫٨٩٤٤</mn></math> فإن الوسط و يساوي",
+    "options": [
+     "١٠٠",
+     "١١٠",
+     "١٢٠",
+     "١٠٨٫٧٥"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ {
   "id": "g11a-s1-1-1a",
   "track": "g11a",
   "grade": "الصف الحادي عشر متقدم",
