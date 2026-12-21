@@ -32,6 +32,7 @@ function plain(tree){
       case 'a': return '|'+A+'|';
       case 'n': return 'نها('+A+' ← '+B+')';
       case 'k': return '√['+A+']('+B+')';
+      case 'w': return '→'+A;
       case 'm': case 'q': { const g=grid(n.raw).map(r=>r.map(c=>plain(parse(c))).join(' ، ')).join(' ؛ '); return n.k==='m'?'['+g+']':'|'+g+'|'; }
       default: return A;
     }}).join('');
@@ -50,6 +51,7 @@ function html(tree){
       case 'e': return '<sup>ء²'+A+'</sup>⁄<sub>ء'+B+'²</sub>';
       case 'v': return '<u style="text-decoration-style:wavy">'+A+'</u>';
       case 'a': return '|'+A+'|';
+      case 'w': return '<span style="display:inline-block;text-align:center;line-height:1;vertical-align:bottom"><span style="display:block;font-size:.8em">→</span>'+A+'</span>';
       case 'm': case 'q': return '<table dir="rtl" style="display:inline-table;vertical-align:middle;border-collapse:separate;margin:0 4px;border-left:2px solid;border-right:2px solid;'+(n.k==='m'?'border-radius:8px':'')+'">'+grid(n.raw).map(r=>'<tr>'+r.map(c=>'<td style="padding:1px 7px;text-align:center">'+html(parse(c))+'</td>').join('')+'</tr>').join('')+'</table>';
       default: return A;
     }}).join('');
@@ -80,6 +82,7 @@ function mmlTokens(tree){ // داخل جزيرة رياضية
       case 'e': out.push('<mfrac><mrow><msup><mi mathvariant="normal">ء</mi><mn>٢</mn></msup>'+A+'</mrow><mrow><mi mathvariant="normal">ء</mi><msup><mrow>'+B+'</mrow><mn>٢</mn></msup></mrow></mfrac>'); break;
       case 'r': out.push('<msqrt>'+A+'</msqrt>'); break;
       case 'c': out.push('<mroot><mrow>'+A+'</mrow><mn>٣</mn></mroot>'); break;
+      case 'w': out.push('<mover><mrow>'+A+'</mrow><mo>→</mo></mover>'); break;
       case 'm': case 'q': { const L=n.k==='m'?'(':'|',R=n.k==='m'?')':'|'; out.push('<mrow><mo>'+L+'</mo><mtable>'+grid(n.raw).map(r=>'<mtr>'+r.map(c=>'<mtd>'+mmlTokens(parse(c))+'</mtd>').join('')+'</mtr>').join('')+'</mtable><mo>'+R+'</mo></mrow>'); break; }
       default: out.push(A);
     }
