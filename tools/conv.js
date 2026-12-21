@@ -6,7 +6,7 @@ function parse(s){ // -> tree
   const out=[];
   while(i<s.length){
     const c=s[i];
-    if(c==='#'&&/[a-z]/.test(s[i+1])&&s[i+2]==='{'){ const k=s[i+1]; i+=2; const a=grp(); let b=null; if('fdekni'.includes(k)&&s[i]==='{') b=grp(); out.push({k,a:parse(a),b:b===null?null:parse(b)}); continue; }
+    if(c==='#'&&/[a-z]/.test(s[i+1])&&s[i+2]==='{'){ const k=s[i+1]; i+=2; const a=grp(); let b=null; if('fdekni'.includes(k)&&s[i]==='{') b=grp(); out.push({k,a:parse(a),b:b===null?null:parse(b),raw:a}); continue; }
     if((c==='^'||c==='_')&&s[i+1]==='{'){ i++; out.push({k:c,a:parse(grp())}); continue; }
     out.push(c); i++;
   }
@@ -15,6 +15,8 @@ function parse(s){ // -> tree
 const digits=t=>t.replace(/(\d)\.(\d)/g,'$1٫$2').replace(/\d/g,d=>H[d]);
 const minus=t=>t.replace(/-/g,'−');
 const simple=x=>{x=x.trim();return /^[−]?[0-9.]+$/.test(x)||/^[\u0621-\u064A\u0640]+[⁰¹²³⁴⁵⁶⁷⁸⁹⁻]*$/.test(x)};
+// المصفوفات: #m{1 & 3 ; 2 & 5} بين قوسين، و #q{…} محدد بين خطين. الصفوف بـ ; والخلايا بـ &
+const grid=raw=>raw.split(';').map(r=>r.split('&').map(c=>c.trim()));
 function plain(tree){
   return tree.map(n=>{ if(typeof n==='string')return n;
     const A=plain(n.a), B=n.b?plain(n.b):'';
@@ -30,6 +32,7 @@ function plain(tree){
       case 'a': return '|'+A+'|';
       case 'n': return 'نها('+A+' ← '+B+')';
       case 'k': return '√['+A+']('+B+')';
+      case 'm': case 'q': { const g=grid(n.raw).map(r=>r.map(c=>plain(parse(c))).join(' ، ')).join(' ؛ '); return n.k==='m'?'['+g+']':'|'+g+'|'; }
       default: return A;
     }}).join('');
 }
@@ -47,12 +50,14 @@ function html(tree){
       case 'e': return '<sup>ء²'+A+'</sup>⁄<sub>ء'+B+'²</sub>';
       case 'v': return '<u style="text-decoration-style:wavy">'+A+'</u>';
       case 'a': return '|'+A+'|';
+      case 'm': case 'q': return '<table dir="rtl" style="display:inline-table;vertical-align:middle;border-collapse:separate;margin:0 4px;border-left:2px solid;border-right:2px solid;'+(n.k==='m'?'border-radius:8px':'')+'">'+grid(n.raw).map(r=>'<tr>'+r.map(c=>'<td style="padding:1px 7px;text-align:center">'+html(parse(c))+'</td>').join('')+'</tr>').join('')+'</table>';
       default: return A;
     }}).join('');
 }
 const fix=t=>minus(t);
 exports.P=s=>digits(plain(parse(fix(String(s))))).replace(/(^|[(=⟸]\s?)−\s+(?=\S)/g,'$1−');
-exports.Hh=s=>digits(html(parse(fix(String(s))))).replace(/(\d)/g,d=>d);
+// الأرقام الهندي بس في النص، مش جوه الوسوم (عشان أرقام التنسيق زي 7px تفضل سليمة)
+exports.Hh=s=>html(parse(fix(String(s)))).replace(/(<[^>]*>)|([^<]+)/g,(m,tag,txt)=>tag||digits(txt));
 exports.digits=digits;
 // ===== MathML لمحرر نور (MathType/WIRIS) =====
 const MNS='xmlns="http://www.w3.org/1998/Math/MathML"';
@@ -75,6 +80,7 @@ function mmlTokens(tree){ // داخل جزيرة رياضية
       case 'e': out.push('<mfrac><mrow><msup><mi mathvariant="normal">ء</mi><mn>٢</mn></msup>'+A+'</mrow><mrow><mi mathvariant="normal">ء</mi><msup><mrow>'+B+'</mrow><mn>٢</mn></msup></mrow></mfrac>'); break;
       case 'r': out.push('<msqrt>'+A+'</msqrt>'); break;
       case 'c': out.push('<mroot><mrow>'+A+'</mrow><mn>٣</mn></mroot>'); break;
+      case 'm': case 'q': { const L=n.k==='m'?'(':'|',R=n.k==='m'?')':'|'; out.push('<mrow><mo>'+L+'</mo><mtable>'+grid(n.raw).map(r=>'<mtr>'+r.map(c=>'<mtd>'+mmlTokens(parse(c))+'</mtd>').join('')+'</mtr>').join('')+'</mtable><mo>'+R+'</mo></mrow>'); break; }
       default: out.push(A);
     }
   }
